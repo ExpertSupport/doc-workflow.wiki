@@ -32,7 +32,7 @@ $ git push --force
 ```
 ### Step 6 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
 
-## Scenario 5: How do I get my work reviewed by engineers via github?
+## Scenario 2: How do I get my work reviewed by engineers via github?
 
 To get your work reviewed by engineers, you need to push your changes to ExpertSupport/angular and then submit a PR to angular/angular repo and tag all reviewers. 
 
