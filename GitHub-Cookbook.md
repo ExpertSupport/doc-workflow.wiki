@@ -31,3 +31,15 @@ Do a push --force after rebasing
 $ git push --force
 ```
 ### Step 6 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
+
+## Scenario 5: How do I get my work reviewed by engineers via github?
+
+You need to push your changes to ExpertSupport/angular and then submit a PR to angular/angular repo and tag all reviewers. PR should have [WIP] prefix in title/description as shown below:
+
+![WIP-title](img/wip-img.png)
+
+Follow these steps to create and submit a PR:
+1. Go to your repo on GitHub.
+1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place 
+1. For Angular, you will need to fill out the automatically generated form in the PR comments section. Fill everything out to the best of your ability. Submit the PR. 
+1. To let the appropriate person or people know about your PR, you can tag them in the PR as well as let them know on slack.
