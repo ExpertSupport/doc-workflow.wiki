@@ -50,7 +50,7 @@ If you have an existing PR, when you push changes to ExpertSupport/angular the r
 
 ## Scenario 4: What is my workflow when I am assigned an open issue?
 
-You need to follow steps on Scenario 1 and Scenario 2 when you are assigned an open issue to work. 
+
 
 
 
