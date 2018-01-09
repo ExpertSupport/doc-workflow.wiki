@@ -43,3 +43,11 @@ In Terminal, do
 * git -v
 {What should it return to pass this test?}
 
+* more .gitconfig
+It should return
+[user]
+    email = *the email address attached to your GitHub account*
+    name = *your name*
+[core]
+    editor = *the editor you want to use for squashing. e.g. nano, vi, emacs, ...*
+
