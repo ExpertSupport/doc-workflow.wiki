@@ -46,6 +46,7 @@ In Terminal, do
 {What should it return to pass this test?}
 
 * more .gitconfig
+
 It should return
 
 [user]
