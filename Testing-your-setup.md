@@ -38,13 +38,16 @@ If you have not signed yet, {do this}.
 
 In Terminal, do
 * yarn -v
+
 {What should it return to pass this test?}
 
 * git -v
+
 {What should it return to pass this test?}
 
 * more .gitconfig
 It should return
+
 [user]
     email = *the email address attached to your GitHub account*
     name = *your name*
