@@ -34,7 +34,7 @@ $ git push --force
 
 ## Scenario 2: How do I get my work reviewed by engineers via github?
 
-To get your work reviewed by engineers, you need to push your changes to ExpertSupport/angular and then submit a PR to angular/angular repo and tag all reviewers. 
+To get your work reviewed by engineers, you need to push your changes to `ExpertSupport/angular` and then submit a PR to the angular/angular repo and tag all reviewers. 
 
 Follow these steps to create and submit a PR:
 1. Go to your repo on GitHub.
@@ -43,3 +43,14 @@ Follow these steps to create and submit a PR:
 ![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
 1. Submit the PR. 
 1. To let the appropriate person or people know about your PR, you can tag them in the PR as well as let them know on slack.
+
+## Scenario 3: After I incorporate review comments from an engineer on a PR, how do I update the PR to reflect my changes based on their comments?
+
+If you have an existing PR, when you push changes to ExpertSupport/angular the related PR gets updated automatically.
+
+## Scenario 4: What is my workflow when I am assigned an open issue?
+
+You need to follow steps on Scenario 1 and Scenario 2 when you are assigned an open issue to work. 
+
+
+
