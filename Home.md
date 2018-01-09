@@ -1,4 +1,4 @@
-This wiki contains information for new contributors to the Angular doc who need instructions on how to set up their work environment. 
+This page contains information for new contributors to the Angular doc who need instructions on how to set up their work environment. 
 
 # Setting Up Your Work Environment
  
