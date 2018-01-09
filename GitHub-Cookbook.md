@@ -30,3 +30,4 @@ Do a push --force after rebasing
 ```sh
 $ git push --force
 ```
+### Step 6 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
