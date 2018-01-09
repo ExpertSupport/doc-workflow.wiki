@@ -34,4 +34,12 @@ If you have not signed yet, {do this}.
 
 {How test}
 
+## Testing your local installations
+
+In Terminal, do
+* yarn -v
+{What should it return to pass this test?}
+
+* git -v
+{What should it return to pass this test?}
 
