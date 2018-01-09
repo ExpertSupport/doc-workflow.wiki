@@ -1,7 +1,3 @@
-{@ dailywork}
-
-## Daily Work
-
 This page lists the daily tasks that you need to perform while contributing to Angular docs.
 
 The document assumes that:
