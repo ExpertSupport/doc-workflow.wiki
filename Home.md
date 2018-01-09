@@ -18,6 +18,12 @@ Follow the instructions below to set up GitHub and associated tools required to 
 ### Install git
 * [Git](https://git-scm.com/). This is a local install that allows you to create and maintain git projects.
 
+#### Optional: Install a GUI Git/GitHub client:
+
+* [GitKraken](https://www.gitkraken.com/) 
+* [GitUp](http://gitup.co/)
+* [GitHub Desktop](https://desktop.github.com/
+
 ### Install Visual Studio Code 
 * Go to https://code.visualstudio.com/. 
 * Download and install VSCode. 
