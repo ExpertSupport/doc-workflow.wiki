@@ -36,7 +36,7 @@ $ git push --force
 
 You need to push your changes to ExpertSupport/angular and then submit a PR to angular/angular repo and tag all reviewers. PR should have [WIP] prefix in title/description as shown below:
 
-![WIP-title](img/wip-img.png)
+![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
 
 Follow these steps to create and submit a PR:
 1. Go to your repo on GitHub.
