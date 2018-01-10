@@ -58,4 +58,40 @@ Once you are completed with Scenario 3, check the PR to make sure that both [Tra
 You will see the following in your PR if Mary Poppins was successful:
 [todo:image]
 
+## Scenario 5: A Writer asked me to review his/her work, which he/she has pushed to ExpertSupport/angular. How do I collaborate with another writer on the same .md file?
 
+### Step 1. *Clone* ExpertSupport/angular to your local.
+ 
+ This will also add a Git remote called origin to ExpertSupport/angular.
+
+### Step 2. Fetch and merge changes from the remote.
+
+In terminal:
+```sh
+git pull origin master
+```
+
+### Step 3. Checkout your peer's working branch.
+
+In terminal:
+
+```sh
+git checkout their-branchname
+```
+
+### Step 4. Perform a git rebase to ensure that the current checked out branch is up to date with the origin master.
+
+In terminal:
+```sh
+git rebase origin/master
+```
+
+### Step 5. Copy edit his/her work and create a commit to track those changes.
+
+### Step 6. Push the changes back to remote.
+
+In terminal:
+```sh
+git push origin their-branch name
+```
+_Note_: Before pushing your changes back to your peer's branch, check with him/her to make sure that they are okay with it.
