@@ -47,7 +47,7 @@ Follow these steps to create and submit a PR:
 ## Scenario 3: After I incorporate review feedback, what should I do for my updates to show in an existing PR?
 
 If you have an existing PR, when you push changes to ExpertSupport/angular the related PR gets updated automatically.
-
+![comments](https://github.com/ExpertSupport/doc-workflow/blob/master/img/rebecca-comments.jpg)
 ## Scenario 4: What is my workflow when I am assigned an open issue?
 
 
