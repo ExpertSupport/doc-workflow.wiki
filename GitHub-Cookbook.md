@@ -55,4 +55,7 @@ First execute steps in [Scenario 1](#scenario-1-what-is-my-git-workflow-when-i-a
  [Scenario 2](scenario-2-how-do-i-get-my-work-reviewed-by-engineers-via-github), and [Scenario 3](scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr). 
 Once you are completed with Scenario 3, check the PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
 
+You will see the following in your PR if Mary Poppins was successful:
+[todo:image]
+
 
