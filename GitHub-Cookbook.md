@@ -48,9 +48,10 @@ Follow these steps to create and submit a PR:
 
 If you have an existing PR, when you push changes to ExpertSupport/angular the related PR gets updated automatically.
 ![comments](https://github.com/ExpertSupport/doc-workflow/blob/master/img/rebecca-comments.jpg)
+
 ## Scenario 4: What is my workflow when I am assigned an open issue?
 
-
-
+First execute steps in [Scenario 1](#scenario-1-what-is-my-git-workflow-when-i-am-working-alone-on-documentation) and Scenario 2 and Scenario 3. 
+Once you are done with Scenario 3, Check the PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
 
 
