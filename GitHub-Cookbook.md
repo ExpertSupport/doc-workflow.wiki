@@ -95,3 +95,72 @@ In terminal:
 git push origin their-branch name
 ```
 _Note_: Before pushing your changes back to your peer's branch, check with him/her to make sure that they are okay with it.
+
+# Scenario 7: How do I copy edit an engineer's work
+
+### Step1. Clone his/her forked repo.
+ 
+ Clone their forked repo of angular/angular to your local. This will also add a Git remote called _origin_ that points back to the forked repository.
+
+### Step 2. Fetch and merge changes from remote.
+
+In terminal:
+```sh
+git pull origin master
+```
+
+### Step 3. Checkout his/her working branch.
+
+In terminal:
+
+```sh
+git checkout their-branchname
+```
+
+### Step 4. Perform a git rebase 
+
+This ensures that the current checked out branch is upto date with the orgin master
+
+In terminal:
+```sh
+git rebase origin/master
+```
+### Step 5. Copy edit his work and create a commit to track those changes.
+
+### Step 6. Push the changes back to remote.
+
+In terminal:
+```sh
+git push origin their-branch name
+```
+
+**Note:** if you have write access to engineer's fork, push your change to their fork. Otherwise push to ExpertSupport/angular and submit a PR to engineer's repo.
+
+## <a id='squash'>Scenario 6: I want to clean my commit history before pushing changes or submitting a PR. How do I do that?</a>
+
+To clean your commit history when you are done with your changes, squash them to a single commit.
+
+To squash the last N commits into one, do the following:
+
+### Step 1. Run the rebase command.
+
+```sh
+git rebase -i HEAD~N
+```
+This will open up a text editor with a file that lists all the commits in your branch. 
+
+![commit-list](img/squash1.png)
+
+### Step 2. From the list of commits displayed, for every line except the first, replace the word ```pick``` with the word ```fixup``` (f). It will end up looking like this:
+
+![fix](img/nano2.png)
+
+ ### Step 3. Save and quit the editor. 
+
+ 4. Push your changes to remote.
+
+**Note**: If you've already pushed commits to GitHub, and then squash them locally, you will have to force the push to your branch.
+
+```sh
+$ git push origin branch-name --force
+```
