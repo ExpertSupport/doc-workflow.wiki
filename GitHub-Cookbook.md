@@ -96,7 +96,7 @@ git push origin their-branch name
 ```
 _Note_: Before pushing your changes back to your peer's branch, check with him/her to make sure that they are okay with it.
 
-# Scenario 7: How do I copy edit an engineer's work
+# Scenario 6: How do I copy edit an engineer's work
 
 ### Step1. Clone his/her forked repo.
  
@@ -136,7 +136,7 @@ git push origin their-branch name
 
 **Note:** if you have write access to engineer's fork, push your change to their fork. Otherwise push to ExpertSupport/angular and submit a PR to engineer's repo.
 
-## <a id='squash'>Scenario 6: I want to clean my commit history before pushing changes or submitting a PR. How do I do that?</a>
+## Scenario 7: I want to clean my commit history before pushing changes or submitting a PR. How do I do that?</a>
 
 To clean your commit history when you are done with your changes, squash them to a single commit.
 
