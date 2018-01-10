@@ -44,7 +44,7 @@ Follow these steps to create and submit a PR:
 1. Submit the PR. 
 1. To let the appropriate person or people know about your PR, you can tag them in the PR as well as let them know on slack.
 
-## Scenario 3: After I incorporate review comments from an engineer on a PR, how do I update the PR to reflect my changes based on their comments?
+## Scenario 3: After I incorporate review feedback, what should I do for my updates to show in an existing PR?
 
 If you have an existing PR, when you push changes to ExpertSupport/angular the related PR gets updated automatically.
 
