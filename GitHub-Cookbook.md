@@ -51,12 +51,27 @@ If you have an existing PR, when you [push](Daily-Tasks#step-5---push-your-work-
 
 ## Scenario 4: What is my workflow when I am assigned an open issue?
 
-First execute steps in [Scenario 1](#scenario-1-what-is-my-git-workflow-when-i-am-working-alone-on-documentation),
- [Scenario 2](#scenario-2-how-do-i-get-my-work-reviewed-by-engineers-via-github), and [Scenario 3](#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr). 
-Once you are completed with Scenario 3, check the PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
+### Step 1: Follow steps in [Scenario 1](#scenario-1-what-is-my-git-workflow-when-i-am-working-alone-on-documentation), [Scenario 2](#scenario-2-how-do-i-get-my-work-reviewed-by-engineers-via-github), and [Scenario 3](#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr). 
+
+### Step 2: Check your PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
 
 You will see the following in your PR if Mary Poppins was successful:
 [todo:image]
+
+### Step 3: Clean up and remove merged branches
+When you are finished with your changes, and your changes have been merged back into the main repo, you need to delete your branch in two places: locally and on GitHub.
+
+## Delete a branch locally
+When your work is merged into master, you can delete your local branch with the following command:
+
+`git branch -D your-branch-name`
+
+## Delete a branch on GitHub
+You can delete your remote branch in several different ways. The easiest is to go to the GitHub page of the repo your branch is in, go to the branches tab, and then click on the red trash can for the branch you want to delete. 
+
+![delete-merged-branch](https://github.com/ExpertSupport/doc-workflow/blob/master/img/delete-merged-branches.jpg)
+
+*Note*: If you're interested in the command line methods, see [this Stack Overflow question](https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely).
 
 ## Scenario 5: A Writer asked me to review his/her work, which he/she has pushed to ExpertSupport/angular. How do I collaborate with another writer on the same .md file?
 
@@ -102,7 +117,7 @@ _Note_: Before pushing your changes back to your peer's branch, check with him/h
  
  Clone their forked repo of angular/angular to your local. This will also add a Git remote called _origin_ that points back to the forked repository.
 
-### Step 2. Fetch and merge changes from remote.
+### Step 2. Fetch and merge changes from the remote.
 
 In terminal:
 ```sh
