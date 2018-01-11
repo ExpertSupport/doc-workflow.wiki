@@ -36,6 +36,8 @@ $ git push --force
 
 To get your work reviewed by engineers, you need to [push](Daily-Tasks#step-5---push-your-work-up-to-github-) your changes to `ExpertSupport/angular` and then submit a PR to the angular/angular repo and tag all reviewers. 
 
+![submit-pr](https://github.com/ExpertSupport/doc-workflow/blob/master/img/submits-pr.jpg)
+
 Follow these steps to create and submit a PR:
 1. Go to your repo on GitHub.
 1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place 
