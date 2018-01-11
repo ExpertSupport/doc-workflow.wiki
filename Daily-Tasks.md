@@ -1,10 +1,42 @@
 This page lists the daily tasks that you need to perform while contributing to Angular docs.
 
-The document assumes that:
-* You are working in a local branch.
-* You have `yarn` running.
+## Daily Setup
+
+### Step 1: Rebase your branch.
+
+While you are working on a branch over a few days, make sure to Rebase your branch on a regular basis. Rebasing ensures that you have the most recent changes that are in master in your feature branches. You do this because you want your branches to be as close as possible to the master branch with the only differences being your edits. Your branch will have to be up-to-date to merge it with the master branch. 
+
+The commands to rebase are:
+
+* On master: `git pull`. 
+* On your branch: `git rebase origin/master`
+
+_Note_: `git pull` _is  two commands&mdash; a fetch and a merge. There may be times when you don't want to merge. In that case, you just do a `git fetch`, a harmless command that goes out and gets the most recent changes to the repo.
 
 
+#### Conflicts
+Sometimes when you rebase, you'll run into conflicts. To fix them, open the file(s) specified in the conflict message in your editor and edit the files so that they include the changes you intend. 
+
+1. Follow steps 5-7 in [this GitHub help doc](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/). 
+2. When you've finished editing all the conflicts and saved your file(s), enter this at the command line `git rebase --continue`.
+
+_Note: If you squash your commits before rebasing, you may save yourself some work. If you have, for example, 20 commits, they could all potentially cause conflicts when you attempt a merge. Git merges each commit separately, so you could get conflicts over and over as you step through. You'll feel like you're done resolving conflicts only to watch more show up as git applies the next commit. Do yourself a favor in these situations and keep your commits as few in number as possible._
+As part of daily setup, rebase your branches on a regular basis to 
+Rebase your branches
+
+### Step 2: Run yarn
+
+To run `yarn`, open a new terminal and type 
+`yarn start`. This turns on the compiler that watches your local folder for changes, translates the markdown to html, and displays the result in your browser. Don't ^C out of this command until you're done for the day. 
+
+Next, open a new tab or window in Terminal and type
+`yarn docs-watch`. Again, leave this window open. The watcher is running in the background.
+
+Open a third tab or window in Terminal. Use this screen for git commands as you work.
+
+Note: If you change branches, it's likely that one of the yarn commands will exit. Just restart it. If things still aren't rendering correctly in the browser, exit both of the commands and restart them.
+
+## Daily Work
 ### Step 1 - Open VSC with files you want to work on
 
 Quick version: In a Terminal window, `cd` to the directory you are working in, enter the command `code .` 
@@ -43,22 +75,4 @@ When you're ready to quit for a while, push your changes up to GitHub.
     
     This pushes your changes to the corresponding branch on GitHub. If that branch doesn't exist on GitHub yet, you need to do `git push --set-upstream origin name-of-your-branch`. The error message will contain the exact syntax for the command just as you should enter it. 
 
-### Step 6: Rebase your branch.
-
-Rebasing makes sure that you have the most recent changes that are in master in your feature branches. You do this because you want your branches to be as close as possible to the master branch with the only differences being your edits. Your branch will have to be up-to-date to merge it with the master branch. If it isn't, the owner of the repo will ask you to rebase. If you've been rebasing all along, it should be an easy task. If you haven't, it will be more involved.
-
-The commands to rebase are:
-
-* On master: `git pull`. 
-* On your branch: `git rebase origin/master`
-
-_Note_: `git pull` _is  two commands&mdash; a fetch and a merge. There may be times when you don't want to merge. In that case, you just do a `git fetch`, a harmless command that goes out and gets the most recent changes to the repo.
-
-
-#### Conflicts
-Sometimes when you rebase, you'll run into conflicts. To fix them, open the file(s) specified in the conflict message in your editor and edit the files so that they include the changes you intend. 
-
-1. Follow steps 5-7 in [this GitHub help doc](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/). 
-2. When you've finished editing all the conflicts and saved your file(s), enter this at the command line `git rebase --continue`.
-
-_Note: If you squash your commits before rebasing, you may save yourself some work. If you have, for example, 20 commits, they could all potentially cause conflicts when you attempt a merge. Git merges each commit separately, so you could get conflicts over and over as you step through. You'll feel like you're done resolving conflicts only to watch more show up as git applies the next commit. Do yourself a favor in these situations and keep your commits as few in number as possible._
+### Step 6: 
