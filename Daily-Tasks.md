@@ -20,7 +20,7 @@ Sometimes when you rebase, you'll run into conflicts. To fix them, open the file
 1. Follow steps 5-7 in [this GitHub help doc](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/). 
 2. When you've finished editing all the conflicts and saved your file(s), enter this at the command line `git rebase --continue`.
 
-_Note: If you squash your commits before rebasing, you may save yourself some work. If you have, for example, 20 commits, they could all potentially cause conflicts when you attempt a merge. Git merges each commit separately, so you could get conflicts over and over as you step through. You'll feel like you're done resolving conflicts only to watch more show up as git applies the next commit. Do yourself a favor in these situations and keep your commits as few in number as possible._
+_Note: If you [squash](GitHub-Cookbook#scenario-7-i-want-to-clean-my-commit-history-before-pushing-changes-or-submitting-a-pr-how-do-i-do-that) your commits before rebasing, you may save yourself some work. If you have, for example, 20 commits, they could all potentially cause conflicts when you attempt a merge. Git merges each commit separately, so you could get conflicts over and over as you step through. You'll feel like you're done resolving conflicts only to watch more show up as git applies the next commit. Do yourself a favor in these situations and keep your commits as few in number as possible._
 As part of daily setup, rebase your branches on a regular basis to 
 Rebase your branches
 
