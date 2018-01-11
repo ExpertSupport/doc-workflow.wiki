@@ -30,28 +30,27 @@ If you aren't in Expert Support, send a Slack message to @kapunahelewong to requ
 
 If you have not signed yet, {do this}.
 
-### Are you in the right group(s) for access to Angular doc?
 
-{How test}
+## Testing your setup
 
-## Testing your local installations
+The best way to know your setup is working is to make an edit to the docs and push it up.
 
-In Terminal, do
-* yarn -v
+**In terminal:**
 
-{What should it return to pass this test?}
+1. In `aio` do `yarn start`
+1. Open a new terminal tab or window in the same directory.
+1. `yarn docs-watch` in new tab.
+1. Open a third tab or window so you can issue git commands as you work. 
+1. `git checkout -b yourname-branch-topic` (The -b flag creates a new branch. Omit it for an existing branch.)
+1. Open the docs in your editor.
+1. Go to aio/content/guide to get to the guides.
+1. Do work.
+1. Go to localhost:4200 to see `aio` rendered.
 
-* git -v
+After working, go back to the third tab/window you’d opened in terminal and add, commit, and push. Here are helpful git commands:
 
-{What should it return to pass this test?}
+1. `git add --all`
+1. `git commit -m “docs(aio): the-edits-you-are-adding”`
+1. `git push` (You’ll get an error the first time you try this if you don’t have a branch on GitHub that mirrors this one you’re working on. Just use the command that the error suggests.)
 
-* more .gitconfig
-
-It should return
-
-[user]
-    email = *the email address attached to your GitHub account*
-    name = *your name*
-[core]
-    editor = *the editor you want to use for squashing. e.g. nano, vi, emacs, ...*
-
+You can confirm your branch pushed to ExpertSupport/angular by going to [https://github.com/ExpertSupport/angular/branches](https://github.com/ExpertSupport/angular/branches)
