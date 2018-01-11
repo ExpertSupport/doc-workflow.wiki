@@ -56,7 +56,7 @@ If you have an existing PR, when you [push](Daily-Tasks#step-5---push-your-work-
 ### Step 2: Check your PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
 
 You will see the following in your PR if Mary Poppins was successful:
-[todo:image]
+![mar-poppins](https://github.com/ExpertSupport/doc-workflow/blob/master/img/mary-poppins.png)
 
 ### Step 3: Clean up and remove merged branches
 When you are finished with your changes, and your changes have been merged back into the main repo, you need to delete your branch in two places: locally and on GitHub.
