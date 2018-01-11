@@ -22,7 +22,7 @@ $ git checkout -b name-of-your-new-branch
 $ git pull origin master
 ```
 
-### Step 4: Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks).
+### Step 4: Perform your [daily tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks).
 
 ### Step 5: Push back the latest commits from rebase.
 
