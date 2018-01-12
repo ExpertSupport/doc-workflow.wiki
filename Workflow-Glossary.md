@@ -40,5 +40,5 @@ What's the difference between (the verbs) Push, Commit, and Merge
 
 What's the difference between Pull and Rebase?
 
-**Squash (verb)
+**Squash** (verb)
 
