@@ -1,14 +1,10 @@
 This page provides instructions on how to perform the basic GitHub scenarios you will find while contributing to Angular docs.
 
+The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular) to your local.
+
 ## Scenario 1. What is my Git workflow when I am working alone on documentation?
 
-### Step 1: Clone the repo you want to make contributions to.
-In Terminal:
-```sh
-$ git clone the-angular-repo-you-want-to-clone
-```
-
-### Step 2: Create a feature branch
+### Step 1: Create a feature branch
 
 * In Terminal:
 
@@ -16,9 +12,9 @@ $ git clone the-angular-repo-you-want-to-clone
 $ git checkout -b name-of-your-new-branch
 ```
 
-### Step 3: Perform your [daily tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks).
+### Step 2: Perform your [daily tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks).
 
-### Step 5 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
+### Step 3 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
 
 ## Scenario 2: How do I get my work reviewed by engineers via github?
 
