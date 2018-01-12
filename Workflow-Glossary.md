@@ -6,13 +6,13 @@ Please add definitions if you have them. Also add terms if you notice things tha
 ***
 
 
-**Repository** Container for resources (files and folders) on GitHub. Repositories are often related to one application or code base. Multi-application repositories contain the code bases for more than one application. In particular, angular/angular is a multi-application repository, housing (at least) the angular compiler, the angular run time, and AIO. 
+**Repository** (aka repo) Container for resources (files and folders) on GitHub. Repositories are often related to one application or code base. Multi-application repositories contain the code bases for more than one application. In particular, angular/angular is a multi-application repository, housing (at least) the angular compiler, the angular run time, and AIO. 
 
 **Repo** Synonym of repository
 
 **Fork** (verb) Copy somebody else's repository to your GitHub account. E.g. Kapunahele forked the angular/angular repo to ExpertSupport/angular.
 
-**Fork** (noun)
+**Fork** (noun) A repo that has been forked from another repo.
 
 **Clone** (verb)
 
