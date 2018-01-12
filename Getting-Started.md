@@ -97,7 +97,7 @@ Once you have configured the GitHub and installed all the required tools, follow
 
 **In terminal:**
 
-1. `git clone the-angular-repo-you-want-to-clone`
+1. `git clone https://github.com/ExpertSupport/angular`
 1. `cd angular`
 1. `yarn`
 1. `cd aio`
