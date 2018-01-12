@@ -22,7 +22,7 @@ Follow the instructions below to set up GitHub and associated tools required to 
 
 * [GitKraken](https://www.gitkraken.com/) 
 * [GitUp](http://gitup.co/)
-* [GitHub Desktop](https://desktop.github.com/
+* [GitHub Desktop](https://desktop.github.com/)
 
 ### Install Visual Studio Code 
 * Go to https://code.visualstudio.com/. 
