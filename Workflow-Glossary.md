@@ -14,9 +14,9 @@ Please add definitions if you have them. Also add terms if you notice things tha
 
 **Fork** (noun) A repo that has been forked from another repo.
 
-**Clone** (verb)
+**Clone** (verb) To copy a GitHub repo locally.
 
-**Clone** (noun)
+**Clone** (noun) Your local copy of a GitHub repo that you created using the `git clone` command.
 
 **Branch** (noun)
 
