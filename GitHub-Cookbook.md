@@ -16,21 +16,9 @@ $ git clone the-angular-repo-you-want-to-clone
 $ git checkout -b name-of-your-new-branch
 ```
 
-### Step 3: Pull latest changes from the origin to your local
+### Step 3: Perform your [daily tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks).
 
-```sh
-$ git pull origin master
-```
-
-### Step 4: Perform your [daily tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks).
-
-### Step 5: Push back the latest commits from rebase.
-
-Do a push --force after rebasing
-```sh
-$ git push --force
-```
-### Step 6 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
+### Step 5 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
 
 ## Scenario 2: How do I get my work reviewed by engineers via github?
 
