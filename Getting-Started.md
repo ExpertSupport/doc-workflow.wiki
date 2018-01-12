@@ -106,7 +106,6 @@ Once you have configured the GitHub and installed all the required tools, follow
 1. Open a new terminal tab or window in the same directory.
 1. `yarn docs-watch` in new tab.
 1. Open a third tab or window so you can issue git commands as you work. 
-1. `git init` (This initializes your local directory as a Git repo.)
 1. `git checkout -b yourname-branch-topic` (The -b flag creates a new branch. Omit it for an existing branch.)
 1. You can open Visual Studio Code from the aio directory by typing `code .`
 1. If this command doesn’t work, go to the VSC docs to configure terminal to recognize it: https://code.visualstudio.com/docs/setup/mac
