@@ -18,6 +18,14 @@ Follow the instructions below to set up GitHub and associated tools required to 
 ### Install git
 * [Git](https://git-scm.com/). This is a local install that allows you to create and maintain git projects.
 
+#### 2FA Authentication setup 
+Google now requires 2-factor authentication (2FA) to be members of the Angular. 
+Go to [github in your browser](https://github.com/angular/angular) and follow instructions on the github article [Configuring two-factor authentication via text message](https://help.github.com/articles/configuring-two-factor-authentication-via-text-message) to set 2FA for your github account.
+
+#### Generate an API key
+[Generate a GitHub API key](https://github.com/settings/tokens) under “Personal Access Tokens”. You will need this for the Git command line. Leave the scopes unchanged.
+When you do a git push for the first time after setting up 2FA, you will be asked for a password. Use the token generated above for the password. 
+
 #### Optional: Install a GUI Git/GitHub client:
 
 * [GitKraken](https://www.gitkraken.com/) 
@@ -98,6 +106,7 @@ You shouldn't have to use `sudo` for anything with the Angular repo, so even if 
 For setting up the GitHub and tools required, see the [Required Installations and Configurations](installations.md) doc.
 
 You also need a foundation in the tools to work on the Angular docs. To learn more about the tools used to develop Angular docs, see [Learning tasks](learning-tasks.md).
+
 
 ## Angular.io. Repo Setup
 
