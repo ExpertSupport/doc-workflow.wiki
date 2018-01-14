@@ -10,5 +10,5 @@
  * Configured a terminal editor
  * Cloned ExpertSupport/angular 
  * Test your setup
-1. Execute Scenario 1 from GitHub cookbook
-1. Push your branch up to ExpertSupport/Angular
+2. Execute Scenario 1 from GitHub cookbook
+3. Push your branch up to ExpertSupport/Angular
