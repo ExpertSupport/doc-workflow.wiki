@@ -40,6 +40,10 @@ Node.js is a Javascript interpreter. It enables you to run JS programs locally o
 
 * Go to [the npm installation page](https://www.npmjs.com/get-npm?utm_source=house&utm_medium=homepage&utm_campaign=free%20orgs&utm_term=Install%20npm)
 * Follow the directions on that page.
+npm is distributed with Node.js, that means when you download Node.js, you automatically get npm installed on your computer.
+
+### Check that you have node and npm installed
+Test npm and node installation by running ```npm -v``` and ```node -v```. 
 
 #### (Mac only) Install HomeBrew
 
@@ -51,10 +55,14 @@ Node.js is a Javascript interpreter. It enables you to run JS programs locally o
 
 [Yarn](https://yarnpkg.com/en/) is a package manager that in the case of the angular repo, enables automatic translation of your Markdown files to HTML for display. With Yarn watching your files, you can edit in Markdown and immediately see the result in your browser. The [Yarn installation page](https://yarnpkg.com/lang/en/docs/install/) contains more info, including the instructions for installation on other operating systems.
 
+You can install Yarn through the Homebrew package manager. 
+
 * (Mac) In Terminal enter the following command, `brew install yarn`
+This will also install Node.js if it is not already installed. If you have already installed Node.js, exlude installing Node.js by running `brew install yarn --without-node`
 
-This assumes you installed HomeBrew.
-
+Note: You can also install Yarn through the [npm package manager](https://www.npmjs.com/).
+Once you have npm installed you can run `npm install --global yarn` to install yarn via npm.
+ *Installation of Yarn via npm is generally not recommended.*
 
 ### Configure your Finder/Explorer to show hidden files
 
@@ -100,6 +108,18 @@ Once you have configured the GitHub and installed all the required tools, follow
 1. `git clone https://github.com/ExpertSupport/angular.git`
 1. `cd angular`
 1. `yarn`
+    <pre>Sometimes when you run Yarn, it will throw an error similar to the following:
+     
+     Validating package.json... 
+      error angular-srcs@5.2.0: The engine "yarn" is incompatible with this module. 
+      Expected version ">=1.3.2 <2.0.0".
+      error Found incompatible module
+
+     This means that Yarn install is looking for a Yarn version range specified in the package.json file. 
+     Run `brew upgrade yarn` to fix this error.
+    </pre>
+
+
 1. `cd aio`
 1. `yarn setup`
 1. `yarn start`
