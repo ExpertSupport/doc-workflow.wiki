@@ -58,6 +58,8 @@ Push any updates.
 Inform reviewers.
 Their approval isn't required. That comes next...
 
+1. Process comments submitted to you through the GitHub web interface ([Scenario 3](GitHub-Cookbook#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr)).
+
 Then...when you are ready for final review...
 - Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker to see if there are global travis issues. Final step: It's you. Why? Need George or Pete. 
 
@@ -90,5 +92,4 @@ To do JF: Write up best practices for this as a separate doc on wiki. Kapunahele
 Future workshops
 1. Work through [Scenario 5](GitHub-Cookbook#scenario-5-a-writer-asked-me-to-review-hisher-work-which-heshe-has-pushed-to-expertsupportangular-how-do-i-collaborate-with-another-writer-on-the-same-md-file) (How do I collaborate with another writer on the same .md file?)
 1. Work through [Scenario 6](GitHub-Cookbook#scenario-6-how-do-i-copy-edit-an-engineers-work) (How do I copy edit an engineer’s work)
-1. Each writer comments on someone else's PR
-1. Process comments submitted to you through the GitHub web interface ([Scenario 3](GitHub-Cookbook#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr)).
+
