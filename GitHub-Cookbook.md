@@ -18,16 +18,16 @@ $ git checkout -b name-of-your-new-branch
 
 ## Scenario 2: How do I get my work reviewed by engineers via github?
 
-To get your work reviewed by engineers, you need to [push](Daily-Tasks#step-5---push-your-work-up-to-github-) your changes to `ExpertSupport/angular` and then submit a PR to the angular/angular repo and tag all reviewers. 
+To get your work reviewed by engineers, you need to [push](Daily-Tasks#step-5---push-your-work-up-to-github-) your changes to `ExpertSupport/angular` and then create a PR to the angular/angular repo and tag all reviewers. 
 
 ![submit-pr](https://github.com/ExpertSupport/doc-workflow/blob/master/img/submits-pr.jpg)
 
-Follow these steps to create and submit a PR:
+Follow these steps to create a PR:
 1. Go to your repo on GitHub.
-1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place 
+1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place. 
 1. For Angular, you will need to fill out the automatically generated form in the PR comments section. Fill everything out to the best of your ability. PR should have [WIP] prefix in title/description as shown below:
 ![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
-1. Submit the PR. 
+1. click “Create pull request”. 
 1. To let the appropriate person or people know about your PR, you can tag them in the PR as well as let them know on slack.
 
 ## Scenario 3: After I incorporate review feedback, what should I do for my updates to show in an existing PR?
@@ -43,6 +43,10 @@ If you have an existing PR, when you [push](Daily-Tasks#step-5---push-your-work-
 
 You will see the following in your PR if Mary Poppins was successful:
 ![mar-poppins](https://github.com/ExpertSupport/doc-workflow/blob/master/img/mary-poppins.png)
+
+There will often be several rounds of feedback and fixes. After you have addressed all the review feedback, the reviewer needs to approve your changes. You aren't done until all the reviewers listed in the PR have approved your pull request.  
+
+Finally, your PR will be accepted and your changes will be merged to the main repo. 
 
 ### Step 3: Clean up and remove merged branches
 When you are finished with your changes, and your changes have been merged back into the main repo, you need to delete your branch in two places: locally and on GitHub.
