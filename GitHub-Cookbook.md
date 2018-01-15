@@ -107,6 +107,7 @@ _Note_: Before pushing your changes back to your peer's branch, check with him/h
  
  Clone their forked repo of angular/angular to your local. This will also add a Git remote called _origin_ that points back to the forked repository.
 
+![fork](https://github.com/ExpertSupport/doc-workflow/blob/master/img/remote-fork.png)
 ### Step 2. Fetch and merge changes from the remote.
 
 In terminal:
