@@ -30,6 +30,13 @@ Follow these steps to create a PR:
 1. click “Create pull request”. 
 1. To let the appropriate person or people know about your PR, you can tag them in the PR as well as let them know on slack.
 
+## Scenario 3: How do I process comments in a PR?
+
+After you create a PR with your changes, the project owner can review the files changed and comment on specific sections of a file on a pull request's `Files changed` tab. Once he/she makes this comment, the person who opened the Pull Request (and anyone else watching the repository) will get a notification.
+You can view all of the reviews a pull request has received in the Conversation timeline. Adding commits to an existing Pull Request doesn’t trigger a notification, so leave a comment to inform the project owner that you have made the requested change. Once you make changes based on the review comments, you can also see that the old code comment has been collapsed in the updated Pull Request, since it was made on a line that has since been changed. To reply to an existing line comment, you'll need to navigate to the comment on either the `Conversation` tab or `Files changed` tab and add an additional comment below it.
+
+
+
 ## Scenario 3: After I incorporate review feedback, what should I do for my updates to show in an existing PR?
 
 If you have an existing PR, after you commit and [push](Daily-Tasks#step-5---push-your-work-up-to-github-) changes to ExpertSupport/angular the related PR gets updated automatically.
