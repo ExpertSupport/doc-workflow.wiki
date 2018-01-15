@@ -71,8 +71,10 @@ Inform reviewers.
 
 Reviewers must click button in github GUI to approve. 
 
-Label or tag for merge. 
+Remove [WIP] from title and label or tag for merge. 
 Question JF: Who does this? Me after all approvals are complete? Or the PR owner?
+
+
 
 In our workshop: We will get as far as...Jennifer has approved and we have tagged an engineer for approval review. If no code confirmation needed, Igor probably wants to see these before they release, so he's probably our eng.
 
