@@ -15,10 +15,21 @@
 
 # Workshop 2 Agenda
 Before workshop:
-* Kapunahele assigns a PR issue to each one of us.
-* Kapunahele creates a branch in ExpertSupport/Angular.
+1. Kapunahele/Jennifer assigns 1-3 open issues to each one of us.
+1. Kapunahele makes sure ExpertSupport/Angular is current. 
 
 During workshop:
+1. Everyone do daily start-of-day tasks. [Daily Tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks)
+
+Q: I assume that we need to rebase, but we're rebasing master, not a specific branch. This isn't covered in our Daily Tasks exactly, but I think is what we need to do to ensure local/remote is current before we make our branch for working on a new open issue.
+
+1. Follow the steps in [Scenario 1: Working on a file that you own](https://github.com/ExpertSupport/doc-workflow/wiki/GitHub-Cookbook). 
+
+
+
+3. 
+
+Future workshops
 1. Work through [Scenario 5](GitHub-Cookbook#scenario-5-a-writer-asked-me-to-review-hisher-work-which-heshe-has-pushed-to-expertsupportangular-how-do-i-collaborate-with-another-writer-on-the-same-md-file) (How do I collaborate with another writer on the same .md file?)
 1. Work through [Scenario 6](GitHub-Cookbook#scenario-6-how-do-i-copy-edit-an-engineers-work) (How do I copy edit an engineer’s work)
 1. Each writer comments on someone else's PR
