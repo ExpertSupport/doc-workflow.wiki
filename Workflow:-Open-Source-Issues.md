@@ -14,7 +14,7 @@ This is a high-level workflow for taking an issue that comes in from the communi
 Here are some of the details.
 
 ## L1 Triage
-The caretaker looks at each incoming issue and tags the issue with the component affected by the issue. For example, something that affects routing documentation would be tagged comp:docs and comp:router.
+The caretaker looks at each incoming issue and tags the issue with the component affected by the issue. For example, something that affects routing documentation would be tagged `comp:docs` and `comp:router`.
 
 ## L2 Triage
 The component owners look at each issue tagged for their component and add additional tags. Jennifer is the owner of comp:docs. She and Kapunahele add tags such as easy, medium, hard. 
