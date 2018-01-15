@@ -32,17 +32,25 @@ Follow these steps to create a PR:
 
 ## Scenario 3: How do I process comments in a PR?
 
+### Step 1: Project owner provides review in PR
+
 After you create a PR with your changes, the project owner can review the files changed and comment on specific sections of a file on a pull request's `Files changed` tab. Once he/she makes this comment, the person who opened the Pull Request (and anyone else watching the repository) will get a notification.
-You can view all of the reviews a pull request has received in the Conversation timeline. Adding commits to an existing Pull Request doesn’t trigger a notification, so leave a comment to inform the project owner that you have made the requested change. Once you make changes based on the review comments, you can also see that the old code comment has been collapsed in the updated Pull Request, since it was made on a line that has since been changed. To reply to an existing line comment, you'll need to navigate to the comment on either the `Conversation` tab or `Files changed` tab and add an additional comment below it.
+
+### Step 2: View all of the reviews a pull request has received in the `Conversation timeline`. 
+### Step 3: Update your files with the requested changes.
+### Step 4: Leave a comment to acknowledge that you have addressed the comment.
+To reply to an existing line comment, you'll need to navigate to the comment on either the `Conversation` tab or `Files changed` tab and add an additional comment below it.
+
+Adding commits to an existing Pull Request doesn’t trigger a notification, so leave a comment to inform the project owner that you have made the requested change. Once you make changes based on the review comments, you can also see that the old code comment has been collapsed in the updated Pull Request, since it was made on a line that has since been changed. 
 
 
 
-## Scenario 3: After I incorporate review feedback, what should I do for my updates to show in an existing PR?
+## Scenario 4: After I incorporate review feedback, what should I do for my updates to show in an existing PR?
 
 If you have an existing PR, after you commit and [push](Daily-Tasks#step-5---push-your-work-up-to-github-) changes to ExpertSupport/angular the related PR gets updated automatically.
 ![comments](https://github.com/ExpertSupport/doc-workflow/blob/master/img/pr-comments.jpg)
 
-## Scenario 4: What is my workflow when I am assigned an open issue?
+## Scenario 5: What is my workflow when I am assigned an open issue?
 
 ### Step 1: Follow steps in [Scenario 1](#scenario-1-what-is-my-git-workflow-when-i-am-working-alone-on-documentation), [Scenario 2](#scenario-2-how-do-i-get-my-work-reviewed-by-engineers-via-github), and [Scenario 3](#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr). 
 
@@ -70,7 +78,7 @@ You can delete your remote branch in several different ways. The easiest is to g
 
 *Note*: If you're interested in the command line methods, see [this Stack Overflow question](https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely).
 
-## Scenario 5: A Writer asked me to review his/her work, which he/she has pushed to ExpertSupport/angular. How do I collaborate with another writer on the same .md file?
+## Scenario 6: A Writer asked me to review his/her work, which he/she has pushed to ExpertSupport/angular. How do I collaborate with another writer on the same .md file?
 
 ### Step 1. *Clone* ExpertSupport/angular to your local.
  
@@ -108,7 +116,7 @@ git push origin their-branch name
 ```
 _Note_: Before pushing your changes back to your peer's branch, check with him/her to make sure that they are okay with it.
 
-# Scenario 6: How do I copy edit an engineer's work
+# Scenario 7: How do I copy edit an engineer's work
 
 ### Step1. Clone his/her forked repo.
  
@@ -149,7 +157,7 @@ git push origin their-branch name
 
 **Note:** if you have write access to engineer's fork, push your change to their fork. Otherwise push to ExpertSupport/angular and submit a PR to engineer's repo.
 
-## Scenario 7: I want to clean my commit history before pushing changes or submitting a PR. How do I do that?</a>
+## Scenario 8: I want to clean my commit history before pushing changes or submitting a PR. How do I do that?</a>
 
 To clean your commit history when you are done with your changes, squash them to a single commit.
 
