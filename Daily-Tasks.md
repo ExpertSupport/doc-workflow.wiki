@@ -2,11 +2,11 @@ This page lists the daily tasks that you need to perform while contributing to A
 
 ## Daily Setup
 
-### Step 1: Rebase your branch.
+### Step 1: Pull down master. 
 
-Question JF: What if I'm not yet working in a branch? I'm about to start new work, which will be a new branch. Do we rebase master before creating new branch?
+### Step 2: Rebase your branches.
 
-Question JF: Do we do this for every branch we have in action? (assume yes, one by one)
+Do this for every branch we have work in progress. 
 
 While you are working on a branch over a few days, make sure to Rebase your branch on a regular basis. Rebasing ensures that you have the most recent changes that are in master in your feature branches. You do this because you want your branches to be as close as possible to the master branch with the only differences being your edits. Your branch will have to be up-to-date to merge it with the master branch. 
 
