@@ -145,3 +145,7 @@ Once you have configured the GitHub and installed all the required tools, follow
 
 _Note: Always view your work in the browser to make sure nothing breaks from your edits. As you work, toggle over to Chrome frequently so that if the page does break, you know which edit might have caused the issue._
 
+##Travis setup
+
+Question DPB: What do we need to do to be set up with Travis-ci?
+
