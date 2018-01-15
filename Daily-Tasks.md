@@ -40,6 +40,9 @@ Open a third tab or window in Terminal. Use this screen for git commands as you 
 Note: If you change branches, it's likely that one of the yarn commands will exit. Just restart it. If things still aren't rendering correctly in the browser, exit both of the commands and restart them.
 
 ## Daily Work
+
+Question JF: We should add, if new work, create branch. Add link or insert steps here. 
+
 ### Step 1 - Open VSC with files you want to work on
 
 Quick version: In a Terminal window, `cd` to the directory you are working in, enter the command `code .` 
@@ -60,6 +63,12 @@ You can create new files, edit files, delete files, etc. Save them as you work.
 
 ### <a id='push'>Step 5 - Push your work up to GitHub </a>
 
+
+Question JF: I recommend breaking this into two activities. 1) Add and commit, which saves your changes to your local/remote git. 2) Push which then pushes up to origin (server). 
+
+Question JF: I recommend in the step 3-4 loop, include the add-commit, as well as "make a file copy to another directory locally just in case git does something odd." Or maybe the extra file system copy goes with the push? 
+
+
 When you're ready to quit for a while, push your changes up to GitHub. 
 
 1. (Optional but recommended) Check the status of your changes using `git status`.
@@ -77,3 +86,6 @@ When you're ready to quit for a while, push your changes up to GitHub.
 1. Push your changes to GitHub using `git push`.
     
     This pushes your changes to the corresponding branch on GitHub. If that branch doesn't exist on GitHub yet, you need to do `git push --set-upstream origin name-of-your-branch`. The error message will contain the exact syntax for the command just as you should enter it. 
+
+Question JF: Let's be explicit. Git push to where? ExpertSupport/Angular is set as origin? (this will be different if you're doing a different scenario, such as working on an engineer's fork or branch)
+
