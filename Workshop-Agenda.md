@@ -14,6 +14,9 @@
 3. Push your branch up to ExpertSupport/Angular
 
 # Workshop 2 Agenda
+
+Goal: Basic flow of addressing an open issue, from being assigned the issue through submitting a PR with the fixed doc. We'll use real open issues. Include getting peer review, processing comments, and submitting to Jennifer and lead engineer for approval. 
+
 Before workshop:
 1. Kapunahele/Jennifer assigns 1-3 open issues to each one of us.
 1. Kapunahele makes sure ExpertSupport/Angular is current. 
