@@ -9,10 +9,6 @@ The lesson assumes that you have already cloned [ExpertSupport/angular](https://
 $ git checkout -b name-of-your-new-branch
 ```
 ### Step 2: Create a PR for the issue you are working on
-1. Figure out the files that need to be modified to fix the issue.
-1. [Open](Daily-Work#step-1---open-vsc-with-files-you-want-to-work-on) one of those files in an editor.
-1. Near the top of the file, add a comment with the issue number. This will create a diff on the GitHub for you to start a PR.
-
 
 ### Step 2: Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
 
