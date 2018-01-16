@@ -1,7 +1,7 @@
 The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular) to your local.
 
-### Step 1: Do your daily setup
-### Step 2: Create a feature branch
+### Step 1: Do your [daily setup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Start).
+### Step 2: Create a feature branch.
 
 * In Terminal:
 
