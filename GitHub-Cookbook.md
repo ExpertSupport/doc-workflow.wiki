@@ -63,6 +63,13 @@ There will often be several rounds of feedback and fixes. After you have address
 
 Finally, your PR will be accepted and your changes will be merged to the main repo. 
 
+JF: Let's make step 3 a new page with the title "Cleaning up at the end of a project" 
+Other steps in that:
+- make sure correct content is published on Angular docs web site under current release
+- make sure PR is closed
+- If there's a related issue, make sure that is closed
+- and now clean up you files and branches.....
+
 ### Step 3: Clean up and remove merged branches
 When you are finished with your changes, and your changes have been merged back into the main repo, you need to delete your branch in two places: locally and on GitHub.
 
