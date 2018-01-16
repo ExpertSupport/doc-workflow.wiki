@@ -1,18 +1,18 @@
 This is a high-level workflow for taking an issue that comes in from the community regarding aio and reflecting the appropriate changes in aio. This one assumes that there is no engineering work to do to resolve the issue. It's a doc-only change.
 
-* L1 Triage (#caretaker)
-* L2 Triage (KW & JF)
-* Assign to writer (JF)
-* Open PR (writer)
-* Make changes that resolve the issue (writer)
-* Ask for preliminary review (writer)
-* Make additional changes (writer)
-* Ask for final review and approval (writer)
-* Final review and approval (Jennifer + lead engineer)
-* Submit for merge (??)
-* More steps to get to published on aio (bots, #caretaker)
-* Verify doc is published (Writer)
-* Clean up project (writer)
+1. L1 Triage (#caretaker)
+1. L2 Triage (KW & JF)
+1. Assign to writer (JF)
+1. Open PR (writer)
+1. Make changes that resolve the issue (writer)
+1. Ask for preliminary review (writer)
+1. Make additional changes (writer)
+1. Ask for final review and approval (writer)
+1. Final review and approval (Jennifer + lead engineer)
+1. Submit for merge (??)
+1. More steps to get to published on aio (bots, #caretaker)
+1. Verify doc is published (Writer)
+1. Clean up project (writer)
 
 Here are some of the details.
 
