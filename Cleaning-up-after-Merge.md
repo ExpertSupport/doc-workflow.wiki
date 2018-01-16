@@ -1,6 +1,7 @@
-make sure correct content is published on Angular docs web site under current release
-- make sure PR is closed
-- If there's a related issue, make sure that is closed
+Once the contents are published on Angular docs web site under current release:
+
+### Step 1: Check that PR is closed.
+### Step 2: If there's a related issue, check that it is closed.
 ### Step 3: Clean up and remove merged branches
 When you are finished with your changes, and your changes have been merged back into the main repo, you need to delete your branch in two places: locally and on GitHub.
 
