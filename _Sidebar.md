@@ -1,2 +1,7 @@
-* Getting Started
-* Starting a new project
+* [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
+* [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
+* [Getting First Draft Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-First-Draft-Reviewed)
+* [Process Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
+* [Review for Final Approval](https://github.com/ExpertSupport/doc-workflow/wiki/Review-for-Final-Approval)
+* [Submitting for Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Publication)
+* [Cleaning up after Merge](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
