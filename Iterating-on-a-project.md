@@ -1,4 +1,4 @@
-The lesson assumes that you are already working on a project and finished steps in starting a new project.
+The lesson assumes that you are already working on a project and followed steps in [starting a new project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project).
 
 ### Step 1: Do your [daily setup](https://github.com/ExpertSupport/doc-workflow/wiki/Start-of-the-Day-Tasks).
 
