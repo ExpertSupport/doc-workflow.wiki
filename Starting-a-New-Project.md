@@ -20,10 +20,4 @@ PR should have [WIP] prefix in title/description as shown below:
 ![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
 1. click “Create pull request”. 
 
-### Step 4: (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
-
-### Step 4: Get ready for peer review (engineer/writer)
-
-Follow the steps below to get your work ready for review:
-
-1. Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker channel to see if there are global travis issues. Final troubleshooting: It's you. Why? Need Kapunahele, George, or Pete.
+### Step 4: Continue to work on your project until the issue is marked resolved.
