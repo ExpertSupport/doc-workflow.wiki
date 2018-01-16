@@ -1,6 +1,7 @@
 ## Daily Work - Creating/Editing Files
 
-Question JF: We should add, if new work, create branch. Add link or insert steps here. 
+If you are starting a new project, make sure you have already created a feature branch to work on.
+In terminal, type `git branch` to make sure that you are in the correct feature branch for the project you are working in.
 
 ### Step 1 - Open VSC with files you want to work on
 
