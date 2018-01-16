@@ -1,4 +1,4 @@
-## Daily Setup
+
 This page lists the daily setup that you need to perform while contributing to Angular docs.
 
 
