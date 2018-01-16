@@ -1,4 +1,4 @@
-To get your work reviewed by engineers, you need to [push](Daily-Tasks#step-5---push-your-work-up-to-github-) your changes to `ExpertSupport/angular` and then create a PR to the angular/angular repo and tag all reviewers. 
+To get your work reviewed by peers, you need to [push](Daily-Tasks#step-5---push-your-work-up-to-github-) your changes to `ExpertSupport/angular` and then create a PR to the angular/angular repo and tag all reviewers. 
 
 ![submit-pr](https://github.com/ExpertSupport/doc-workflow/blob/master/img/submits-pr.jpg)
 
