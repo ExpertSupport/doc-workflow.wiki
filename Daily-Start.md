@@ -6,7 +6,7 @@ This page lists the daily setup that you need to perform while contributing to A
 
 * On master: `git pull`. 
 
-### Step 2: Rebase your branches.
+### Step 2: Rebase your branches - only if you are already working on a project. This step is not needed when you are starting a project
 
 Do this for every branch we have work in progress. 
 
@@ -26,7 +26,7 @@ Sometimes when you rebase, you'll run into conflicts. To fix them, open the file
 _Note: If you [squash](GitHub-Cookbook#scenario-7-i-want-to-clean-my-commit-history-before-pushing-changes-or-submitting-a-pr-how-do-i-do-that) your commits before rebasing, you may save yourself some work. If you have, for example, 20 commits, they could all potentially cause conflicts when you attempt a merge. Git merges each commit separately, so you could get conflicts over and over as you step through. You'll feel like you're done resolving conflicts only to watch more show up as git applies the next commit. Do yourself a favor in these situations and keep your commits as few in number as possible._
 Rebase your branches on a regular basis.
 
-### Step 2: Run yarn
+### Step 3: Run yarn
 
 To run `yarn`, open a new terminal and type 
 `yarn start`. This turns on the compiler that watches your local folder for changes, translates the markdown to html, and displays the result in your browser. Don't ^C out of this command until you're done for the day. 
