@@ -9,7 +9,7 @@ The lesson assumes that you are already working on a project and followed steps 
 ### Step 4: Get your [drafts ready](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed) for peer review (engineer/writer).
 
 ### Step 5: [Process comments](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR) from review.
-
+There will often be several rounds of feedback and fixes. After you have addressed all the review feedback, the reviewer needs to approve your changes. You aren't done until all the reviewers listed in the PR have approved your pull request.
 ### Step 6: Inform reviewers that you are done
 ### Step 7: Submit for [final approval](https://github.com/ExpertSupport/doc-workflow/wiki/Review-for-Final-Approval)
 ### Step 8: [Cleaning up project after merge](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge).
