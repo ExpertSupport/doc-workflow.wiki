@@ -2,7 +2,7 @@ To get your work reviewed by engineers, you need to [push](Daily-Tasks#step-5---
 
 ![submit-pr](https://github.com/ExpertSupport/doc-workflow/blob/master/img/submits-pr.jpg)
 
-Follow these steps to create a PR:
+#### Follow these steps to create a PR:
 1. Go to your repo on GitHub.
 1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place. 
 1. For Angular, you will need to fill out the automatically generated form in the PR comments section. Fill everything out to the best of your ability. PR should have [WIP] prefix in title/description as shown below:
