@@ -14,13 +14,12 @@ Longer version: Open VSC from the Finder, navigate to the right folder, and open
 
 You can create new files, edit files, delete files, etc. Save them as you work.
 
-**If you are just starting on a project, do the steps below. Otherwise, go to Step 3.
+**If you are just starting on a project, do the steps below. Otherwise, go to Step 3**.
 
-As a first step of starting on a new project, create a PR for the issue you are working on**.
+As a first step of starting on a new project, create a PR for the issue you are working on.
 
-For this, you need to make a change in a file so git sees there’s something to commit.
+To do so, you need to make a change in a file so git sees there’s something to commit.
 
-To do so:
 1. Open a file that needs to be modified as part of the project.
 1. Near the top of the file, add a comment with the issue number. 
 
@@ -33,15 +32,13 @@ This will create a diff on the GitHub for you to create a PR.
 1. Go to `localhost:4200`. Review that the contents are shown as expected.
 
 1. (Optional but recommended) Check the status of your changes using `git status`.
-    
-    This will give you a summary of files you've changed, and what state they are in. 
+   This will show you which files are untracked and/or which are staged. 
 
 1. Stage your changes using `git add --all`.
-    
-    This will add the files you have changed to your local repository and stages it for commit.
+    This will add the files you have changed to your local repository and stages it for commit.  
+    Note that `git add --all` only stages the files. It doesn’t add them to your repo.
 
 1. Commit your changes to the local repository using `git commit -m "docs(aio): your-commit-message"`.
-    
     This commits all of your changes in the current local branch. 
 
 
