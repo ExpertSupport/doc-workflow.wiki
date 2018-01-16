@@ -11,7 +11,7 @@ $ git checkout -b name-of-your-new-branch
 
 ### Step 2: Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
 
-### Step 3: Link the PR with the issue number
+### Step 3: Crete the PR and link it with the issue number
 
 1. Go to your repo on GitHub.
 1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place. 
