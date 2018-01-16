@@ -13,5 +13,5 @@ There will often be several rounds of feedback and fixes. After you have address
 ### Step 6: Inform reviewers that you are done.
 ### Step 7: Submit for [final approval](https://github.com/ExpertSupport/doc-workflow/wiki/Review-for-Final-Approval).
 ### Step 8 : [Submit for publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Publication).
-### Step 8: [Cleaning up project after merge](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge).
+### Step 8: [Clean up project after merge](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge).
 
