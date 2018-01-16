@@ -19,7 +19,10 @@ Goal: Basic flow of addressing an open issue, from being assigned the issue thro
 
 Before workshop:
 1. Kapunahele/Jennifer assigns 1-3 open issues to each one of us.
-1. Kapunahele makes sure ExpertSupport/Angular is current. 
+1. Kapunahele makes sure ExpertSupport/Angular is current.
+1. All: Complete Workshop 1 setup (Denny made a video)
+1. Denny: Zoom link (and Denny/Jennifer to add to invite) instead of Hangouts
+
 
 During workshop:
 1. Everyone do daily start-of-day tasks. [Daily Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Start)
