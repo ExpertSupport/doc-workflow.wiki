@@ -7,9 +7,12 @@ This is a high-level workflow for taking an issue that comes in from the communi
 * Make changes that resolve the issue (writer)
 * Ask for preliminary review (writer)
 * Make additional changes (writer)
-* Ask for final review (writer)
+* Ask for final review and approval (writer)
+* Final review and approval (Jennifer + lead engineer)
 * Submit for merge (??)
-* More steps to get to published on aio
+* More steps to get to published on aio (bots, #caretaker)
+* Verify doc is published (Writer)
+* Clean up project (writer)
 
 Here are some of the details.
 
@@ -17,7 +20,7 @@ Here are some of the details.
 The caretaker looks at each incoming issue and tags the issue with the component affected by the issue. For example, something that affects routing documentation would be tagged `comp:docs` and `comp:router`.
 
 ## L2 Triage
-The component owners look at each issue tagged for their component and add additional tags. Jennifer is the owner of `comp:docs`. She and Kapunahele add tags such as easy, medium, hard. 
+The component owners look at each issue tagged for their component and add additional tags. Mandatory labels are frequency and severity, from which priority is calculated. Jennifer is the owner of `comp:docs`. She and Kapunahele add tags such as easy, medium, hard. Label "state: needs eng input" is used to flag issues that require engineering input from the eng component owner to determine frequency, severity, etc. 
 
 ## Assign to writer
 Right now all of these are implicitly assigned to Kapunahele. Eventually, she and Jennifer will explicitly assign these to the writer responsible for the issue.
@@ -34,7 +37,10 @@ See {link}.
 ## Make additional changes (writer)
 See {link}.
 
-## Ask for final review (writer)
+## Ask for final review and approval (writer)
+See {link}.
+
+## Do final review and approval (Jennifer and lead engineer)
 See {link}.
 
 ## Submit for merge (??)
@@ -42,3 +48,8 @@ TBD. Get info from Jennifer or Igor.
 
 ## More steps to get to published on aio
 TBD. Get info from Jennifer or Igor.
+
+## Validate published doc on aio (writer)
+
+## Clean up project (writer)
+See {link}.
