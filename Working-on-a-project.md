@@ -1,4 +1,4 @@
-The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular) to your local and you are assigned an open issue.
+The lesson assumes that you are already working on a project and have finished steps in starting a new project.
 
 ### Step 1: Do your [daily setup](https://github.com/ExpertSupport/doc-workflow/wiki/Start-of-the-Day-Tasks).
 
