@@ -1,4 +1,4 @@
-To get your work reviewed by peers, 
+To get your work reviewed by peers:
 
 ### Step 1: Push your changes to `ExpertSupport/angular`.
  If you already have an existing PR for the issue you are working on, the PR gets updated automatically when you push your changes to ExpertSupport/angular.
