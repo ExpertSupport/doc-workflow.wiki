@@ -15,7 +15,9 @@ $ git checkout -b name-of-your-new-branch
 
 1. Go to your repo on GitHub.
 1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place. 
-1. For Angular, you will need to fill out the automatically generated form in the PR comments section. Fill everything out to the best of your ability. Make sure to fill in the issue number.
+1. For Angular, you will need to fill out the automatically generated form in the PR comments section. Fill everything out to the best of your ability. 
+
+Make sure to fill in the issue number. This ensures that the issue gets linked to the PR once it is created.
 PR should have [WIP] prefix in title/description as shown below:
 ![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
 1. click “Create pull request”. 
