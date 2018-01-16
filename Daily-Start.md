@@ -4,16 +4,15 @@ This page lists the daily setup that you need to perform while contributing to A
 
 ### Step 1: Pull down master. 
 
+* On master: `git pull`. 
+
 ### Step 2: Rebase your branches.
 
 Do this for every branch we have work in progress. 
 
-While you are working on a branch over a few days, make sure to Rebase your branch on a regular basis. Rebasing ensures that you have the most recent changes that are in master in your feature branches. You do this because you want your branches to be as close as possible to the master branch with the only differences being your edits. Your branch will have to be up-to-date to merge it with the master branch. 
-
-The commands to rebase are:
-
-* On master: `git pull`. 
 * On your branch: `git rebase origin/master`
+
+While you are working on a branch over a few days, make sure to Rebase your branch on a regular basis. Rebasing ensures that you have the most recent changes that are in master in your feature branches. You do this because you want your branches to be as close as possible to the master branch with the only differences being your edits. Your branch will have to be up-to-date to merge it with the master branch. 
 
 _Note_: `git pull` _is  two commands&mdash; a fetch and a merge. There may be times when you don't want to merge. In that case, you just do a `git fetch`, a harmless command that goes out and gets the most recent changes to the repo.
 
