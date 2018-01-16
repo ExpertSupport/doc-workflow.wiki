@@ -11,4 +11,10 @@ $ git checkout -b name-of-your-new-branch
 
 ### Step 2: Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
 
-### Step 3 (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
+### Step 3: (Optional): Perform a [daily shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down) routine.
+
+### Step 4: Get ready for peer review (engineer/writer)
+
+Follow the steps below to get your work ready for review:
+
+1. Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker channel to see if there are global travis issues. Final troubleshooting: It's you. Why? Need Kapunahele, George, or Pete.
