@@ -1,6 +1,6 @@
-This page lists the daily tasks that you need to perform while contributing to Angular docs.
-
 ## Daily Setup
+This page lists the daily setup that you need to perform while contributing to Angular docs.
+
 
 ### Step 1: Pull down master. 
 
