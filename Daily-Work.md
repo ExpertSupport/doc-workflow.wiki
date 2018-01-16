@@ -14,11 +14,17 @@ Longer version: Open VSC from the Finder, navigate to the right folder, and open
 
 You can create new files, edit files, delete files, etc. Save them as you work.
 
-** If you are just starting on a project, create a PR before doing further work**.
+**If you are just starting on a project, do the steps below. Otherwise, go to Step 3.
 
-To initiate that process:
+As a first step of starting on a new project, create a PR for the issue you are working on**.
+
+For this, you need to make a change in a file so git sees there’s something to commit.
+
+To do so:
 1. Open a file that needs to be modified as part of the project.
-1. Near the top of the file, add a comment with the issue number. This will create a diff on the GitHub for you to create a PR.
+1. Near the top of the file, add a comment with the issue number. 
+
+This will create a diff on the GitHub for you to create a PR.
 
 ### Step 3 - Review and commit your work
 
