@@ -50,6 +50,7 @@ When you're ready to quit for a while, push your changes up to GitHub.
 1. Push your changes to GitHub using `git push`.
     
     This pushes your changes to the corresponding branch on GitHub from where you cloned your repository. For example, if you are working on an engineer's fork, the updates are pushed to his fork in GitHub. In most cases, we push our changes back to ExpertSupport/angular. 
+
 If your feature branch doesn't exist on GitHub yet, you need to do `git push --set-upstream origin name-of-your-branch`. The error message will contain the exact syntax for the command just as you should enter it. 
 
 
