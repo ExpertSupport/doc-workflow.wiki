@@ -20,4 +20,4 @@ PR should have [WIP] prefix in title/description as shown below:
 ![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
 1. click “Create pull request”. 
 
-### Step 4: Continue to work on your project until the issue is marked resolved.
+### Step 4: [Continue to work on your project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project) until the issue is marked resolved.
