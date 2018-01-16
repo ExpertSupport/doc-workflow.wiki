@@ -24,68 +24,67 @@ Before workshop:
 During workshop:
 1. Everyone do daily start-of-day tasks. [Daily Tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks)
 
-Q: I assume that we need to rebase, but we're rebasing master, not a specific branch. This isn't covered in our Daily Tasks exactly, but I think is what we need to do to ensure local/remote is current before we make our branch for working on a new open issue.
+Details: Pull down master. No need to rebase, because we'll assume no projects in progress for this exercise.
 
+1. Set up to work on the issue. See new page "starting a new project."
 
-1. Set up to work on the issue. 
-
-Question JF: We need a more obvious content resource and flow here. 
-
-- Create a new branch.
-
-Question JF: Can we create a PR without a file attached? I think no, so we need to at least make a comment in 1 file and push to have something for the PR creation.
-
-As soon as possible, I'd also like to see the PR created and linked to the issue. 
-- Figure out which file(s) need to be changed.
-- Open at least one file affected by the issue and make 1 comment or change. For this purpose, make the change your issue requests, because it's probably that easy. 
-- Add,commit, push that file up. Push to ExpertSupport/Angular
-- Open PR with that file with "[WIP]" as prefix of PR title. 
-- Link open issue and PR. 
 Publicly claim your intent. (Note: This isn't necessarily how all github teams work. Some don't create a PR until work is done. In Angular, and specifically in Angular docs, we'd like to have a PR as soon as work is owned and in progress, for tracking purposes.)
 
-In real world, continue working, adding, committing, pushing. 
-At various points, push updates to PR. 
+1. Next, make the real changes for your project/issue/PR. See "daily tasks - editing and saving your work."
 
-Question JF: We need to know how to push things that don't have a PR and changes that do? Here we want only the PR path. 
+- Push any updates back up to the same PR. 
 
-(optional...we will do in our workshop)
-When you are ready for engineering or peer review (prelim reviews, not final approval): 
-- Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker to see if there are global travis issues. Final step: It's you. Why? Need George or Pete. 
+
+1. When you are ready for engineering review or peer review (prelim reviews, not final approval) - Scenario 2 expand to include peer review
+
+Things to add to Scenario 2: 
+- Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker channel to see if there are global travis issues. Final troubleshooting: It's you. Why? Need Kapunahele, George, or Pete. 
 
 - Assign reviewers to your PR (if not already assigned by JF). 
-- Add comment tagging reviewers and asking for their input. 
+
+- Add comment tagging reviewers and asking for their input. (can also use slack as additional method but not a replacement)
+(Now we can track when something went out for review.)
+ 
+
 Question JF: What changes status at bottom of PR comment thread to "Review Requested"?
 
-Address any review comments. Explicitly respond to every comment in the PR (etiquette) and make file changes. 
-Push any updates.
-Inform reviewers.
+- Address any review comments. Explicitly respond to every comment in the PR (etiquette) and make file changes. 
+Process comments submitted to you through the GitHub web interface ([Scenario 3](GitHub-Cookbook#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr)).
+
+- Push any updates back up to the same PR. 
+
+- Inform reviewers that you're done.
+
 Their approval isn't required. That comes next...
 
-1. Process comments submitted to you through the GitHub web interface ([Scenario 3](GitHub-Cookbook#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr)).
 
-Then...when you are ready for final review...
+1. Then...when you are ready for final review and approval... New page for this ("submitting for final approval")...short page...refer to general "getting review" page. The big difference is WHO and the use of APPROVAL button by your approvers. 
+
 - Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker to see if there are global travis issues. Final step: It's you. Why? Need George or Pete. 
 
-- Assign approval reviewers to your PR (if not already assigned by JF). Approvers: Jennifer + your lead engineer
+- Assign approval reviewers to your PR (if not already assigned by JF). 
+Approvers: Jennifer + your lead engineer
+
 - Add comment tagging reviewers and asking for approval. 
+
 Question JF: What changes status at bottom of PR comment thread to "Review Requested"?
 
 Address any review comments.
 Push any updates.
 Inform reviewers.
 
-Reviewers must click button in github GUI to approve. 
+** Reviewers must click button in github GUI to approve. 
 
-Remove [WIP] from title and label or tag for merge. 
-Question JF: Who does this? Me after all approvals are complete? Or the PR owner?
+1. Submitting for publication - new page
 
+- Remove [WIP] from title: Writer for the PR
+- Label/tag for merge: Who does this? Jennifer after all approvals are complete? Or the PR owner? Or the engineer? Jennifer to clarify with Igor and Manu as well. 
 
 
 In our workshop: We will get as far as...Jennifer has approved and we have tagged an engineer for approval review. If no code confirmation needed, Igor probably wants to see these before they release, so he's probably our eng.
 
-1. Follow the steps in [Scenario 1: Working on a file that you own](https://github.com/ExpertSupport/doc-workflow/wiki/GitHub-Cookbook). 
 
-Real world tips:
+Real world tips: (Jennifer to create new page)
 When it's a more complicated issue or PR, you'll need to do some research and communication. You may need to confirm with original creator that you understand the issue. You might need to check with eng on whether or not we want to do this change, impact of change, etc. In general, this all happens in the comment thread. Completeness, openness. 
 
 To do JF: Write up best practices for this as a separate doc on wiki. Kapunahele and Igor and Manu to confirm/review. Also, find/create a list of who leads what from engineering. Where to go when we don't know who? How do we know which eng owns each component (issues are tagged with component + doc).
