@@ -1,6 +1,6 @@
 To get your work reviewed by peers, 
 
-### Step 1: [push](Daily-Tasks#step-5---push-your-work-up-to-github-) your changes to `ExpertSupport/angular`.
+### Step 1: Push your changes to `ExpertSupport/angular`.
  If you already have an existing PR for the issue you are working on, the PR gets updated automatically when you push your changes to ExpertSupport/angular.
 
 ### Step 2: Check your PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
