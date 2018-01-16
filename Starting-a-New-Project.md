@@ -1,4 +1,4 @@
-The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular) to your local and you are assigned an open issue.
+The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular) and you are assigned an open issue.
 
 ### Step 1: Do your [daily setup](https://github.com/ExpertSupport/doc-workflow/wiki/Start-of-the-Day-Tasks).
 ### Step 2: Create a feature branch.
