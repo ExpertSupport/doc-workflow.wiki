@@ -22,7 +22,7 @@ Before workshop:
 1. Kapunahele makes sure ExpertSupport/Angular is current. 
 
 During workshop:
-1. Everyone do daily start-of-day tasks. [Daily Tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Tasks)
+1. Everyone do daily start-of-day tasks. [Daily Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Start)
 
 Details: Pull down master. No need to rebase, because we'll assume no projects in progress for this exercise.
 
