@@ -35,47 +35,37 @@ Before workshop:
 
 
 During workshop:
+
+Group walkthrough of [Workflow: Open Issues](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow:-Open-Issues).
+
 1. Everyone do daily start-of-day tasks. [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
 
 Details: Pull down master. No need to rebase, because we'll assume no projects in progress for this exercise.
 
-1. Set up to work on the issue. See new page "[starting a new project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)."
+2. Set up to work on the issue. [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)."
 
-Publicly claim your intent. (Note: This isn't necessarily how all github teams work. Some don't create a PR until work is done. In Angular, and specifically in Angular docs, we'd like to have a PR as soon as work is owned and in progress, for tracking purposes.)
+Details: Publicly claim your intent by opening a PR. 
 
-1. Next, make the real changes for your project/issue/PR. See "[daily tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) - editing and saving your work."
+3. Draft the documentation updates for your issue. [Daily Tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)
 
-- Push any updates back up to the same PR. 
-
-
-1. When you are ready for engineering review or peer review (prelim reviews, not final approval) - see [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
+4. Make your draft available for engineering review or peer review (prelim reviews, not final approval). [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
  
+5. Address any review comments. [Processing Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR).
 
-Question JF: What changes status at bottom of PR comment thread to "Review Requested"?
+Notes: Explicitly respond to every comment in the PR (etiquette) and make file changes. Push any updates back up to the same PR. Inform reviewers that you're done.
 
-- Address any review comments. See [Processing comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR).
-Explicitly respond to every comment in the PR (etiquette) and make file changes. 
+6. Request final review and approval. [Getting approval and publishing](https://github.com/ExpertSupport/doc-workflow/wiki/Review-for-Final-Approval).
 
-- Push any updates back up to the same PR. 
-
-- Inform reviewers that you're done.
-
-Their approval isn't required. That comes next...
+Notes: Bot will assign approvers. If not, ask Jennifer. Reviewers must click button in github GUI to approve. 
 
 
-1. Then...when you are ready for final review and approval...see [Getting approval and publishing](https://github.com/ExpertSupport/doc-workflow/wiki/Review-for-Final-Approval). The big difference is WHO and the use of APPROVAL button by your approvers.  
+Note: Workshop probably ends here, because engineering approval won't happen in this context.
 
-Question JF: What changes status at bottom of PR comment thread to "Review Requested"?
+7. If approvers request changes, go back to step 5. 
 
-Address any review comments.
-Push any updates.
-Inform reviewers.
+8. When approvers are satisfied, they approve and mark for merge. 
 
-** Reviewers must click button in github GUI to approve. 
-
-
-In our workshop: We will get as far as...Jennifer has approved and we have tagged an engineer for approval review. If no code confirmation needed, Igor probably wants to see these before they release, so he's probably our eng.
-
+9. Bots and #caretaker handle publication.
 
 Real world tips: (Jennifer to create new page)
 When it's a more complicated issue or PR, you'll need to do some research and communication. You may need to confirm with original creator that you understand the issue. You might need to check with eng on whether or not we want to do this change, impact of change, etc. In general, this all happens in the comment thread. Completeness, openness. 
@@ -83,7 +73,7 @@ When it's a more complicated issue or PR, you'll need to do some research and co
 To do JF: Write up best practices for this as a separate doc on wiki. Kapunahele and Igor and Manu to confirm/review. Also, find/create a list of who leads what from engineering. Where to go when we don't know who? How do we know which eng owns each component (issues are tagged with component + doc).
 
 
-Future workshops
+# Future workshops
 1. Work through [Scenario 5](GitHub-Cookbook#scenario-5-a-writer-asked-me-to-review-hisher-work-which-heshe-has-pushed-to-expertsupportangular-how-do-i-collaborate-with-another-writer-on-the-same-md-file) (How do I collaborate with another writer on the same .md file?)
 1. Work through [Scenario 6](GitHub-Cookbook#scenario-6-how-do-i-copy-edit-an-engineers-work) (How do I copy edit an engineer’s work)
 
