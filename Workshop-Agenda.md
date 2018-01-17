@@ -43,7 +43,7 @@ Publicly claim your intent. (Note: This isn't necessarily how all github teams w
 
 Question JF: What changes status at bottom of PR comment thread to "Review Requested"?
 
-- Address any review comments. See [Processing comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
+- Address any review comments. See [Processing comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR).
 Explicitly respond to every comment in the PR (etiquette) and make file changes. 
 
 - Push any updates back up to the same PR. 
