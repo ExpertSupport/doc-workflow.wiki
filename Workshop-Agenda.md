@@ -25,34 +25,26 @@ Before workshop:
 
 
 During workshop:
-1. Everyone do daily start-of-day tasks. [Daily Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Start)
+1. Everyone do daily start-of-day tasks. [Daily Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Start-of-the-Day-Tasks)
 
 Details: Pull down master. No need to rebase, because we'll assume no projects in progress for this exercise.
 
-1. Set up to work on the issue. See new page "starting a new project."
+1. Set up to work on the issue. See new page "[starting a new project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)."
 
 Publicly claim your intent. (Note: This isn't necessarily how all github teams work. Some don't create a PR until work is done. In Angular, and specifically in Angular docs, we'd like to have a PR as soon as work is owned and in progress, for tracking purposes.)
 
-1. Next, make the real changes for your project/issue/PR. See "daily tasks - editing and saving your work."
+1. Next, make the real changes for your project/issue/PR. See "[daily tasks](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) - editing and saving your work."
 
 - Push any updates back up to the same PR. 
 
 
-1. When you are ready for engineering review or peer review (prelim reviews, not final approval) - Scenario 2 expand to include peer review
-
-Things to add to Scenario 2: 
-- Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker channel to see if there are global travis issues. Final troubleshooting: It's you. Why? Need Kapunahele, George, or Pete. 
-
-- Assign reviewers to your PR (if not already assigned by JF). 
-
-- Add comment tagging reviewers and asking for their input. (can also use slack as additional method but not a replacement)
-(Now we can track when something went out for review.)
+1. When you are ready for engineering review or peer review (prelim reviews, not final approval) - see [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
  
 
 Question JF: What changes status at bottom of PR comment thread to "Review Requested"?
 
-- Address any review comments. Explicitly respond to every comment in the PR (etiquette) and make file changes. 
-Process comments submitted to you through the GitHub web interface ([Scenario 3](GitHub-Cookbook#scenario-3-after-i-incorporate-review-feedback-what-should-i-do-for-my-updates-to-show-in-an-existing-pr)).
+- Address any review comments. See [Processing comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
+Explicitly respond to every comment in the PR (etiquette) and make file changes. 
 
 - Push any updates back up to the same PR. 
 
@@ -61,14 +53,7 @@ Process comments submitted to you through the GitHub web interface ([Scenario 3]
 Their approval isn't required. That comes next...
 
 
-1. Then...when you are ready for final review and approval... New page for this ("submitting for final approval")...short page...refer to general "getting review" page. The big difference is WHO and the use of APPROVAL button by your approvers. 
-
-- Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker to see if there are global travis issues. Final step: It's you. Why? Need George or Pete. 
-
-- Assign approval reviewers to your PR (if not already assigned by JF). 
-Approvers: Jennifer + your lead engineer
-
-- Add comment tagging reviewers and asking for approval. 
+1. Then...when you are ready for final review and approval...see [Getting approval and publishing](https://github.com/ExpertSupport/doc-workflow/wiki/Review-for-Final-Approval). The big difference is WHO and the use of APPROVAL button by your approvers.  
 
 Question JF: What changes status at bottom of PR comment thread to "Review Requested"?
 
