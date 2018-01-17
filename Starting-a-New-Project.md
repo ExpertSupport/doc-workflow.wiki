@@ -18,7 +18,7 @@ $ git checkout -b name-of-your-new-branch
 1. For Angular, you will need to fill out the automatically generated form in the PR comments section. Fill everything out to the best of your ability. 
 
 * Make sure to fill in the issue number. This ensures that the issue gets linked to the PR once it is created.
-* If you are planning to work on a PR for sometime, add [WIP] prefix in title/description as shown below:
+* If you are planning to work on a PR for some time, add [WIP] prefix in title/description as shown below:
  ![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
 1. click “Create pull request”. 
 
