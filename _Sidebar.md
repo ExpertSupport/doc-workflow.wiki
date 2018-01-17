@@ -1,6 +1,6 @@
 * [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
 * [Testing your Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Testing-your-setup)
-* [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily Startup)
+* [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
 * [Daily Work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)
 * [Daily Shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down)
 * [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
