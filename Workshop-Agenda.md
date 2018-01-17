@@ -63,11 +63,6 @@ Inform reviewers.
 
 ** Reviewers must click button in github GUI to approve. 
 
-1. Submitting for publication - new page
-
-- Remove [WIP] from title: Writer for the PR
-- Label/tag for merge: Who does this? Jennifer after all approvals are complete? Or the PR owner? Or the engineer? Jennifer to clarify with Igor and Manu as well. 
-
 
 In our workshop: We will get as far as...Jennifer has approved and we have tagged an engineer for approval review. If no code confirmation needed, Igor probably wants to see these before they release, so he's probably our eng.
 
