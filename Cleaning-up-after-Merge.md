@@ -1,8 +1,9 @@
-Once the contents are published on Angular docs web site under current release:
+Once the contents are published on Angular docs website:
 
-### Step 1: Check that PR is closed.
-### Step 2: If there's a related issue, check that it is closed.
-### Step 3: Clean up and remove merged branches
+### Step 1: Go to the [Angular docs web site](https://angular.io/docs) and make sure correct content is published under current release.
+### Step 2: Check that PR is closed.
+### Step 3: If there's a related issue, check that it is closed.
+### Step 4: Clean up and remove merged branches
 When you are finished with your changes, and your changes have been merged back into the main repo, you need to delete your branch in two places: locally and on GitHub.
 
 #### Delete a branch locally
