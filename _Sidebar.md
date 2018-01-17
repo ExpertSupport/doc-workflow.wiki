@@ -1,4 +1,5 @@
 * [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
+* [Testing your Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Testing-your-setup)
 * [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
 * [Iterating on a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project)
 * [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
