@@ -7,9 +7,8 @@ This is a high-level workflow for taking an issue that comes in from the communi
 1. Make changes that resolve the issue (writer)
 1. Ask for preliminary review (writer)
 1. Make additional changes (writer)
-1. Ask for final review and approval (writer) - all checks must be green first
+1. Ask for final review and approval (writer)
 1. Final review and approval (Jennifer + lead engineer for the component)
-where no component, who? tutorial, getting started, etc. = stephen
 1. Submit for merge (one of the approvers)
 1. More steps to get to published on aio (bots, #caretaker)
 1. Verify doc is published (Writer)
@@ -41,14 +40,14 @@ See {link}.
 ## Ask for final review and approval (writer)
 See {link}.
 
-## Do final review and approval (Jennifer and lead engineer)
+## Do final review and approval (Jennifer and lead engineer for the component)
 See {link}.
 
-## Submit for merge (??)
-TBD. Get info from Jennifer or Igor.
+## Submit for merge (approver)
+See {link to engineering docs on this}
 
-## More steps to get to published on aio
-TBD. Get info from Jennifer or Igor.
+## Publish (bots, #caretaker)
+See {link to engineering docs on this}
 
 ## Validate published doc on aio (writer)
 
