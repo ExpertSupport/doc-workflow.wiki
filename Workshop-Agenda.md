@@ -72,7 +72,6 @@ When it's a more complicated issue or PR, you'll need to do some research and co
 
 To do JF: Write up best practices for this as a separate doc on wiki. Kapunahele and Igor and Manu to confirm/review. Also, find/create a list of who leads what from engineering. Where to go when we don't know who? How do we know which eng owns each component (issues are tagged with component + doc).
 
-3. 
 
 Future workshops
 1. Work through [Scenario 5](GitHub-Cookbook#scenario-5-a-writer-asked-me-to-review-hisher-work-which-heshe-has-pushed-to-expertsupportangular-how-do-i-collaborate-with-another-writer-on-the-same-md-file) (How do I collaborate with another writer on the same .md file?)
