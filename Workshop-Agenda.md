@@ -25,7 +25,7 @@ Before workshop:
 
 
 During workshop:
-1. Everyone do daily start-of-day tasks. [Daily Setup](hhttps://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
+1. Everyone do daily start-of-day tasks. [Daily Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
 
 Details: Pull down master. No need to rebase, because we'll assume no projects in progress for this exercise.
 
