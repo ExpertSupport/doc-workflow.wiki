@@ -1,5 +1,5 @@
 Follow the steps below to collaborate on the same .md file with another writer.
-The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular)
+The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular).
 
 ### Step 1. Fetch and merge changes from the remote.
 
