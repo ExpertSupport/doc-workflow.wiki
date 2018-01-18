@@ -19,3 +19,4 @@ Welcome to the doc-workflow wiki!
 
 1. [Workshop Agenda](https://github.com/ExpertSupport/doc-workflow/wiki/Workshop-Agenda)
 1. [Workflow Glossary](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow-Glossary)
+1. [Workflow wiki improvements](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow-wiki-improvements)
