@@ -6,9 +6,9 @@ This page lists the daily setup that you need to perform while contributing to A
 
 * On master: `git pull`. 
 
-### Step 2: Rebase your branches - only if you are already working on a project. This step is not needed when you are starting a project
+### Step 2: Rebase all of your active branches
 
-Do this for every branch we have work in progress. 
+Do this for every branch that has work in progress. If you are starting a new project, see [Starting a new project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project).
 
 * On your branch: `git rebase origin/master`
 
