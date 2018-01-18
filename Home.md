@@ -1,5 +1,6 @@
 Welcome to the doc-workflow wiki!
 
+1. [Workflow for Open Issues](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow:-Open-Issues)
 1. [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
 1. [Testing your Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Testing-your-setup)
 1. [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
