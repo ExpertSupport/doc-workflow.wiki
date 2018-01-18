@@ -34,13 +34,13 @@ See [Daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work))
 `Note from Denny: It looks like there is a lot of overlap in Daily work and Iterating on a project. Can we combine them somehow?`
 
 ## Ask for preliminary review (writer)
-See {link}.
+See [Getting Drafts Reviewed ](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed).
 
 ## Make additional changes (writer)
-See {link}.
+See [Process comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR).
 
 ## Ask for final review and approval (writer)
-See {link}.
+See [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication).
 
 ## Do final review and approval (Jennifer and lead engineer for the component)
 See {link}.
