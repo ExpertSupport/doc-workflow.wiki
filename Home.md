@@ -13,3 +13,7 @@ Welcome to the doc-workflow wiki!
 * [Processing Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
 * [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
 * [Cleaning up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
+
+##Additional pages that might be useful
+
+* [Workshop Agenda](https://github.com/ExpertSupport/doc-workflow/wiki/Workshop-Agenda)
