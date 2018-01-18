@@ -25,11 +25,13 @@ The component owners look at each issue tagged for their component and add addit
 ## Assign to writer
 Right now all of these are implicitly assigned to Kapunahele. Eventually, she and Jennifer will explicitly assign these to the writer responsible for the issue.
 
-## Open PR
-See {link}.
+## Start a new project
+* See [Starting a new project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project).
 
 ## Make changes that resolve the issue (writer)
-See {link}.
+See [Daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)) and [Iterating on a project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project).
+
+`Note from Denny: It looks like there is a lot of overlap in Daily work and Iterating on a project. Can we combine them somehow?`
 
 ## Ask for preliminary review (writer)
 See {link}.
