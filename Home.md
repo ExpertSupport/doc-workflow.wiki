@@ -14,7 +14,7 @@ Welcome to the doc-workflow wiki!
 1. [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
 1. [Cleaning up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
 
-##Additional pages that might be useful
+## Additional pages that might be useful
 
 1. [Workshop Agenda](https://github.com/ExpertSupport/doc-workflow/wiki/Workshop-Agenda)
 1. [Workflow Glossary](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow-Glossary)
