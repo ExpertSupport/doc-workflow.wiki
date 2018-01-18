@@ -73,6 +73,26 @@ When it's a more complicated issue or PR, you'll need to do some research and co
 To do JF: Write up best practices for this as a separate doc on wiki. Kapunahele and Igor and Manu to confirm/review. Also, find/create a list of who leads what from engineering. Where to go when we don't know who? How do we know which eng owns each component (issues are tagged with component + doc).
 
 
+# Workshop 3: Collaboration and Advanced Solo Work
+
+In this workshop, we'll focus on:
+
+* Collaboration between writers
+* Working on more than one project (working in more than one branch) -- need new page
+
+## Collaboration between writers
+
+We'll focus on how to work on the same .md file, with ExpertSupport/angular as our shared fork. 
+
+1. Denny will make a change to Judy's PR on browser versions and push up that change. Judy will incorporate that change.
+1. Then let's create create a conflict. Denny and Judy make changes separately and both push up. Then Judy has to resolve. 
+1. Judy will do the final checks and submit that PR for approval by JF and Igor. 
+
+## Working on more than one project (working in more than one branch) -- need new page
+
+Chalktalk and watching demo of Kapunahele work in two branches, confirm where she's working, find work that got "lost" in another branch, etc. 
+
+
 # Future workshops
 1. Work through [Scenario 5](GitHub-Cookbook#scenario-5-a-writer-asked-me-to-review-hisher-work-which-heshe-has-pushed-to-expertsupportangular-how-do-i-collaborate-with-another-writer-on-the-same-md-file) (How do I collaborate with another writer on the same .md file?)
 1. Work through [Scenario 6](GitHub-Cookbook#scenario-6-how-do-i-copy-edit-an-engineers-work) (How do I copy edit an engineer’s work)
