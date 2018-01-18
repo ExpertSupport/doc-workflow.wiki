@@ -54,4 +54,4 @@ See {link to engineering docs on this}
 ## Validate published doc on aio (writer)
 
 ## Clean up project (writer)
-See {link}.
+See [Clean up after merge](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge).
