@@ -2,8 +2,8 @@ Docs Workflow and Tools Workshops
 
 # Schedule
 * Jan 12: Workshop 1 - Validate tools setup and permissions
-* Jan 17: Workshop 2 - Working on an open issue from start to finish (single writer flow, existing files)
-* Jan 18: Workshop 3 - Collaboration Pt 1 (commenting, sharing .md file with other writers)
+* Jan 17: Workshop 2 - Working on an open issue from start to finish (single writer flow, existing files, requesting peer or engineer review, incorporating review comments submitted from the Github client)
+* Jan 18: Workshop 3 - Collaboration Pt 1 (sharing .md files with other writers) and Working on multiple projects (branches)
 * Jan 23: Workshop 4 - Markdown, Adding new content (new files, navigation collaboration), maybe more on squashing
 * Jan 25: Workshop 5 - Collaboration Pt 2 (sharing .md files with an engineer)
 * Jan 30: Workshop 6 - Code snippet and example integration with docs (assumes eng is primary owner of ex code)
