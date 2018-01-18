@@ -38,7 +38,7 @@ This will create a diff on the GitHub for you to create a PR.
     This will add the files you have changed to your local repository and stages it for commit.  
     Note that `git add --all` only stages the files. It doesn’t add them to your repo.
 
-1. Commit your changes to the local repository using `git commit -m "docs(aio): your-commit-message"`.
+1. Commit your changes to the local repository using `git commit -m "docs: your-commit-message"`.
     This commits all of your changes in the current local branch. 
 
 
