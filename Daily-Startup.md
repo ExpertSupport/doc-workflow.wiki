@@ -34,6 +34,9 @@ To run `yarn`, open a new terminal and type
 Next, open a new tab or window in Terminal and type
 `yarn docs-watch`. Again, leave this window open. The watcher is running in the background.
 
+*NOTE:* To do these two steps at once in a single terminal window, run: `yarn serve-and-sync` 
+This doesn't always work, especially on Windows, but when it does it is more convenient to have just the one terminal running yarn.
+
 Open a third tab or window in Terminal. Use this screen for git commands as you work.
 
 Note: If you change branches, it's likely that one of the yarn commands will exit. Just restart it. If things still aren't rendering correctly in the browser, exit both of the commands and restart them.
