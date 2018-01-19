@@ -3,10 +3,12 @@ Docs Workflow and Tools Workshops
 # Schedule
 * Jan 12: Workshop 1 - Validate tools setup and permissions
 * Jan 17: Workshop 2 - Working on an open issue from start to finish (single writer flow, existing files, requesting peer or engineer review, incorporating review comments submitted from the Github client)
-* Jan 18: Workshop 3 - Collaboration Pt 1 (sharing .md files with other writers) and Working on multiple projects (branches)
-* Jan 23: Workshop 4 - Markdown, Adding new content (new files, navigation collaboration), maybe more on squashing commits, maybe cleaning up at the end of a project
+* Jan 18: Workshop 3 - Collaboration Pt 1 (sharing .md files with other writers) and Working on multiple projects (branches), cleaning up a project
+* Jan 23: Workshop 4 - git/github architecture and mental model (how do gurus think about these tools), maybe more on squashing commits, maybe how to maintain your own fork
 * Jan 25: Workshop 5 - Collaboration Pt 2 (sharing .md files with an engineer)
 * Jan 30: Workshop 6 - Code snippet and example integration with docs (assumes eng is primary owner of ex code)
+
+Note: Removed markdown from our training workshops. It's similar to many markup languages we've used, and there are good examples in the new ngmodules documentation. 
 
 # Workshop 1 Agenda
 
@@ -88,12 +90,21 @@ We'll focus on how to work on the same .md file, with ExpertSupport/angular as o
 1. Then let's create create a conflict. Denny and Judy make changes separately and both push up. Then Judy has to resolve. 
 1. Judy will do the final checks and submit that PR for approval by JF and Igor. 
 
+Reference [Scenario 5](GitHub-Cookbook#scenario-5-a-writer-asked-me-to-review-hisher-work-which-heshe-has-pushed-to-expertsupportangular-how-do-i-collaborate-with-another-writer-on-the-same-md-file) (How do I collaborate with another writer on the same .md file?)
+
+
 ## Working on more than one project (working in more than one branch) -- need new page
 
-Chalktalk and watching demo of Kapunahele work in two branches, confirm where she's working, find work that got "lost" in another branch, etc. 
+Chalktalk and watching demo of Kapunahele work in two branches, confirm where she's working, find work that got "lost" in another branch, etc.
 
+ 
+# Workshop 5: Collaborating with an engineer
 
-# Future workshops
-1. Work through [Scenario 5](GitHub-Cookbook#scenario-5-a-writer-asked-me-to-review-hisher-work-which-heshe-has-pushed-to-expertsupportangular-how-do-i-collaborate-with-another-writer-on-the-same-md-file) (How do I collaborate with another writer on the same .md file?)
-1. Work through [Scenario 6](GitHub-Cookbook#scenario-6-how-do-i-copy-edit-an-engineers-work) (How do I copy edit an engineer’s work)
+Learn how to collaborate with people who are working in different forks. This will also be important if we remove expertsupport/angular fork and each have our own. 
+
+* scenario 1 (easiest) = Engineer works on our branch. Engineers can push changes to our branches (once we have a PR on angular/angular) because they have appropriate write access to main repo. All we need to know here is how to review and merge those changes (which we've done within doc team, no different).
+
+* scenario 2 = We work on an engineer's branch and his/her PR. We can't push to their PR because we don't have write access to angular/angular. But...we can submit a PR to their branch. Ex: Oliver has his own fork and his branch and his PR. Pull down his latest. Make changes locally. Then you can open a PR against his branch in his fork. Then Olivier can merge in your changes. 
+
+Reference: [Scenario 6](GitHub-Cookbook#scenario-6-how-do-i-copy-edit-an-engineers-work) (How do I copy edit an engineer’s work)
 
