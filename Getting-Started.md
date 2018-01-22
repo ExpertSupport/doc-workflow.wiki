@@ -126,7 +126,8 @@ Once you have configured the GitHub and installed all the required tools, follow
       Expected version ">=1.3.2 <2.0.0".
       error Found incompatible module
 
-     This means that Yarn install is looking for a Yarn version range specified in the package.json file. 
+     This means that Yarn install is looking for a Yarn version range specified 
+     in the package.json file. 
      Run `brew upgrade yarn` to fix this error.
     </pre>
 
