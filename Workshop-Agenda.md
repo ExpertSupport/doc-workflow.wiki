@@ -4,9 +4,9 @@ Docs Workflow and Tools Workshops
 * Jan 12: Workshop 1 - Validate tools setup and permissions
 * Jan 17: Workshop 2 - Working on an open issue from start to finish (single writer flow, existing files, requesting peer or engineer review, incorporating review comments submitted from the Github client)
 * Jan 18: Workshop 3 - Collaboration Pt 1 (sharing .md files with other writers) and Working on multiple projects (branches), cleaning up a project
-* Jan 23: Workshop 4 - git/github architecture and mental model (Q&A with a guru), setting up and maintaining your own fork (no more expertsupport/angular), maybe more on squashing
-* Jan 25: Workshop 5 - Collaboration Pt 2 (sharing .md files with an engineer)
-* Jan 30: Workshop 6 - Code snippet and example integration with docs (assumes eng is primary owner of ex code)
+* Jan 24: Workshop 4 - Setting up and maintaining your own fork (instead of using expertsupport/angular)
+* Jan 25: Workshop 5 - Collaboration Pt 2: Sharing .md files with someone who is working in another fork/branch. Ex: Copy-editing .md file updates on a doc owned by an engineer, or providing inline edits/changes to .md files owned by another writer. _Bonus if we can get George: Q&A with an expert. git/github architecture and mental model, tips, tricks. _
+* Jan 30: Workshop 6 - Code snippet and example integration with docs (assumes eng is primary owner of ex code) _Might need to reschedule due to a couple open process issues and need for an engineer with an example to work with on this workhshop._
 
 Note: Removed markdown from our training workshops. It's similar to many markup languages we've used, and there are good examples in the new ngmodules documentation. 
 
