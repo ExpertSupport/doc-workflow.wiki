@@ -5,7 +5,8 @@ To get your work reviewed by peers:
 
 ### Step 2: Check your PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
 
- 1. Ensure all Travis notices are green at bottom of comment thread. No build issues. If it's not all green, first check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker channel to see if there are global travis issues. Final troubleshooting: It's you. Why? Need Kapunahele, George, or Pete.
+ 1. Ensure that `Travis CI` and `Circle CI` are green at bottom of the comment thread. If it's not all green, check the `Details` link (on the right side of the status) and look at the logs. 
+Check that things work locally and your current files locally match what's in the PR. If they match and work for you, then check with Jennifer or #caretaker channel to see if there are global travis issues. Final troubleshooting: It's you. Why? Need Kapunahele, George, or Pete.
 
 ### Step 3: Assign reviewers to your PR (if not already assigned by JF).
 
