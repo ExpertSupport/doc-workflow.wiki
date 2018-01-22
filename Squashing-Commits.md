@@ -20,8 +20,8 @@ This will open up a text editor with a file that lists all the commits in your b
 
  4. Push your changes to remote.
 
-**Note**: If you've already pushed commits to GitHub, and then squash them locally, you will have to force the push to your branch.
+**Note**: If you've already pushed commits to GitHub, and then squash them locally, you will have to force the push to your branch. 
 
 ```sh
-$ git push origin branch-name --force
+$ git push origin branch-name --force-with-lease
 ```
