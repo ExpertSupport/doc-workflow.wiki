@@ -28,11 +28,11 @@ Rebase your branches on a regular basis.
 
 ### Step 3: Run yarn
 
-To run `yarn`, open a new terminal and type 
-`yarn start`. This turns on the compiler that watches your local folder for changes, translates the markdown to html, and displays the result in your browser. Don't ^C out of this command until you're done for the day. 
-
+Open a new terminal and type `yarn start`. 
+This starts the script specified in `package.json`, which calls other scripts/programs.
 Next, open a new tab or window in Terminal and type
-`yarn docs-watch`. Again, leave this window open. The watcher is running in the background.
+`yarn docs-watch`.
+This turns on the compiler that watches your local folder for changes, translates the markdown to html, and displays the result in your browser. Don't ^C out of this command until you're done for the day. 
 
 *NOTE:* To do these two steps at once in a single terminal window, run: `yarn serve-and-sync` 
 This doesn't always work, especially on Windows, but when it does it is more convenient to have just the one terminal running yarn.
