@@ -1,7 +1,7 @@
 
 This page lists the daily setup that you need to perform while contributing to Angular docs.
 
-
+** TODO : Update instructions to include instructions for updating fork.
 ### Step 1: Pull down master. 
 
 * On master: `git pull`. 
