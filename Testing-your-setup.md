@@ -37,7 +37,8 @@ The best way to know your setup is working is to make an edit to the docs and pu
 
 **In terminal:**
 
-1. In `aio` do `yarn start`
+1. In `aio` do `yarn setup`
+1. `yarn start`
 1. Open a new terminal tab or window in the same directory.
 1. `yarn docs-watch` in new tab.
 1. Open a third tab or window so you can issue git commands as you work. 
