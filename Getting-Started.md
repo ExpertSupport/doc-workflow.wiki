@@ -118,20 +118,6 @@ Once you have configured the GitHub and installed all the required tools, follow
 
 1. `git clone https://github.com/ExpertSupport/angular.git`
 1. `cd angular`
-1. `yarn`
-    <pre>Sometimes when you run Yarn, it will throw an error similar to the following:
-     
-     Validating package.json... 
-      error angular-srcs@5.2.0: The engine "yarn" is incompatible with this module. 
-      Expected version ">=1.3.2 <2.0.0".
-      error Found incompatible module
-
-     This means that Yarn install is looking for a Yarn version range specified 
-     in the package.json file. 
-     Run `brew upgrade yarn` to fix this error.
-    </pre>
-
-
 1. `cd aio`
 1. `yarn setup`
 1. `yarn start`
