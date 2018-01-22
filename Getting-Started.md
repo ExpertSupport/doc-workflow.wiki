@@ -63,7 +63,7 @@ Test npm and node installation by running ```npm -v``` and ```node -v```.
 
 ### Install Yarn
 
-[Yarn](https://yarnpkg.com/en/) is a package manager that in the case of the angular repo, enables automatic translation of your Markdown files to HTML for display. With Yarn watching your files, you can edit in Markdown and immediately see the result in your browser. The [Yarn installation page](https://yarnpkg.com/lang/en/docs/install/) contains more info, including the instructions for installation on other operating systems.
+[Yarn](https://yarnpkg.com/en/) is a package manager that runs scripts defined in `package.json` file. With Yarn watching your files, you can edit in Markdown and immediately see the result in your browser. The [Yarn installation page](https://yarnpkg.com/lang/en/docs/install/) contains more info, including the instructions for installation on other operating systems.
 
 You can install Yarn through the Homebrew package manager. 
 
@@ -107,7 +107,7 @@ On a mac, `sudo` is a way to make your OS execute a command when you don't techn
 You shouldn't have to use `sudo` for anything with the Angular repo, so even if you get one of these errors, go do this fix.
 For setting up the GitHub and tools required, see the [Required Installations and Configurations](installations.md) doc.
 
-You also need a foundation in the tools to work on the Angular docs. To learn more about the tools used to develop Angular docs, see [Learning tasks](learning-tasks.md).
+You also need a foundation in the tools to work on the Angular docs. To learn more about the tools used to develop Angular docs, see [Learning tasks](https://github.com/ExpertSupport/doc-workflow/blob/master/learning-tasks.md).
 
 
 ## Angular.io. Repo Setup
