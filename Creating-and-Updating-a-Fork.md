@@ -4,6 +4,8 @@ This page shows how to create your own fork of angular/angular repo and keep it 
 
 ### Step 1: On GitHub, navigate to the angular/angular repository.
 ### Step 2: Click `Fork` located at the top-right of the page.
+When it asks "Where should we fork this repository?", choose your user icon. 
+Once it finishes forking, you’ll be taken to your copy of the angular/angular repository.
 
 Now you have fork to the angular/angular repo.
 
