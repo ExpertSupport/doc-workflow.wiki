@@ -7,7 +7,7 @@ This page shows how to create your own fork of angular/angular repo and keep the
 
 Now you have fork to the angular/angular repo.
 
-## One time set-up for syncing fork
+## One-time setup 
 
 ### Step 1: Create a local clone of your fork
 
