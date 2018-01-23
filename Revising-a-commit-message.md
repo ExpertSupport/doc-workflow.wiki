@@ -14,6 +14,6 @@ Note: You have just changed history in git. When you push to GitHub, you must fo
 
 1. Enter `git push -f`
 
-1. Check the PR on GitHUb (Commits tab) to make confirm that the right thing happened.
+1. Check the PR on GitHub (Commits tab) to make confirm that the right thing happened.
 
 
