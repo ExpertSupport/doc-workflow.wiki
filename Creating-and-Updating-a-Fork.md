@@ -8,26 +8,47 @@ This page shows how to create your own fork of angular/angular repo and keep the
 Now you have fork to the angular/angular repo.
 
 ## One-time setup 
+Before you can sync, you need to setup a remote that points to the upstream repository if you don't have it already.
 
 ### Step 1: Create a local clone of your fork
 
-### Step 2: Check the current remotes and add a remote to the upstream repository.
+### Step 2: Add a remote to the upstream repository.
 
 In terminal:
-```$ git remote -v```
+```$ git remote -v``` to see the current remotes in your local repository.
 
 If you don't see your upstream in the above-listed remotes, you need to add a remote to the upstream repository.
+
 ```$ git remote add upstream https://github.com/otheruser/repo.git```
 
 
-Tip: Syncing your fork only updates your local copy of the repository; it does not update your repository on GitHub.
+
 
 Now, verify the newly added upstream.
+
  In terminal:
 ```$ git remote -v```
 
 ## Keep your fork in sync with upstream
 
-It's good practice to regularly sync your fork with the upstream repository.
+It's good practice to regularly sync your fork with the upstream repository. Follow the steps below to keep you fork updated on a regular basis.
 
+### Step 1: Go to your current project directory.
+### Step2 : Fetch branches and updates from the upstream repository.
+### Step3 : Checkout master
+### Step 4: Sync your local repository with the upstream.
+This involves two steps: first, fetch from remote and then merge the desired branch into your local branch.
+ #### Fetching
+Fetching from the remote repository will bring in its branches and their respective commits. After fetch, we will have upstream's master branch stored in our local branch.
 
+#### Merging
+
+After you fetch from the upstream, merge the desire branch changes into our local branch. This brings your fork's master branch into sync with the upstream repository, without losing your local changes.
+
+*Important Syncing your fork only updates your local copy of the repository; it does not update your repository on GitHub. So, 
+next you have to push this to your GitHub Fork.
+
+### Step 5:Push your changes to your GitHub fork
+To push your changes to online repository (master), in terminal run:
+
+```git push origin master```
