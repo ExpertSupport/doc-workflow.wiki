@@ -5,6 +5,7 @@
 * [Daily Shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down)
 * [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
 * [Iterating on a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project)
+* [Creating and updating a fork](https://github.com/ExpertSupport/doc-workflow/wiki/Creating-and-Updating-a-Fork)
 * [Collaborating on .md Files](https://github.com/ExpertSupport/doc-workflow/wiki/Collaborating-on-.md-Files)
 * [Squashing Commits](https://github.com/ExpertSupport/doc-workflow/wiki/Squashing-Commits)
 * [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
