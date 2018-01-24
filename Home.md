@@ -3,6 +3,7 @@ Welcome to the doc-workflow wiki!
 1. [Workflow for Open Issues](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow:-Open-Issues)
 1. [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
 1. [Testing your Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Testing-your-setup)
+1. [Creating and Updating your Fork](https://github.com/ExpertSupport/doc-workflow/wiki/Creating-and-Updating-a-Fork)
 1. [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
 1. [Daily Work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)
 1. [Daily Shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down)
