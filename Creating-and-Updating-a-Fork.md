@@ -16,6 +16,12 @@ Now you have fork to the angular/angular repo.
 Before you can sync, you need to set up a remote that points to the upstream repository if you don't have one already.
 
 ### Step 1: Create a local clone of your fork
+       * On GitHub, navigate to your fork of the angular/angular repository.
+       * Click the `Clone`  button under the repository name.
+       * In the Clone with HTTPs section, click to copy the clone URL for the repository.
+       * In a terminal, type git clone and paste the URL you copied in the previous step.
+         
+          ```git clone https://github.com/your-github-username/angular.git```
 
 ### Step 2: Add a remote to the upstream repository.
 
@@ -26,7 +32,7 @@ Before you can sync, you need to set up a remote that points to the upstream rep
 
     * If you don't see angular/angular upstream in the above-listed remotes, you need to add a remote to the upstream repository. In terminal:
 
-    ```$ git remote add upstream https://github.com/otheruser/repo.git```
+    ```$ git remote add upstream https://github.com/angular/angular.git```
 
    * Now, verify the newly added upstream.
     
