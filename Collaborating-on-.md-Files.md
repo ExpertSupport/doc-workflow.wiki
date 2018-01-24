@@ -41,4 +41,4 @@ git push peerBupstream <peer-B-branchname>
 ### Step 6. Create a PR against peer-B's branch
 We cannot push to peer-B's existing PR as we don't have write access to angular/angular. But we can create a PR to their branch. (TODO - How)
 
-Step 7. peer-B review's changes to his branch and merges it.
+### Step 7. peer-B review's changes to his branch and merges it.
