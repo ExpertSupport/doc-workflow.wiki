@@ -1,9 +1,9 @@
 
 
-Assume that your peer-B (engineer) has his own fork, branch, and a PR. 
+
 
 ## Scenario 1: Collaborate with an engineer on his branch. 
-
+Assume that peer-B (engineer) has his own fork, branch, and a PR. 
 ### Step 1. Add a remote to peer-B's fork.
 While adding remotes, give a meaningful name that identifies whose remote you are pointing to. For example, when you are pointing to peer-B's remote, you can give the remote name as "peerBupstream".
 
@@ -47,8 +47,8 @@ We cannot push to peer-B's existing PR as we don't have write access to angular/
 
 ### Step 1. Engineer adds a remote to writer's fork.
 ### Step 2. Engineer fetches the writer's remote branch and makes the necessary edits.
-### Step 3. Engineer pushes his changes back to writer's branch.
-### Step 4. Writer pulls down the changes made by the engineer to her local.
+### Step 3. Engineer pushes his changes up to writer's branch in GitHub fork.
+### Step 4. Writer pulls down the changes to her local.
 * In terminal, run:
 ```sh
      git pull origin <your-branch-name>
