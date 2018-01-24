@@ -3,7 +3,10 @@ This page shows how to create your own fork of angular/angular repo and keep it 
 ## Creating a Fork
 
 ### Step 1: On GitHub, navigate to the angular/angular repository.
+
 ### Step 2: Click `Fork` located at the top-right of the page.
+![fork-button](https://github.com/ExpertSupport/doc-workflow/blob/master/img/fork-button.png)
+
 When it asks "Where should we fork this repository?", choose your user icon. 
 Once it finishes forking, you’ll be taken to your copy of the angular/angular repository.
 
@@ -18,6 +21,8 @@ Before you can sync, you need to set up a remote that points to the upstream rep
 
    * In terminal:
      ```$ git remote -v``` to see the current remotes in your local repository.
+     
+      ![remote](https://github.com/ExpertSupport/doc-workflow/blob/master/img/intial-remote.png)
 
     * If you don't see angular/angular upstream in the above-listed remotes, you need to add a remote to the upstream repository.
 
@@ -26,6 +31,7 @@ Before you can sync, you need to set up a remote that points to the upstream rep
    * Now, verify the newly added upstream.
     
      ```$ git remote -v```
+       
 
 ## Keep your fork in sync with upstream
 
