@@ -32,7 +32,7 @@ Before you can sync, you need to set up a remote that points to the upstream rep
     
      ```$ git remote -v```
        
-
+![remote](https://github.com/ExpertSupport/doc-workflow/blob/master/img/verify-remote.png)
 ## Keep your fork in sync with upstream
 
 It's good practice to regularly sync your fork with the upstream repository. Follow the steps below to keep you fork updated on a regular basis.
@@ -47,12 +47,17 @@ This involves two steps: first, fetch from remote and then merge the desired bra
 
 Fetching from the remote repository will bring in its branches and their respective commits. After fetch, we will have upstream's master branch stored in our local branch.
 
+In terminal run: ```git fetch upstream```
+
+![fetch](https://github.com/ExpertSupport/doc-workflow/blob/master/img/git-fetch.png)
+
 #### Merging
 
-After you fetch from the upstream, merge the desired branch changes into our local branch. This brings your local repository's master branch into sync with the upstream repository, without losing your local changes.
+After you fetch from the upstream, merge the desired branch changes into our local branch. This brings your local repository's branch into sync with the upstream repository, without losing your local changes.
 
-*Important:* Syncing your fork only updates your local copy of the repository; it does not update your repository on GitHub. So, 
-next you have to push this to your GitHub Fork.
+In terminal run: ```git merge upstream/master```
+
+*Important:* Syncing your fork only updates your local copy of the repository; it does not update your repository on GitHub. So, now you have to push this to your GitHub Fork.
 
 ### Step 5:Push your changes to your GitHub fork
 To push your changes to online repository (master), in terminal run:
