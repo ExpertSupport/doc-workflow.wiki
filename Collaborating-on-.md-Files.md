@@ -132,7 +132,7 @@ into their remote branch, at which point the remote branch on the peer's fork, t
 your fork and your local branch are all in sync. Later, the peer pushed more changes to their remote
 branch and now you want to add yet more changes yourself.
 
-Since you remote and local branches are not any more up-to-date with your peer's remote branch, you
+Since your remote and local branches are not any more up-to-date with your peer's remote branch, you
 need to update them first. Run the following commands:
 
 ```
