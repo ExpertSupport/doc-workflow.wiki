@@ -158,14 +158,4 @@ shorter form `git push` to push to _your_ fork.
 
 
 
-## Scenario 2: Engineer works on writer's branch
 
-### Step 1. Engineer adds a remote to writer's fork.
-### Step 2. Engineer fetches the writer's remote branch and makes the necessary edits.
-### Step 3. Engineer pushes his changes up to writer's branch in GitHub fork.
-### Step 4. Writer pulls down the changes to her local.
-* In terminal, run:
-```sh
-     git pull origin <your-branch-name>
-```
-### Step 5. Writer reviews the changes and creates a PR for the change.
