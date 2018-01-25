@@ -92,7 +92,7 @@ Since you do not have the rights to update the peer's branch on their fork direc
 a pull request against their fork/branch. The peer can then review the changes and merge the pull
 request, thus updating their branch with your changes.
 
-There are several ways to create a pull request (TODO: Add link to docs).
+There are several ways to create a [pull request](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project#step-4-create-a-pr-and-link-it-with-the-issue-number).
 Just make sure that you choose your peer's fork and branch as "target" and the branch on _your_ fork as
 the "source".
 
@@ -156,6 +156,22 @@ shorter form `git push` to push to _your_ fork.
 > - [git-pull](https://git-scm.com/docs/git-pull)
 > - [git-push](https://git-scm.com/docs/git-push)
 
+## Scenario 2:  An engineer (peerB) collaborating with your branch
+
+This is an alternative option for an engineer when collaborating with your branch.
+
+You must have an open PR against angular/angular for this alternative option. 
+
+### Step 1. peerB adds a remote to your fork.
+### Step 2. peerB fetches the writer's remote branch 
+### Step 3. peer B creates a local branch based on your branch and makes the necessary edits.
+### Step 3. peerB pushes changes back to your branch in GitHub fork and that will propagate changes to your PR.
+### Step 4. Pull down peerB's changes to your local.
+* In terminal, run:
+```sh
+     git pull origin <your-branch-name>
+```
+### Step 5. Review the changes and request for merge.
 
 
 
