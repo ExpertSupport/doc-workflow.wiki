@@ -29,7 +29,7 @@ git remote add peerB https://github.com/peerB/angular
 
 ## Step 2. Fetch a branch from a peer's fork.
 
-Once you have added a peer's fork as a remote, you can "clone" one of their branches locally by
+Once you have added a peer's fork as a remote, you can `clone` one of their branches locally by
 running the following commands:
 
 ```
@@ -93,7 +93,7 @@ a pull request against their fork/branch. The peer can then review the changes a
 request, thus updating their branch with your changes.
 
 There are several ways to create a pull request (TODO: Add link to docs).
-Just make sure that you choose your peer's fork and branch "target" and the branch on _your_ fork as
+Just make sure that you choose your peer's fork and branch as "target" and the branch on _your_ fork as
 the "source".
 
 **Note:**
