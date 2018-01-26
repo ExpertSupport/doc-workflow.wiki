@@ -41,6 +41,11 @@ This will create a diff on the GitHub for you to create a PR.
 1. Commit your changes to the local repository using `git commit -m "docs: your-commit-message"`.
     This commits all of your changes in the current local branch. 
 
+> Relevant git commands:
+> - [git-status](https://git-scm.com/docs/git-status)
+> - [git-add](https://git-scm.com/docs/git-add)
+> - [git-commit](https://git-scm.com/docs/git-commit)
+
 
 ### Step 4 - Repeat Steps 2 & 3 as many times as necessary.
 
@@ -55,5 +60,8 @@ When you're ready to quit for a while, push your changes up to GitHub.
     This pushes your changes to the corresponding branch on GitHub from where you cloned your repository. 
 
 If you are pushing from your feature branch for the first time, your feature branch doesn't exist on GitHub yet and you will get an error message. The error message will contain the exact syntax for the push command you should use in such case. It will be similar to:  `git push --set-upstream origin name-of-your-branch`. 
+
+> Relevant git commands:
+> - [git-push](https://git-scm.com/docs/git-push)
 
 
