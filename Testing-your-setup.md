@@ -8,6 +8,7 @@ You followed all of the instructions in the "Setting Up Your Work Environment" o
 
 1. Go to the [angular/angular repo in GitHub](https://github.com/angular/angular). 
 1. Look in the upper right corner of the window. If you are logged in, you'll see your picture. Click the down arrow next to your picture to verify the account under which you are logged in. ![account name](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-login-menu.png)
+
 * If you don't have an account, create one. {link}
 * If you're not logged in, log in. 
 * If you're logged in under an account that you don't use for Angular work, then log out and log in under that account. 
@@ -20,7 +21,7 @@ Check your GitHub profile to ensure that your account is configured for (require
 1. In the Personal Settings, choose Security.
 1. Ensure that the Two-Factor Authentication status is set to on. 
  
-![2FA]((https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-2FA.png)
+![2FA](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-2FA.png)
 
 If you are not, see the GitHub help topic [Securing your account with two-factor authentication](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/). The help offers several options for settings up 2FA. The easiest is "Configuring two-factor authentication via text message," but it requires that you always have your phone nearby to receive text messages when you log into GitHub. 
 
@@ -28,13 +29,18 @@ If you are not, see the GitHub help topic [Securing your account with two-factor
 
 Go to your profile. In the left column, check to see if you have the Angular and Expert Support logos under "Organizatons". 
 
-If you aren't in Expert Support, send a Slack message to @kapunahelewong to request adding you. If you aren't in Angular, send a Slack message to @jenniferfell, and she will request access for you. 
+![Organization from profile](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-org-prof.png)
 
 For more details:
 1. Look in the upper right corner of the window. Click the down arrow next to your picture. 
 1. From the menu, choose Your profile. 
 1. In the Personal Settings, choose Organizations.
 1. Ensure that Expert Support and Angular are in your list of organizations. 
+
+![Organization from settings](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-org-details.png)
+
+If you aren't in Expert Support, send a Slack message to @kapunahelewong to request adding you. If you aren't in Angular, send a Slack message to @jenniferfell, and she will request access for you. 
+
 
 
 ## Testing your Angular permissions.
