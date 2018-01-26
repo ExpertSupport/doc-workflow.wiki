@@ -4,9 +4,11 @@ When you are ready for Final approval:
 
 ### Step 2: Associate Issue (if needed)
 If the PR fixes/closes and Issue, the final commit message must have "Closes #(issue_num)" on a separate line, with a blank line above it. For example:
-  `docs: add notes on email used for CLA
 
-   Closes #20034' 
+`docs: add notes on email used for CLA`
+` `
+`Closes #20034`
+ 
 This associates the commit with the issue, so that when the commit is merged, the associated issue is automatically marked as fixed.
 
 ### Step 3: Assign approval reviewers to your PR (if not already assigned by JF). 
