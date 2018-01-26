@@ -2,9 +2,9 @@
 This page lists the daily setup that you need to perform while contributing to Angular docs.
 
 ** TODO : Update instructions to include instructions for updating fork.
-### Step 1: Pull down master. 
+### Step 1. Maintain your angular/angular fork
 
-* On master: `git pull`. 
+Follow the steps in [keep your fork in sync with upstream](https://github.com/ExpertSupport/doc-workflow/wiki/Create-and-Maintain-a-Fork#keep-your-fork-in-sync-with-upstream) to regulary maintain your fork.
 
 ### Step 2: Rebase all of your active branches
 
