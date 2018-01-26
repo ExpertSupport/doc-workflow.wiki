@@ -3,14 +3,14 @@
 If you are starting a new project, make sure you have already created a feature branch to work on.
 In terminal, type `git branch` to make sure that you are in the correct feature branch for the project you are working in.
 
-### Step 1 - Open VSC with files you want to work on
+### Step 1. Open VSC with files you want to work on
 
 Quick version: In a Terminal window, `cd` to the directory you are working in, enter the command `code .` 
 This opens all of the files in that directory.
 
 Longer version: Open VSC from the Finder, navigate to the right folder, and open the files/folders you want. 
 
-### Step 2 - Edit files
+### Step 2. Edit files
 
 You can create new files, edit files, delete files, etc. Save them as you work.
 
@@ -25,7 +25,7 @@ To do so, you need to make a change in a file so git sees there’s something to
 
 This will create a diff on the GitHub for you to create a PR.
 
-### Step 3 - Review and commit your work
+### Step 3. Review and commit your work
 
 1. Open browser (Chrome works best.)
 
@@ -47,9 +47,9 @@ This will create a diff on the GitHub for you to create a PR.
 > - [git-commit](https://git-scm.com/docs/git-commit)
 
 
-### Step 4 - Repeat Steps 2 & 3 as many times as necessary.
+### Step 4. Repeat Steps 2 & 3 as many times as necessary.
 
-### <a id='push'>Step 5 - Push your work up to GitHub </a>
+### Step 5. Push your work up to GitHub </a>
 
 Note: As a backup, copy your changes to another directory locally before doing a `git push`. This is just an optional step to make sure that your work is backed up locally if something goes wrong during git process.
 
