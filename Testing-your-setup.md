@@ -7,7 +7,7 @@ You followed all of the instructions in the "Setting Up Your Work Environment" o
 ### Do you have an account? 
 
 1. Go to the [angular/angular repo in GitHub](https://github.com/angular/angular). 
-1. Look in the upper right corner of the window. If you are logged in, you'll see your picture. Click the down arrow next to your picture to verify the account under which you are logged in. 
+1. Look in the upper right corner of the window. If you are logged in, you'll see your picture. Click the down arrow next to your picture to verify the account under which you are logged in. ![Account Menu](img/setup-test-login-menu.png)
 * If you don't have an account, create one. {link}
 * If you're not logged in, log in. 
 * If you're logged in under an account that you don't use for Angular work, then log out and log in under that account. 
