@@ -14,8 +14,30 @@ You need the following environment setup to work on the Angular docs:
 Follow the instructions below to set up GitHub and associated tools required to contribute to Angular docs.
 
 ### Create an account at GitHub
-* Go to https://github.com/. 
-* If you have an account, log in. If you don't have an account, create one and log in.
+
+The first thing you need is a GitHub account to use for the Angular project. GitHub is used for source file management and collaboration. It's also used to track and address documentation defects and requests. 
+
+You can use an existing GitHub account or create one for this project. We recommend creating a new one for this project, so that project visibility and history is not mixed with personal work or other client work. 
+
+To create an account:
+1. Go to https://github.com/. 
+1. If already have an account, make sure that you are logged out of that account. If you are logged in, you'll see your profile image in the upper right corner. To log out, click the arrow next to your picture and choose Sign out. 
+1. Follow the GitHub instructions to create a new account. 
+
+### Get access to the Angular repo in GitHub
+
+To ensure appropriate access to the Angular GitHub repo, your GitHub account must be added to the Expert Support and Angular groups. 
+
+Contact Jennifer Fell or Kapunahele Wong to request access to Expert Support group. They will request access to the Angular group on your behalf. When you contact them, please provide your GitHub account name (such as @jenniferfell) and associated email address. 
+
+### Set up your GitHub account
+
+
+To create an account:
+1. Go to https://github.com/. 
+1. If already have an account, make sure that you are logged out of that account. If you are logged in, you'll see your profile image in the upper right corner. To log out, click the arrow next to your picture and choose Sign out. 
+1. Follow the GitHub instructions to create a new account. 
+
 
 ### Install git
 * [Git](https://git-scm.com/). This is a local install that allows you to create and maintain git projects.
