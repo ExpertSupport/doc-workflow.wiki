@@ -1,7 +1,7 @@
-The lesson assumes that you have already cloned [ExpertSupport/angular](https://github.com/ExpertSupport/angular) and you are assigned an open issue.
+The lesson assumes that you have already cloned your fork of angular/angular repo and you are assigned an open issue.
 
-### Step 1: Do your [daily setup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup).
-### Step 2: Create a feature branch.
+### Step 1. Do your [daily setup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup).
+### Step 2. Create a feature branch.
 
 * In Terminal:
 
@@ -9,10 +9,10 @@ The lesson assumes that you have already cloned [ExpertSupport/angular](https://
 $ git checkout -b name-of-your-new-branch
 ```
 
-### Step 2: Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
+### Step 3. Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
 
-### Step 3: In you localhost review the contents to make sure it is shown as expected.
-### Step 4: Create a PR and link it with the issue number
+### Step 4.In you localhost review the contents to make sure it is shown as expected.
+### Step 5. Create a PR and link it with the issue number
 
 1. Go to your repo on GitHub.
 1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place. 
