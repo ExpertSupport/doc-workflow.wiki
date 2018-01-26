@@ -17,7 +17,7 @@ You followed all of the instructions in the "Setting Up Your Work Environment" o
 
 Check your GitHub profile to ensure that your account is configured for (requires) Two-factor Authentication:
 1. Look in the upper right corner of the window. Click the down arrow next to your picture. 
-1. From the menu, choose Your profile. 
+1. From the menu, choose Settings. ![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
 1. In the Personal Settings, choose Security.
 1. Ensure that the Two-Factor Authentication status is set to on. 
  
@@ -27,13 +27,15 @@ If you are not, see the GitHub help topic [Securing your account with two-factor
 
 ### Are you connected to Angular and Expert Support? 
 
-Go to your profile. In the left column, check to see if you have the Angular and Expert Support logos under "Organizatons". 
+Go to your profile. ![Account Profile menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-profile.png)
+
+In the left column, under your name and picture, check to see if you have the Angular and Expert Support logos under "Organizatons". 
 
 ![Organization from profile](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-org-prof.png)
 
 For more details:
 1. Look in the upper right corner of the window. Click the down arrow next to your picture. 
-1. From the menu, choose Your profile. 
+1. From the menu, choose Settings. 
 1. In the Personal Settings, choose Organizations.
 1. Ensure that Expert Support and Angular are in your list of organizations. 
 
