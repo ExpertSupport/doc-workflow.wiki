@@ -21,5 +21,5 @@ $ git checkout -b name-of-your-new-branch
     * If you are planning to work on a PR for some time, add [WIP] prefix in title/description as shown below:
  ![WIP-title](https://github.com/ExpertSupport/doc-workflow/blob/master/img/wip-img.png)
 1. click “Create pull request”. 
-### Step 5: Review the PR to make sure that all the details are shown as expected.
-### Step 6: [Continue to work on your project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project) until the issue is marked for merge.
+### Step 6. Review the PR to make sure that all the details are shown as expected.
+### Step 7. [Continue to work on your project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project) until the issue is marked for merge.
