@@ -7,7 +7,7 @@ You followed all of the instructions in the "Setting Up Your Work Environment" o
 ### Do you have an account? 
 
 1. Go to the [angular/angular repo in GitHub](https://github.com/angular/angular). 
-1. Look in the upper right corner of the window. If you are logged in, you'll see your picture. Click the down arrow next to your picture to verify the account under which you are logged in. ![account name](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-login-menu.png)
+1. Look in the upper right corner of the window. If you are logged in, you'll see your picture. Click the down arrow next to your picture to verify the account under which you are logged in. ![account name](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-name.png)
 
 * If you don't have an account, create one. {link}
 * If you're not logged in, log in. 
@@ -47,10 +47,12 @@ If you aren't in Expert Support, send a Slack message to @kapunahelewong to requ
 
 ### Did you sign the "Contributor License Agreement" with Google?
 
-{How test}
+1. Go to the "Signing the CLA" section of [CONTRIBUTING](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#cla).
+1. Follow the link for [individuals](http://code.google.com/legal/individual-cla-v1.0.html). 
+1. Scroll to the bottom of the "Google Individual Contributor License Agreement" and click the button Managing Your Agreements. If this button does not appear, then you have not signed the CLA. {do this}
+1. Verify your information in the Contributor License Agreements page.
 
-If you have not signed yet, {do this}.
-
+![Test CLA](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-CLA.png)
 
 ## Testing your setup
 
