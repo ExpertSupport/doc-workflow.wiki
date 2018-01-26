@@ -6,13 +6,19 @@ You followed all of the instructions in the "Setting Up Your Work Environment" o
 
 ### Do you have an account? 
 
-Log in to GitHub. 
+1. Go to the [angular/angular repo in GitHub](https://github.com/angular/angular). 
+1. Look in the upper right corner of the window. If you are logged in, you'll see your picture. Click the down arrow next to your picture to verify the account under which you are logged in. 
+* If you don't have an account, create one. {link}
+* If you're not logged in, log in. 
+* If you're logged in under an account that you don't use for Angular work, then log out and log in under that account. 
+ 
+### Are you set up for Two Factor Authentication (2FA)?
 
-If you can't log in, create a GitHub account. {link}
-
-### Are you set up for 2 Factor Authentication (2FA)?
-
-{How test}
+Check your GitHub profile to ensure that your account is configured for (requires) Two-factor Authentication:
+1. Look in the upper right corner of the window. Click the down arrow next to your picture. 
+1. From the menu, choose Your profile. 
+1. In the Personal Settings, choose Security.
+1. Ensure that the Two-Factor Authentication status is set to on. 
 
 If you are not, {instructions about what to do to set it up.}
 
@@ -20,7 +26,14 @@ If you are not, {instructions about what to do to set it up.}
 
 Go to your profile. In the left column, check to see if you have the Angular and Expert Support logos under "Organizatons". 
 
-If you aren't in Expert Support, send a Slack message to @kapunahelewong to request adding you. If you aren't in Angular, send a Slack message to ?? to request adding you.
+If you aren't in Expert Support, send a Slack message to @kapunahelewong to request adding you. If you aren't in Angular, send a Slack message to @jenniferfell, and she will request access for you. 
+
+For more details:
+1. Look in the upper right corner of the window. Click the down arrow next to your picture. 
+1. From the menu, choose Your profile. 
+1. In the Personal Settings, choose Organizations.
+1. Ensure that Expert Support and Angular are in your list of organizations. 
+
 
 ## Testing your Angular permissions.
 
