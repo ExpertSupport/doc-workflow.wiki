@@ -11,7 +11,7 @@ $ git checkout -b name-of-your-new-branch
 
 ### Step 3. Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
 
-### Step 4.In you localhost review the contents to make sure it is shown as expected.
+### Step 4. In you localhost review the contents to make sure it is shown as expected.
 ### Step 5. Create a PR and link it with the issue number
 
 1. Go to your repo on GitHub.
