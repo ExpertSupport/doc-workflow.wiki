@@ -88,7 +88,7 @@ vim is the default editor. Alternatively, you can use Nano. It includes the basi
 
 emacs is also an option. 
 
-You can use any editor you like, including non-terminal ones like Visual Studio Code [Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) or Sublime Text.A terminal editor is easy because you stay in the same window.
+You can use any editor you like, including non-terminal ones like Visual Studio Code [Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) or Sublime Text. A terminal editor is easy because you stay in the same window.
 
 1. (Mac) Edit `.gitconfig` in your home directory with the following:
 
