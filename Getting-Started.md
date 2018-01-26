@@ -2,18 +2,18 @@ This page contains information for new contributors to the Angular doc who need 
 
 JF 01/16/18: We need to figure out how to better integrate the public information with ESI-specific details, doc-specific details, and other notes that help those of us who are new and may need more details than what is in the public information. We need to do this in a way that doesn't duplicate key details in the public information. Public includes: [Contributing to Angular](https://github.com/angular/angular/blob/master/CONTRIBUTING.md), [Building and Testing Angular](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md)
 
-# Setting Up Your Work Environment
- 
 You need the following environment setup to work on the Angular docs:
 
-* Github and tools setup.
-* Angular.io. repo setup.
+JF: Lets use this to provide a high level view of the main steps, with links to sections below. 
 
-## GitHub and Tools Setup
+1. Set up GitHub account
+1. Set up Git and Github
+1. Set up yarn and npm
+1. Set up Angular.io. repo setup.
 
-Follow the instructions below to set up GitHub and associated tools required to contribute to Angular docs.
+# Set up your GitHub account
 
-### Create an account at GitHub
+## Create a GitHub account
 
 The first thing you need is a GitHub account to use for the Angular project. GitHub is used for source file management and collaboration. It's also used to track and address documentation defects and requests. 
 
@@ -22,24 +22,48 @@ You can use an existing GitHub account or create one for this project. We recomm
 To create an account:
 1. Go to https://github.com/. 
 1. If already have an account, make sure that you are logged out of that account. If you are logged in, you'll see your profile image in the upper right corner. To log out, click the arrow next to your picture and choose Sign out. 
-1. Follow the GitHub instructions to create a new account. 
+1. Follow the GitHub instructions to create a new account. Please choose an account name that is easy to associate with your real name, such as a combination of your first and last names (jenniferfell, dennypbrown, jbogarthyde). 
 
-### Get access to the Angular repo in GitHub
+## Set up your GitHub account profile
+
+It's important to have a complete profile, so that others can easily recognize you, recognize your work, and contact you directly. 
+
+1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings. ![Account Settings menu option](img/setup-account-settings.png)
+1. Fill out your profile. Minimally include your full name and @ExpertSupport as the company. It's also good practice to include an email address, bio, and picture. 
+![Account profile page](img/setup-profile-01.png)
+1. Click Update Profile to save your changes. 
+
+## (Optional) Specify your preferring GitHub settings
+
+To configure your GitHub account:
+1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings. 
+1. In the left navigation, select Emails. GitHub allows you to specify one or more email addresses to notify when updates are made to issues and PRs that you own, contributed to, or are subscribed to. It also allows you to choose whether or not your email address is public. Because we don't have a shared address book with the Angular team, please consider making your email address public. A public email address makes it easier for Angular team members to contact you. 
+
+1. Notifications
+1. Click Update Profile to save your changes. 
+
+## 2FA Authentication setup 
+Google now requires 2-factor authentication (2FA) to be members of the Angular. 
+Go to [github in your browser](https://github.com/angular/angular) and follow instructions on the github article [Configuring two-factor authentication via text message](https://help.github.com/articles/configuring-two-factor-authentication-via-text-message) to set 2FA for your github account.
+
+#### Generate an API key
+[Generate a GitHub API key](https://github.com/settings/tokens) under “Personal Access Tokens”. You will need this for the Git command line. Leave the scopes unchanged.
+When you do a git push for the first time after setting up 2FA, you will be asked for a password. Use the token generated above for the password. 
+
+## Get access to the Angular repo in GitHub
 
 To ensure appropriate access to the Angular GitHub repo, your GitHub account must be added to the Expert Support and Angular groups. 
 
 Contact Jennifer Fell or Kapunahele Wong to request access to Expert Support group. They will request access to the Angular group on your behalf. When you contact them, please provide your GitHub account name (such as @jenniferfell) and associated email address. 
 
-### Set up your GitHub account
 
+# Set up GitHub and Tools
 
-To create an account:
-1. Go to https://github.com/. 
-1. If already have an account, make sure that you are logged out of that account. If you are logged in, you'll see your profile image in the upper right corner. To log out, click the arrow next to your picture and choose Sign out. 
-1. Follow the GitHub instructions to create a new account. 
+Follow the instructions below to set up GitHub and associated tools required to contribute to Angular docs.
 
-
-### Install git
+## Install git
 * [Git](https://git-scm.com/). This is a local install that allows you to create and maintain git projects.
 
 #### 2FA Authentication setup 
