@@ -1,7 +1,6 @@
 
 This page lists the daily setup that you need to perform while contributing to Angular docs.
 
-** TODO : Update instructions to include instructions for updating fork.
 ### Step 1. Maintain your angular/angular fork
 
 Follow the steps in [keep your fork in sync with upstream](https://github.com/ExpertSupport/doc-workflow/wiki/Create-and-Maintain-a-Fork#keep-your-fork-in-sync-with-upstream) to regulary maintain your fork.
