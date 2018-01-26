@@ -8,7 +8,7 @@ Follow the steps in [keep your fork in sync with upstream](https://github.com/Ex
 ### Step 2: Rebase all of your active branches
 
 Do this for every branch that has work in progress. 
-If you are starting a new project, go to [Step 3]().
+If you are starting a new project, go to [Step 3](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup#step-3-run-yarn).
 
 * On your branch: `git rebase origin/master`
 
