@@ -1,11 +1,38 @@
 ## Things to do to make this wiki better.
 
+# Edit: Getting Started and Testing Your Setup
+
+Both need an edit. Numbering doesn't start/stop correctly and graphics would be better if aligned with the hanging indent of text above (not left margin). 
+
+# Separate: Getting Started
+
+Separate into multiple pages with the same title prefix. Something like this:
+
+Getting Started: Overview
+Getting Started: Set up your GitHub account
+Getting Started: Set up Git 
+Getting Started: Set up yarn and npm
+Troubleshooting: Testing your setup
+
+Reason: 
+* It's pretty long
+* Someone might need to come back and just reconfigure Git or yarn. They probably won't need to set up their GitHub account again. 
+* It's useful to separate what any contributor would need to do (git, yarn, npm) from sections that have more ESI-specific details (account setup)
+* We might add other team-specific stuff, such as calendar, slack, and hangouts accounts and setup.
+
+
+# Titles - Gerund versus active 
+
 _Jennifer, please confirm that these are worth doing, or delete them._
 
 -[] Change gerunds in titles to active voice verbs. (E.g. "Getting drafts reviewed" `->` "Ask to have your draft reviewed"
 > This is a generally good practice in situations where there are steps in a process.
 
 > I notice that gerunds are overused in the current docs, so we might need to sell the idea to the Angular team that it is generally a good practice.  e.g. [Contributing to Angular](https://github.com/angular/angular/blob/master/CONTRIBUTING.md)
+
+JF response: Hmm. I like active (set up) when it's very specifically something that a user must do, in this order, as shown in the navigation. I like gerunds (setting up, troubleshooting, testing) when it's used more as look-up information, specific to a user's particular task at hand and the navigation is offer options for actions, not mandating a flow. 
+
+# Titles - Angular style
 
 -[] Fix page titles to conform to the author's style guide for Angular.
 > I think we are inconsistent now. I'm not sure which is right for page titles in the guide.
