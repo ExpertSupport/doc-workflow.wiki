@@ -25,7 +25,7 @@ Check your GitHub profile to ensure that your account is configured for (require
 
 If you are not, see the GitHub help topic [Securing your account with two-factor authentication](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/). The help offers several options for settings up 2FA. The easiest is "Configuring two-factor authentication via text message," but it requires that you always have your phone nearby to receive text messages when you log into GitHub. 
 
-### Are you connected to Angular and Expert Support? 
+### Are you a member of the Angular and Expert Support groups? 
 
 Go to your profile. ![Account Profile menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-profile.png)
 
