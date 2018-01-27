@@ -81,7 +81,7 @@ Contact Jennifer Fell or Kapunahele Wong to request access to Expert Support gro
 
 After they confirm that your account has been added to those groups, verify your group membership by logging into GitHub, going to your account settings, and checking your Organization settings. 
 
-![Account Settings Organization](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-org-details.png)
+![Account Settings Organization](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-org-details.png)
 
 
 # Set up GitHub and Tools
