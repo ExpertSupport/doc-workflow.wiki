@@ -29,16 +29,24 @@ To create an account:
 It's important to have a complete profile, so that others can easily recognize you, recognize your work, and contact you directly. 
 
 1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
-1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings. ![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings. 
+
+![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
+
 1. Fill out your profile. Minimally include your full name and @ExpertSupport as the company. It's also good practice to include an email address, bio, and picture. 
+
 ![Account profile page](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-profile-01.png)
+
 1. Click Update Profile to save your changes. 
 
 ## (Optional) Specify your preferring GitHub settings
 
 To configure your GitHub account:
 1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
-1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings.  ![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings.  
+
+![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
+
 1. In the left navigation, select Emails. GitHub allows you to specify one or more email addresses to notify when updates are made to issues and PRs that you own, contributed to, or are subscribed to. It also allows you to choose whether or not your email address is public. Because we don't have a shared address book with the Angular team, please consider making your email address public. A public email address makes it easier for Angular team members to contact you. 
 
 ![Account Settings Email](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-email.png)
@@ -58,16 +66,23 @@ Google requires two-factor authentication (2FA) for all members of the Angular g
 You will need this for the Git command line. 
 
 1. Log into [GitHub](https://github.com/angular/angular).
-1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings.  ![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings.  
+
+![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
+
 1. In the left navigation, select Developer settings. 
 1. In the Developer settings window, in the left navigation, choose [Personal access tokens](https://github.com/settings/tokens).
 1. Click Generate new token. 
-![Personal Access Token](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-new-token.png)
 1. Enter a description for the token, leave the scopes unchanged, scroll to the bottom of the page, and click Generate token. 
+
+![Personal Access Token](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-new-token.png)
+
 1. GitHub returns a new token. COPY this token to the clipboard and IMMEDIATELY paste it into and save it in a secure location (text file, Evernote file, wherever you can find it again when you need to enter it into Git at the command line). 
+
 ![Personal Access Token](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-token-confirm-copy.png)
 
 If you ever need to regenerate your token, you can return to this settings page and click Edit. You cannot ever recover the original token. 
+
 ![Personal Access Token](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-token-list.png)
 
 When you do a git push for the first time after setting up 2FA, you will be asked for a password. Use the token generated above for the password. 
