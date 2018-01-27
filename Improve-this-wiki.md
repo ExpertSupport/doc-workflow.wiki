@@ -2,7 +2,7 @@
 
 ### Edit: Getting Started and Testing Your Setup
 
-Both need an edit. Numbering doesn't start/stop correctly and graphics would be better if aligned with the hanging indent of text above (not left margin). 
+Both need an edit. Numbering doesn't start/stop correctly and graphics would be better if aligned with the hanging indent of text above (not left margin). Font for UI labels? 
 
 ### Separate: Getting Started
 
