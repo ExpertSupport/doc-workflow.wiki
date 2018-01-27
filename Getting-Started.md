@@ -29,34 +29,43 @@ To create an account:
 It's important to have a complete profile, so that others can easily recognize you, recognize your work, and contact you directly. 
 
 1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
-1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings. ![Account Settings menu option](img/setup-account-settings.png)
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings. ![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
 1. Fill out your profile. Minimally include your full name and @ExpertSupport as the company. It's also good practice to include an email address, bio, and picture. 
-![Account profile page](img/setup-profile-01.png)
+![Account profile page](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-profile-01.png)
 1. Click Update Profile to save your changes. 
 
 ## (Optional) Specify your preferring GitHub settings
 
 To configure your GitHub account:
 1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
-1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings. 
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings.  ![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
 1. In the left navigation, select Emails. GitHub allows you to specify one or more email addresses to notify when updates are made to issues and PRs that you own, contributed to, or are subscribed to. It also allows you to choose whether or not your email address is public. Because we don't have a shared address book with the Angular team, please consider making your email address public. A public email address makes it easier for Angular team members to contact you. 
 
-1. Notifications
+![Account Settings Email](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-email.png)
+
+1. In the left navigation, select Notifications. Use the defaults or modify to match your work style. 
 1. Click Update Profile to save your changes. 
 
-## 2FA Authentication setup 
-Google now requires 2-factor authentication (2FA) to be members of the Angular. 
-Go to [github in your browser](https://github.com/angular/angular) and follow instructions on the github article [Configuring two-factor authentication via text message](https://help.github.com/articles/configuring-two-factor-authentication-via-text-message) to set 2FA for your github account.
+## Set up Two-Factor Authentication (2FA)
 
-#### Generate an API key
+Google requires two-factor authentication (2FA) for all members of the Angular group. 
+
+1. Log into [GitHub](https://github.com/angular/angular).
+2. Follow instructions in the GitHub help article [Configuring two-factor authentication via text message](https://help.github.com/articles/configuring-two-factor-authentication-via-text-message) to set 2FA for your github account.
+
+## Generate an API key
 [Generate a GitHub API key](https://github.com/settings/tokens) under “Personal Access Tokens”. You will need this for the Git command line. Leave the scopes unchanged.
 When you do a git push for the first time after setting up 2FA, you will be asked for a password. Use the token generated above for the password. 
 
-## Get access to the Angular repo in GitHub
+## Become a member of the appropriate GitHub groups for Angular work
 
 To ensure appropriate access to the Angular GitHub repo, your GitHub account must be added to the Expert Support and Angular groups. 
 
 Contact Jennifer Fell or Kapunahele Wong to request access to Expert Support group. They will request access to the Angular group on your behalf. When you contact them, please provide your GitHub account name (such as @jenniferfell) and associated email address. 
+
+After they confirm that your account has been added to those groups, verify your group membership by logging into GitHub, going to your account settings, and checking your Organization settings. 
+
+![Account Settings Organization](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-org-details.png)
 
 
 # Set up GitHub and Tools
