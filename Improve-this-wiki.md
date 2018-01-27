@@ -1,10 +1,10 @@
 ## Things to do to make this wiki better.
 
-# Edit: Getting Started and Testing Your Setup
+### Edit: Getting Started and Testing Your Setup
 
 Both need an edit. Numbering doesn't start/stop correctly and graphics would be better if aligned with the hanging indent of text above (not left margin). 
 
-# Separate: Getting Started
+### Separate: Getting Started
 
 Separate into multiple pages with the same title prefix. Something like this:
 
@@ -21,7 +21,7 @@ Reason:
 * We might add other team-specific stuff, such as calendar, slack, and hangouts accounts and setup.
 
 
-# Titles - Gerund versus active 
+### Titles - Gerund versus active 
 
 _Jennifer, please confirm that these are worth doing, or delete them._
 
@@ -32,7 +32,7 @@ _Jennifer, please confirm that these are worth doing, or delete them._
 
 JF response: Hmm. I like active (set up) when it's very specifically something that a user must do, in this order, as shown in the navigation. I like gerunds (setting up, troubleshooting, testing) when it's used more as look-up information, specific to a user's particular task at hand and the navigation is offer options for actions, not mandating a flow. 
 
-# Titles - Angular style
+### Titles - Angular style
 
 -[] Fix page titles to conform to the author's style guide for Angular.
 > I think we are inconsistent now. I'm not sure which is right for page titles in the guide.
