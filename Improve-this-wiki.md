@@ -37,3 +37,7 @@ JF response: Hmm. I like active (set up) when it's very specifically something t
 -[] Fix page titles to conform to the author's style guide for Angular.
 > I think we are inconsistent now. I'm not sure which is right for page titles in the guide.
 
+### Images: relative URL
+
+I couldn't figure out how to make relative URLs work, so I used full URL for all images. I looked at some GitHub wiki help, but I wasn't able to get the syntax right for relative URLs. 
+
