@@ -1,6 +1,6 @@
 Pre-requisite: [Configure GitHub](Set-up-GitHub-and-Git) and [associated tools](Set-up--Tools).
 
-Follow the steps below to set up Angular.io repo locally for the first time.
+To work on Angular docs, you need to have a copy of the angular/angular repo. Follow the steps below to set up Angular.io repo locally for the first time.
 
 1. [Create a fork of angular/angular repo](Create-and-Maintain-a-Fork#create-a-fork)
 1. Perform [one-time set up](Create-and-Maintain-a-Fork#one-time-setup)
@@ -10,9 +10,6 @@ Follow the steps below to set up Angular.io repo locally for the first time.
 1. `yarn start`
 1. Open a new terminal tab or window in the same directory.
 1. `yarn docs-watch` in new tab.
-1. Open a third tab or window so you can issue git commands as you work. 
-1. `git checkout -b yourname-branch-topic` (The -b flag creates a new branch. Omit it for an existing branch.)
-
 
 **In Chrome (best browser to work in):**
 
