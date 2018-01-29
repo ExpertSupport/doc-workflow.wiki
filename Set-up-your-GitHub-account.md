@@ -26,7 +26,7 @@ It's important to have a complete profile, so that others can easily recognize y
 
 1. Click Update Profile to save your changes. 
 
-## (Optional) Specify your preferring GitHub settings
+## (Optional) Specify your GitHub settings
 
 To configure your GitHub account:
 1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
