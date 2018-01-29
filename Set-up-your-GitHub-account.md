@@ -10,3 +10,5 @@ To create an account:
 1. Go to https://github.com/. 
 1. If already have an account, make sure that you are logged out of that account. If you are logged in, you'll see your profile image in the upper right corner. To log out, click the arrow next to your picture and choose Sign out. 
 1. Follow the GitHub instructions to create a new account. Please choose an account name that is easy to associate with your real name, such as a combination of your first and last names (jenniferfell, dennypbrown, jbogarthyde).
+
+> Relevant pages
