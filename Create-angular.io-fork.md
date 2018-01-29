@@ -2,7 +2,7 @@ Pre-requisite: [Configure GitHub](Set-up-GitHub-and-Git) and [associated tools](
 
 Follow the steps below to set up Angular.io repo locally for the first time.
 
-1. [Create angular.io fork](Create-and-Maintain-a-Fork#create-a-fork)
+1. [Create a fork of angular/angular repo](Create-and-Maintain-a-Fork#create-a-fork)
 1. Perform [one-time set up](Create-and-Maintain-a-Fork#one-time-setup)
 1. Go to your current project directory, `cd angular`
 1. `cd aio`
