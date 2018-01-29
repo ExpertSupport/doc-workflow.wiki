@@ -7,7 +7,7 @@ You need the following environment setup to work on the Angular docs:
 1. [Set up GitHub account](https://github.com/ExpertSupport/doc-workflow/wiki/Set-up-your-GitHub-account)
 1. [Set up GitHub and Git](https://github.com/ExpertSupport/doc-workflow/wiki/Set-up-GitHub-and-Git)
 1. Set up Tools
-1. Set up Angular.io. repo setup.
+1. Set up Angular.io. repo
 
 
 
