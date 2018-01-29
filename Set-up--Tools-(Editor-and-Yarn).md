@@ -1,5 +1,16 @@
+You need to set up the following tools for working on Angular docs:
 
-### Install Visual Studio Code 
+* Visual Studio Code
+* Node
+* HomeBrew (Mac only)
+* Yarn
+
+## Install Visual Studio Code 
+
+VS Code is the preferred editor for Angular doc development. 
+
+To install VSC:
+
 * Go to https://code.visualstudio.com/. 
 * Download and install VSCode. 
 * Put it in your Dock.
@@ -7,26 +18,23 @@
 #### Configure the PATH variable so you can invoke VSCode from the terminal
 * (mac) Go to https://code.visualstudio.com/docs/setup/mac
 
-### Install node and npm
+## Install node
 
 Node.js is a Javascript interpreter. It enables you to run JS programs locally on your workstation. 
+To install Node.js: 
+* Go to the [Node.js installation page](https://nodejs.org/en/download/), download the pre-built installer for your platform.
+* Follow the installation instructions.
 
-`npm` is the Node Package Manager. It enables easy installation of pre-packaged programs. In particular, it is used to install the dependencies for your local copy of Angular.
+### Check that you have node installed
+Test node installation by running ```node -v```. 
 
-* Go to [the npm installation page](https://www.npmjs.com/get-npm?utm_source=house&utm_medium=homepage&utm_campaign=free%20orgs&utm_term=Install%20npm)
-* Follow the directions on that page.
-npm is distributed with Node.js, that means when you download Node.js, you automatically get npm installed on your computer.
-
-### Check that you have node and npm installed
-Test npm and node installation by running ```npm -v``` and ```node -v```. 
-
-#### (Mac only) Install HomeBrew
+## (Mac only) Install HomeBrew
 
 [Homebrew](https://brew.sh/) is a package manager for MacOS. It enables simple installation of other software. 
 
 1. In Terminal, `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-### Install Yarn
+## Install Yarn
 
 [Yarn](https://yarnpkg.com/en/) is a package manager that runs scripts defined in `package.json` file. With Yarn watching your files, you can edit in Markdown and immediately see the result in your browser. The [Yarn installation page](https://yarnpkg.com/lang/en/docs/install/) contains more info, including the instructions for installation on other operating systems.
 
@@ -38,6 +46,8 @@ This will also install Node.js if it is not already installed. If you have alrea
 Note: You can also install Yarn through the [npm package manager](https://www.npmjs.com/).
 Once you have npm installed you can run `npm install --global yarn` to install yarn via npm.
  *Installation of Yarn via npm is generally not recommended.*
+
+* (Windows) Go to [yarn installation page](https://yarnpkg.com/lang/en/docs/install/#windows-tab) and follow the installation instructions on that page.
 
 ### Configure your Finder/Explorer to show hidden files
 
