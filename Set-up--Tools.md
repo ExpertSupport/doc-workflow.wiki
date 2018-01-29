@@ -16,11 +16,12 @@ To install VSC:
 * Put it in your Dock.
 
 #### Configure the PATH variable so you can invoke VSCode from the terminal
-* (mac) Go to https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line
+* (mac) Follow the instructions for [launching from the command line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line).
 
 ## Install node
 
 Node.js is a Javascript interpreter. It enables you to run JS programs locally on your workstation. 
+
 To install Node.js: 
 * Go to the [Node.js installation page](https://nodejs.org/en/download/), download the pre-built installer for your platform.
 * Follow the installation instructions.
@@ -38,9 +39,9 @@ Test node installation by running ```node -v```.
 
 [Yarn](https://yarnpkg.com/en/) is a package manager that runs scripts defined in `package.json` file. With Yarn watching your files, you can edit in Markdown and immediately see the result in your browser. The [Yarn installation page](https://yarnpkg.com/lang/en/docs/install/) contains more info, including the instructions for installation on other operating systems.
 
-You can install Yarn through the Homebrew package manager. 
+* (Mac) You can install Yarn through the Homebrew package manager. 
 
-* (Mac) In Terminal enter the following command, `brew install yarn`
+In Terminal enter the following command, `brew install yarn`
 This will also install Node.js if it is not already installed. If you have already installed Node.js, exlude installing Node.js by running `brew install yarn --without-node`
 
 Note: You can also install Yarn through the [npm package manager](https://www.npmjs.com/).
@@ -75,11 +76,6 @@ You can use any editor you like, including non-terminal ones like Visual Studio 
     editor = nano
 ```
 
-### `sudo` and `EACCESS` errors
+### `sudo` errors
 
-On a mac, `sudo` is a way to make your OS execute a command when you don't technically have permissions to do it (though you do have to have permissions to use the `sudo` command). If you find yourself having to use it frequently, you should consider making some changes because later on down the road, it can potentially cause problems. if you keep getting `EACCES` errors, follow the instructions in [Fixing npm permissions](https://docs.npmjs.com/getting-started/fixing-npm-permissions) doc at the `npm` site to fix the error.
-
-You shouldn't have to use `sudo` for anything with the Angular repo, so even if you get one of these errors, go do this fix.
-For setting up the GitHub and tools required, see the [Required Installations and Configurations](installations.md) doc.
-
-You also need a foundation in the tools to work on the Angular docs. To learn more about the tools used to develop Angular docs, see [Learning tasks](https://github.com/ExpertSupport/doc-workflow/blob/master/learning-tasks.md).
+In Windows, certain commands like `Yarn setup` require admin rights. So, run these in command prompt with admin rights.
