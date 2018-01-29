@@ -1,5 +1,7 @@
 ## Set up your GitHub account profile
 
+Pre-requisite:  [A GitHub account](Set-up-your-GitHub-account)
+
 It's important to have a complete profile, so that others can easily recognize you, recognize your work, and contact you directly. 
 
 1. Log into GitHub either via https://github.com or https://github.com/angular/angular. 
