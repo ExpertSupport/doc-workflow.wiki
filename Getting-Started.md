@@ -2,9 +2,7 @@ This page contains information for new contributors to the Angular doc who need 
 
 JF 01/16/18: We need to figure out how to better integrate the public information with ESI-specific details, doc-specific details, and other notes that help those of us who are new and may need more details than what is in the public information. We need to do this in a way that doesn't duplicate key details in the public information. Public includes: [Contributing to Angular](https://github.com/angular/angular/blob/master/CONTRIBUTING.md), [Building and Testing Angular](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md)
 
-You need the following environment setup to work on the Angular docs:
-
-JF: Lets use this to provide a high level view of the main steps, with links to sections below. 
+You need the following environment setup to work on the Angular docs: 
 
 1. Set up GitHub account
 1. Set up Git and Github
