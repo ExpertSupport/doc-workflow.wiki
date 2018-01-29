@@ -13,3 +13,4 @@ To create an account:
 
 
 > Related pages
+> - [Set up GitHub and Git](https://github.com/ExpertSupport/doc-workflow/wiki/Set-up-GitHub-and-Git)
