@@ -4,8 +4,8 @@ JF 01/16/18: We need to figure out how to better integrate the public informatio
 
 You need the following environment setup to work on the Angular docs: 
 
-1. Set up GitHub account
-1. Set up Git and Github
+1. [Set up GitHub account](https://github.com/ExpertSupport/doc-workflow/wiki/Set-up-your-GitHub-account)
+1. [Set up GitHub and Git](https://github.com/ExpertSupport/doc-workflow/wiki/Set-up-GitHub-and-Git)
 1. Set up yarn and npm
 1. Set up Angular.io. repo setup.
 
