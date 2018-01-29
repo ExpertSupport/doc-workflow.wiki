@@ -5,9 +5,9 @@ You need to set up the following tools for working on Angular docs:
 * HomeBrew (Mac only)
 * Yarn
 
-## Install Visual Studio Code 
+## Install Visual Studio Code (VSC)
 
-VS Code is the preferred editor for Angular doc development. 
+VSC is the preferred editor for Angular doc development. 
 
 To install VSC:
 
