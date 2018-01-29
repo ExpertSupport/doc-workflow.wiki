@@ -16,7 +16,7 @@ To install VSC:
 * Put it in your Dock.
 
 #### Configure the PATH variable so you can invoke VSCode from the terminal
-* (mac) Go to https://code.visualstudio.com/docs/setup/mac
+* (mac) Go to https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line
 
 ## Install node
 
