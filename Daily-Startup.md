@@ -3,7 +3,7 @@ This page lists the daily setup that you need to perform while contributing to A
 
 ### Step 1. Maintain your angular/angular fork
 
-Follow the steps in [keep your fork in sync with upstream](https://github.com/ExpertSupport/doc-workflow/wiki/Create-and-Maintain-a-Fork#keep-your-fork-in-sync-with-upstream) to regulary maintain your fork.
+Follow the steps in [Maintain your Fork](Maintain-a-Fork) wiki to keep your fork up-to-date with the upstream.
 
 ### Step 2: Rebase all of your active branches
 
