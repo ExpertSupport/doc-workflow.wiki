@@ -1,7 +1,5 @@
 This page shows how to keep your fork up-to-date with the angular/angular repo.
 
-## Keep your fork in sync with upstream
-
 It's good practice to regularly sync your fork with the upstream repository. Follow the steps below to keep you fork updated on a regular basis.
 
 ### Step 1: Go to your current project directory.
