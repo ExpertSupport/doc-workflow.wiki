@@ -28,9 +28,7 @@ There are two kinds of CLA issues:
 
 * CLA was not signed. The PR submitter and everyone who has a commit on this PR must sign the CLA. For information about signing the CLA and verifying that it is signed, see Getting Started and Testing Your Setup.
 
-* Someone other than the PR submitter authored a commit. This is the most common issue. For example, Sreevani submitted the PR, but Rebecca authored a commit. 
-
-Resolution is two steps: 
+* Someone other than the PR submitter authored a commit. This is the most common issue. For example, Sreevani submitted the PR, but Rebecca authored a commit. Resolution is two steps: 
 1. Look to see who else authored a commit. Ask that person to add a comment in the PR saying: "I am ok with my commits being contributed to this project."
 1. Tag Jennifer Fell and ask her to change the CLA status. 
 
