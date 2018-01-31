@@ -13,6 +13,7 @@ Welcome to the doc-workflow wiki!
 1. [Squashing Commits](https://github.com/ExpertSupport/doc-workflow/wiki/Squashing-Commits)
 1. [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
 1. [Processing Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
+1. [Troubleshooting PR checks](https://github.com/ExpertSupport/doc-workflow/wiki/Troubleshooting-PR-checks)
 1. [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
 1. [Cleaning up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
 
