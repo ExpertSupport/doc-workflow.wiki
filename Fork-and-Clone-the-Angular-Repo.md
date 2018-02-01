@@ -26,9 +26,8 @@ Before you can sync, you need to set up a remote that points to the upstream rep
         
           ```git clone https://github.com/your-github-username/angular.git```
 
-> Relavent git command
-
-> [git-clone](https://git-scm.com/docs/git-clone)
+> Relavent git commands
+> - [git-clone](https://git-scm.com/docs/git-clone)
 
 ### Step 2: Add a remote to the upstream repository.
 
@@ -48,5 +47,4 @@ Before you can sync, you need to set up a remote that points to the upstream rep
 ![remote](https://github.com/ExpertSupport/doc-workflow/blob/master/img/verify-remote.png)
 
 > Relavent git commands
-
-> [git-remote](https://git-scm.com/docs/git-remote)
+> - [git-remote](https://git-scm.com/docs/git-remote)
