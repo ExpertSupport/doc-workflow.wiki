@@ -16,3 +16,6 @@ When your work is merged into master, you can delete your local branch with the 
 You can delete your remote branch in several different ways. The easiest is to go to the GitHub page of the repo your branch is in, go to the branches tab, and then click on the red trash can for the branch you want to delete. 
 
 *Note*: If you're interested in the command line methods, see [this Stack Overflow question](https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely).
+
+> Relavent git commands
+> - [git-branch](https://git-scm.com/docs/git-branch)
