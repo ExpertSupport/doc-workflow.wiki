@@ -8,6 +8,8 @@ The lesson assumes that you have already cloned your fork of angular/angular rep
 ``` sh 
 $ git checkout -b name-of-your-new-branch
 ```
+> Relavent git commands
+> - [git-checkout](https://git-scm.com/docs/git-checkout)
 
 ### Step 3. Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
 
