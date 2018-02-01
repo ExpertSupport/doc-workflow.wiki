@@ -51,8 +51,6 @@ This will create a diff on the GitHub for you to create a PR.
 
 ### Step 5. Push your work up to GitHub </a>
 
-Note: As a backup, copy your changes to another directory locally before doing a `git push`. This is just an optional step to make sure that your work is backed up locally if something goes wrong during git process.
-
 When you're ready to quit for a while, push your changes up to GitHub. 
     
 1. Push your changes to GitHub using `git push`.
