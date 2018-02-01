@@ -27,7 +27,7 @@ _Note: If you [squash](GitHub-Cookbook#scenario-7-i-want-to-clean-my-commit-hist
 Rebase your branches on a regular basis.
 
 > Relavent git commands
-> [git-rebase](https://git-scm.com/docs/git-rebase)
+> - [git-rebase](https://git-scm.com/docs/git-rebase)
 
 ### Step 3: Run yarn
 
