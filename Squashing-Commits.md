@@ -12,6 +12,9 @@ This will open up a text editor with a file that lists all the commits in your b
 
 ![squash-list](https://github.com/ExpertSupport/doc-workflow/blob/master/img/squash1.png)
 
+> Relavent git commands
+> - [git-rebase](https://git-scm.com/docs/git-rebase)
+
 ### Step 2. From the list of commits displayed, for every line except the first, replace the word ```pick``` with the word ```fixup``` (f). It will end up looking like this:
 
 ![fix](https://github.com/ExpertSupport/doc-workflow/blob/master/img/nano2.png)
@@ -25,3 +28,5 @@ This will open up a text editor with a file that lists all the commits in your b
 ```sh
 $ git push origin branch-name --force-with-lease
 ```
+> Relavent git commands
+> - [git-push](https://git-scm.com/docs/git-push)
