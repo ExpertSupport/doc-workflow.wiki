@@ -1,4 +1,5 @@
 * [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
+* * [Set up a GitHub account](Set-up-a-GitHub-account)
 * [Testing your Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Testing-your-setup)
 * [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
 * [Daily Work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)
