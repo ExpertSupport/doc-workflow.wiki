@@ -26,6 +26,9 @@ Sometimes when you rebase, you'll run into conflicts. To fix them, open the file
 _Note: If you [squash](GitHub-Cookbook#scenario-7-i-want-to-clean-my-commit-history-before-pushing-changes-or-submitting-a-pr-how-do-i-do-that) your commits before rebasing, you may save yourself some work. If you have, for example, 20 commits, they could all potentially cause conflicts when you attempt a merge. Git merges each commit separately, so you could get conflicts over and over as you step through. You'll feel like you're done resolving conflicts only to watch more show up as git applies the next commit. Do yourself a favor in these situations and keep your commits as few in number as possible._
 Rebase your branches on a regular basis.
 
+> Relavent git commands
+> [git-rebase](https://git-scm.com/docs/git-rebase)
+
 ### Step 3: Run yarn
 
 Open a new terminal and type `yarn start`. 
