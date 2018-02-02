@@ -32,6 +32,24 @@ There are two kinds of CLA issues:
 1. Look to see who else authored a commit. Ask that person to add a comment in the PR saying: "I am ok with my commits being contributed to this project."
 1. Tag Jennifer Fell and ask her to change the CLA status. 
 
+## Resolving CircleCI issues (incl. commit messages)
+
+The most common CircleCI issue is a bad commit message. 
+
+1. If you have a bad commit message, CircleCI lint will fail:
+
+![circleci lint error](https://github.com/ExpertSupport/doc-workflow/blob/master/img/errors-circleci-lint.png)
+
+2. Click details:
+
+![circleci lint details](https://github.com/ExpertSupport/doc-workflow/blob/master/img/errors-details-circleci-lint.png)
+
+3. Scroll down to the log that that is open, displaying an error: 
+
+![circleci commit message error](https://github.com/ExpertSupport/doc-workflow/blob/master/img/errors-circleci-lint-commitmsg.png)
+
+To resolve a commit message error, you'll need to amend the commit. See elsewhere on this wiki for information about committing messages. 
+
 
 ## Resolving other issues
 
