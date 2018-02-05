@@ -30,18 +30,27 @@
 |git checkout --no-track -b <branch-name> <remote-name>/<remote-branch>|Create a local branch based on a remote branch|
 
 ### Work with Git Staging area 
-|:--------------|--------------:|
+***
+
+|Git Command|Description|
+|:--------------------------|---------:|
 |git status| List new or modified files not yet committed|
 |git add [file]|
 |git add --all|
 |git commit -m "docs: descriptive message"|
 
 ### Inspect
+***
+
+|Git Command|Description|
 |:----------|-----------:|
 |git log| Show full change history|
 |git log --oneline| |
 
 ### Rewrite History
+***
+
+|Git Command|Description|
 |:--------|-----------:|
 |git rebase| |
 |git commit --amend| |
