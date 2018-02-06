@@ -12,8 +12,8 @@
 
 |Git Command|Description|
 |:---------|---------:|
-|git clone https://github.com/your-github-username/angular.git| Clone your angular fork to local|
-|git remote add upstream https://github.com/angular/angular.git| Add upstream to angular/angular repo|
+|`git clone https://github.com/your-github-username/angular.git`| Clone your angular fork to local|
+|`git remote add upstream https://github.com/angular/angular.git`| Add upstream to angular/angular repo|
 |git remote -v| Shows the current remote name and the URL to the remote repositories|
 |git fetch|Get the latest changes from the origin but not merge|
 |git fetch <remote-name> <remote-branch>| Get the latest from a remote branch but not merge|
@@ -38,8 +38,8 @@
 |git add [file]| Add current file to the next commit|
 |git add --all| Add all current changes to the next commit|
 |git commit -m "docs: descriptive message"|Commit all changes in the tracked files|
-|git rm --cached <file>|Unstage the file (new file), but preserve the contents|
-|git reset <file>|Unstage the file (an already existing file), but preserve the contents|
+|git rm --cached [file]|Unstage the file (new file), but preserve the contents|
+|git reset [file]|Unstage the file (an already existing file), but preserve the contents|
 
 ### Inspect
 ***
