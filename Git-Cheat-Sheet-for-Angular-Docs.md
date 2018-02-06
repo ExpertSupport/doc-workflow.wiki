@@ -12,12 +12,14 @@
 
 |Git Command|Description|
 |:---------|---------:|
-|`git clone https://github.com/your-github-username/angular.git`| Clone your angular fork to local|
-|`git remote add upstream https://github.com/angular/angular.git`| Add upstream to angular/angular repo|
+|git clone| Clone a remote repository eg:`git clone https://github.com/your-github-username/angular.git`|
+|git remote add [remotename] [url]| Add remore at [url] with the given remote name eg:`git remote add upstream https://github.com/angular/angular.git`|
 |git remote -v| Shows the current remote name and the URL to the remote repositories|
 |git fetch|Get the latest changes from the origin but not merge|
 |git fetch <remote-name> <remote-branch>| Get the latest from a remote branch but not merge|
 |git pull| Get the latest changes from the origin and merge them|
+|git push| Push changes to remote|
+|git push --force-with-lease|Force push without overwriting other's work|
 
 ### Work with Branches
 ***
@@ -54,7 +56,9 @@
 
 |Git Command|Description|
 |:--------|-----------:|
-|git rebase| |
+|git rebase|Integrating changes from one branch onto another|
+|git merge| Integrating changes from one branch onto another -results in merge commits|
+|git rebase -i HEAD~N|Squash the last N commits|
 |git rebase -abort|Abort a rebase|
 |git rebase -continue|Continue a rebase after resolving conflicts
 |git commit --amend| |
@@ -64,4 +68,7 @@
 
 |Git Command|Description|
 |:-------|---------:|
-|git revert[commit]
+|git revert [commit]|Revert a commit |
+|git reset [commit]| Reset your current branch to a previous commit]
+|git checkout HEAD [file]|Discard local changes to a specific file|
+
