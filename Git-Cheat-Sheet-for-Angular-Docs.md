@@ -29,7 +29,7 @@
 |git branch|List all local branches in the current repository|
 |git branch -b <branch-name>| Create a new branch|
 |git branch -d <branch-name>| Delete a branch|
-|git checkout --no-track -b <branch-name> <remote-name>/<remote-branch>|Create a local branch based on a remote branch|
+|git checkout ````--no-track -b <branch-name> <remote-name>/<remote-branch>````|Create a local branch based on a remote branch|
 
 ### Work with Git Staging area 
 ***
