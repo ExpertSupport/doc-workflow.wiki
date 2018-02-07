@@ -61,7 +61,7 @@
 |git rebase -i HEAD~N|Squash the last N commits|
 |git rebase -abort|Abort a rebase|
 |git rebase -continue|Continue a rebase after resolving conflicts
-|git commit --amend| |
+|git commit --amend|Modify the most recent commit. Lets you combine staged changes with the previous commit instead of creating an entirely new commit. |
 
 ### Undo Changes
 ***
