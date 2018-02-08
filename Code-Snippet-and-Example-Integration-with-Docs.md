@@ -56,4 +56,16 @@ NOTE: the --preserve-symlinks flag is not necessary to run, but will remove some
 
 Navigate to localhost:4200 to see your example on the site.
 
+### Working with an e2e spec file
+
+The e2e tests for an app reside in the app.e2e-spec.ts file inside the `examples/new-guide/e2e/` folder.
+
+To run the rests for your sample, run the follwing command from the aio folder:
+```sh
+$ yarn example-e2e --filter=new-guide
+```
+The --filter=new-guide flag confines the E2E test-run to your sample.
+
+The e2e spec file ensures that the example works as expected.
+The Angular CI process runs your E2E tests automatically after every commit to github. The Angular Core team relies on these sample e2e spec files to check for regressions as they repair and enhance Angular itself.
 
