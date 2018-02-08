@@ -1,10 +1,10 @@
 This page provides the steps needed for integrating example code with your Angular docs. It also shows how to pull code snippets from these examples to your docs.
 
-Assumption: Engineers provide a related example and e2e tests for an example app.
+Assumption: Engineers provide the code example and e2e tests that support a doc.
 
 ## Integrating a guide’s example code
 
-Create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide. For eg: for a doc `new-guide.md`, name the example folder as `new-guide`.
+Create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
 
 Create a new file inside new-guide named example-config.json
 
@@ -70,3 +70,6 @@ The e2e spec file ensures that the example works as expected.
 The Angular CI process runs your E2E tests automatically after every commit to github. The Angular Core team relies on these sample e2e spec files to check for regressions as they repair and enhance Angular itself.
 
 ## Integrating code-snippets from example code
+
+WHne possible, you should source code snippets in your doc from a working example code. To derive code snippets from an example, first you surround the code fragment in the source file with a named `docregion` and then you reference that `docregion` in the region attribute of the <code-example>. 
+See the [see the code-snippets section of the Angular docs style guide](https://angular.io/guide/docs-style-guide#code-snippets) to learn how to mark doc regions in the example cpde and make corresponding references in your docs.
