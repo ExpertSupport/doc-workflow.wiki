@@ -60,7 +60,7 @@ Navigate to localhost:4200 to see your example on the site.
 
 The e2e tests for an app reside in the app.e2e-spec.ts file inside the `examples/new-guide/e2e/` folder.
 
-To run the rests for your sample, run the follwing command from the aio folder:
+To run the rests for your sample, run the following command from the aio folder:
 ```sh
 $ yarn example-e2e --filter=new-guide
 ```
