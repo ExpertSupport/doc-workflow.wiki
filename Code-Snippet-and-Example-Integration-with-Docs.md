@@ -69,3 +69,4 @@ The --filter=new-guide flag confines the E2E test-run to your sample.
 The e2e spec file ensures that the example works as expected.
 The Angular CI process runs your E2E tests automatically after every commit to github. The Angular Core team relies on these sample e2e spec files to check for regressions as they repair and enhance Angular itself.
 
+## Integrating code-snippets from example code
