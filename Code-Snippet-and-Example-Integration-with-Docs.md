@@ -4,7 +4,7 @@ Assumption: Engineers provide a related example and e2e tests for an example app
 
 ## Integrating a guide’s example code
 
-Create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide. For eg: for a doc `new-guide.md`, name the folder as `new-guide`.
+Create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide. For eg: for a doc `new-guide.md`, name the example folder as `new-guide`.
 
 Create a new file inside new-guide named example-config.json
 
@@ -19,3 +19,27 @@ build - what command to use to build the project. Only used by end-to-end testin
 run - what command to use to run the project. Only used by end-to-end testing. Each projectType has a sensible default.
 
 What is the projectType for my project? 99% it is a default CLI project.
+
+#### Populating the example with the boilerplate
+
+Navigate to the angular/aio folder and execute:
+
+	$ yarn boilerplate:add
+
+This command will read the example-config.json files from all examples and populate each of them with the correct boilerplate (CLI / SystemJS / i18n / universal). CLI by default.
+
+It also establishes a symlink to angular/aio/tools/examples/shared/node_modules which is the runtime home of all example packages.
+
+NOTE FOR WINDOWS USERS: You need an administrator console to run the previous command because of the symlink.
+
+#### Creating the missing files
+The following essential files are not installed into your example by the boilerplate:add:
+
+index.html
+main.ts
+e2e spec file
+
+While every sample must have these files, each sample is free to have a custom version and the tooling shouldn’t overwrite them.
+
+To get an initial version for your sample, copy on from one of the other example of the same type.
+
