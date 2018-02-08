@@ -20,7 +20,7 @@ run - what command to use to run the project. Only used by end-to-end testing. E
 
 What is the projectType for my project? 99% it is a default CLI project.
 
-#### Populating the example with the boilerplate
+### Populating the example with the boilerplate
 
 Navigate to the angular/aio folder and execute:
 
@@ -32,7 +32,7 @@ It also establishes a symlink to angular/aio/tools/examples/shared/node_modules 
 
 NOTE FOR WINDOWS USERS: You need an administrator console to run the previous command because of the symlink.
 
-#### Creating the missing files
+### Creating the missing files
 The following essential files are not installed into your example by the boilerplate:add:
 
 index.html
@@ -42,4 +42,18 @@ e2e spec file
 While every sample must have these files, each sample is free to have a custom version and the tooling shouldn’t overwrite them.
 
 To get an initial version for your sample, copy on from one of the other example of the same type.
+Running the example
+
+Sometimes you would like to run the project to see how it looks in the browser. First, navigate to the project folder:
+
+	$ cd aio/content/examples/new-guide
+
+And execute:
+
+	$ ng serve --preserve-symlinks
+
+NOTE: the --preserve-symlinks flag is not necessary to run, but will remove some warnings regarding our special setup at AIO. Nothing to worry about.
+
+Navigate to localhost:4200 to see your example on the site.
+
 
