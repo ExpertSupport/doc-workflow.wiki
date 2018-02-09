@@ -6,7 +6,7 @@ Assumption: Engineers provide the code example and e2e tests that support a doc.
 
 To integrate an engineer provided example, create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
 
-Copy the example files under the newly created folder.
+Copy the example files to the newly created folder.
 Check the contents to see if you have the following files in it:
 
 example-config.json
