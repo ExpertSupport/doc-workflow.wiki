@@ -14,7 +14,7 @@ To integrate an engineer provided example:
      * main.ts
      * e2e spec file
 
-    If the folder does not contain any of the above files, follow the [Creating missing files]() sections below to create those files. Otherwise, go to [Running the example]()section.
+    If the folder does not contain any of the above files, follow the [Creating missing files](Creating-missing-files) section below to create those files. Otherwise, go to [Running the example](Running-the-example) section.
 
 ### Creating missing files
 
