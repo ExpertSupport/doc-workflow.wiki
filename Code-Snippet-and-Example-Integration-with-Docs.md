@@ -4,9 +4,19 @@ Assumption: Engineers provide the code example and e2e tests that support a doc.
 
 ## Integrating a guide’s example code
 
-Create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
+To integrate an engineer provided example, create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
 
-Create a new file inside new-guide named example-config.json
+Copy the example files under the newly created folder.
+Check the contents to see if you have the following files in it:
+
+example-config.json
+index.html
+main.ts
+e2e spec file
+
+If the folder does not contain any of the above files, follow the sections below to create those missig files. Otherwise, go to section.
+
+
 
 ### example-config.json
 
@@ -42,8 +52,8 @@ e2e spec file
 While every sample must have these files, each sample is free to have a custom version and the tooling shouldn’t overwrite them.
 
 To get an initial version for your sample, copy on from one of the other example of the same type.
-Running the example
 
+### Running the example
 Sometimes you would like to run the project to see how it looks in the browser. First, navigate to the project folder:
 
 	$ cd aio/content/examples/new-guide
