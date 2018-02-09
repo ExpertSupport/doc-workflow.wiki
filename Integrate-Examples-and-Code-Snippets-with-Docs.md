@@ -23,9 +23,9 @@ Add an empty `example-config.json` file to the example’s root folder to tell t
 
 An empty `example-config.json` file is all you need for a typical example. Special cases may require setting of one of these properties:
 
-`projectType` -  an enumeration with the following values: cli, systemjs, universal, i18n. The default is cli.
-`build` - what command to use to build the project. Only used by end-to-end testing. Each `projectType` has a sensible default.
-`run `- what command to use to run the project. Only used by end-to-end testing. Each `projectType` has a sensible default.
+* `projectType` -  an enumeration with the following values: cli, systemjs, universal, i18n. The default is cli.
+* `build` - what command to use to build the project. Only used by end-to-end testing. Each `projectType` has a sensible default.
+* `run `- what command to use to run the project. Only used by end-to-end testing. Each `projectType` has a sensible default.
 
 What is the projectType for my project? 99% it is a default CLI project.
 
@@ -44,11 +44,9 @@ NOTE FOR WINDOWS USERS: You need an administrator console to run the previous co
 ### Create other missing files
 The following essential files are not installed into your example by the `boilerplate:add`:
 
-index.html
-
-main.ts
-
-e2e spec file
+* index.html
+* main.ts
+* e2e spec file
 
 While every sample must have these files, each sample is free to have a custom version and the tooling shouldn’t overwrite them.
 
