@@ -1,10 +1,11 @@
-This page shows how to integrate an example code to your Angular docs. It also shows how to pull code snippets from these examples to your docs.
+This page shows how to integrate a code example to `aio/content/examples' folde rand pull the code snippets from there to your Angular docs. 
 
 Assumption: Engineers provide the code example and e2e tests that support a doc.
 
 ## Integrating a guide’s example code
 
 To integrate an engineer provided example:
+
 1. Create a new folder at `aio/content/examples`. 
 1. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
 1. Copy the example files to the newly created folder.
