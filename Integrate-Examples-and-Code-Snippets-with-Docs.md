@@ -9,7 +9,7 @@ To integrate an engineer provided example:
 1. Create a new folder at `aio/content/examples`. 
 1. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
 1. Copy the example files to the newly created folder.
-1. Check the contents to see if you have the following files in it:
+1. Check the folder to see whether it has the following files in it:
      * example-config.json
      * index.html
      * main.ts
@@ -21,11 +21,11 @@ To integrate an engineer provided example:
 
 Add an empty `example-config.json` file to the example’s root folder to tell the AIO tools that this `new-guide` is an example. By creating this file, we “flag” this folder as an example.
 
-An empty example-config.json file is all you need for a typical example. Special cases may require setting of one of these properties:
+An empty `example-config.json` file is all you need for a typical example. Special cases may require setting of one of these properties:
 
-projectType -  an enumeration with the following values: cli, systemjs, universal, i18n. The default is cli.
-build - what command to use to build the project. Only used by end-to-end testing. Each projectType has a sensible default.
-run - what command to use to run the project. Only used by end-to-end testing. Each projectType has a sensible default.
+`projectType` -  an enumeration with the following values: cli, systemjs, universal, i18n. The default is cli.
+`build` - what command to use to build the project. Only used by end-to-end testing. Each `projectType` has a sensible default.
+`run `- what command to use to run the project. Only used by end-to-end testing. Each `projectType` has a sensible default.
 
 What is the projectType for my project? 99% it is a default CLI project.
 
@@ -35,22 +35,24 @@ Navigate to the angular/aio folder and execute:
 
 	$ yarn boilerplate:add
 
-This command will read the example-config.json files from all examples and populate each of them with the correct boilerplate (CLI / SystemJS / i18n / universal). CLI by default.
+This command will read the `example-config.json` files from all examples and populate each of them with the correct boilerplate (CLI / SystemJS / i18n / universal). CLI by default.
 
-It also establishes a symlink to angular/aio/tools/examples/shared/node_modules which is the runtime home of all example packages.
+It also establishes a symlink to `angular/aio/tools/examples/shared/node_modules` which is the runtime home of all example packages.
 
 NOTE FOR WINDOWS USERS: You need an administrator console to run the previous command because of the symlink.
 
 ### Create other missing files
-The following essential files are not installed into your example by the boilerplate:add:
+The following essential files are not installed into your example by the `boilerplate:add`:
 
 index.html
+
 main.ts
+
 e2e spec file
 
 While every sample must have these files, each sample is free to have a custom version and the tooling shouldn’t overwrite them.
 
-To get an initial version for your sample, copy on from one of the other example of the same type.
+To get an initial version for your sample, copy on from one of the other examples of the same type.
 
 ## Running the example
 Sometimes you would like to run the project to see how it looks in the browser. First, navigate to the project folder:
@@ -61,19 +63,19 @@ And execute:
 
 	$ ng serve --preserve-symlinks
 
-NOTE: the --preserve-symlinks flag is not necessary to run, but will remove some warnings regarding our special setup at AIO. Nothing to worry about.
+NOTE: the `--preserve-symlinks` flag is not necessary to run, but will remove some warnings regarding our special setup at AIO. Nothing to worry about.
 
 Navigate to localhost:4200 to see your example on the site.
 
 ### Working with an e2e spec file
 
-The e2e tests for an app reside in the app.e2e-spec.ts file inside the `examples/new-guide/e2e/` folder.
+The e2e tests for an app reside in the `app.e2e-spec.t`s file inside the `examples/new-guide/e2e/` folder.
 
 To run the rests for your sample, run the following command from the aio folder:
 ```sh
 $ yarn example-e2e --filter=new-guide
 ```
-The --filter=new-guide flag confines the E2E test-run to your sample.
+The `--filter=new-guide` flag confines the E2E test-run to your sample.
 
 The e2e spec file ensures that the example works as expected.
 The Angular CI process runs your E2E tests automatically after every commit to github. The Angular Core team relies on these sample e2e spec files to check for regressions as they repair and enhance Angular itself.
