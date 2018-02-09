@@ -1,26 +1,24 @@
-This page shows how to integrate an example code with your Angular docs. It also shows how to pull code snippets from these examples to your docs.
+This page shows how to integrate an example code to your Angular docs. It also shows how to pull code snippets from these examples to your docs.
 
 Assumption: Engineers provide the code example and e2e tests that support a doc.
 
 ## Integrating a guide’s example code
 
-To integrate an engineer provided example, create a new folder at aio/content/examples. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
+To integrate an engineer provided example:
+1. Create a new folder at `aio/content/examples`. 
+1. Give it a name that exactly matches the name of the guide it supports. For eg: for a doc guide `new-guide.md`, name the example folder as `new-guide`.
+1. Copy the example files to the newly created folder.
+1. Check the contents to see if you have the following files in it:
+     * example-config.json
+     * index.html
+     * main.ts
+     * e2e spec file
 
-Copy the example files to the newly created folder.
-Check the contents to see if you have the following files in it:
+    If the folder does not contain any of the above files, follow the [Creating missing files]() sections below to create those files. Otherwise, go to [Running the example]()section.
 
-example-config.json
-index.html
-main.ts
-e2e spec file
+### Creating missing files
 
-If the folder does not contain any of the above files, follow the sections below to create those missig files. Otherwise, go to section.
-
-
-
-### example-config.json
-
-Add an empty example-config.json file to the example’s root folder to tell the AIO tools that this `new-guide` is an example. By creating this file, we “flag” this folder as an example.
+Add an empty `example-config.json` file to the example’s root folder to tell the AIO tools that this `new-guide` is an example. By creating this file, we “flag” this folder as an example.
 
 An empty example-config.json file is all you need for a typical example. Special cases may require setting of one of these properties:
 
@@ -42,7 +40,7 @@ It also establishes a symlink to angular/aio/tools/examples/shared/node_modules 
 
 NOTE FOR WINDOWS USERS: You need an administrator console to run the previous command because of the symlink.
 
-### Creating the missing files
+### Create other missing files
 The following essential files are not installed into your example by the boilerplate:add:
 
 index.html
@@ -53,7 +51,7 @@ While every sample must have these files, each sample is free to have a custom v
 
 To get an initial version for your sample, copy on from one of the other example of the same type.
 
-### Running the example
+## Running the example
 Sometimes you would like to run the project to see how it looks in the browser. First, navigate to the project folder:
 
 	$ cd aio/content/examples/new-guide
