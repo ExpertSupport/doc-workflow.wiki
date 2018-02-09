@@ -1,4 +1,4 @@
-This page shows the steps for integrating example code with your Angular docs. It also shows how to pull code snippets from these examples to your docs.
+This page shows how to integrate an example code with your Angular docs. It also shows how to pull code snippets from these examples to your docs.
 
 Assumption: Engineers provide the code example and e2e tests that support a doc.
 
