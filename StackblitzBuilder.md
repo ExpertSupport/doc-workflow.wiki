@@ -32,7 +32,7 @@ The StackblitzBuilder starts with a predefined list of boilerplate files that sh
 The `stackblitz.json` tells the StackblitzBuilder which other files in the example folder to include or exclude.
 
 Here is a stackblitz.json for the angular-animations sample:
-
+```
 {
  "description": "Angular Animations",
  "files":[
@@ -40,7 +40,7 @@ Here is a stackblitz.json for the angular-animations sample:
    "!**/*.js"
  ]
 }
-
+```
 This JSON file tells the tool to ignore (with exclamation marks) every `d.ts` and every pure-javascript file of the “animations” example.
 
 All other files (HTML, TS, jpeg, etc) will be included in the sample (except those in the pre-determined exclusion list).
@@ -54,6 +54,7 @@ Some example folders have more than one `stackblitz.json` file because the corre
 
 Give the json file name for an alternative example a prefix. The StackblitzBuilder will find the following `final.stackblitz.json` file in the `~examples/reactive-forms` folder  and generate an HTML definition file named `final.stackblitz.html`:
 
+```
 {
  "description": "Angular Reactive Forms (final)",
  "files":[
@@ -74,7 +75,7 @@ Give the json file name for an alternative example a prefix. The StackblitzBuild
  "main": "src/index-final.html",
  "tags": ["reactive", "forms"]
 }
-
+```
 This JSON file specifies a complete list of all the files to include instead of telling the tool which files to ignore. It also supplies search tags.
 
 Note the “main” property, which tells the tool to use `src/index-final.html` as the example’s `index.html`. The tool renames `src/index-final.html`  and `src/main-final.ts` in the HTML definition file so that Stackblitz users see `index.html` and `main.ts`.
