@@ -79,7 +79,7 @@ The e2e spec file ensures that the example works as expected.
 The Angular CI process runs your E2E tests automatically after every commit to github. The Angular Core team relies on these sample e2e spec files to check for regressions as they repair and enhance Angular itself.
 
 > You might also be interested in:
-> - StackblitzBuilder Tool
+> - [StackblitzBuilder](StackblitzBuilder) Tool
 
 ## Integrating code-snippets from example code
 
