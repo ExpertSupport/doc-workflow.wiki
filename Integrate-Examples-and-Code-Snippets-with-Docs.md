@@ -1,4 +1,4 @@
-This page shows how to integrate a code example into `aio/content/examples` folder of AIO docs and pull the code snippets from the examples to your Angular docs. 
+This page shows how to integrate a code example into `aio/content/examples` folder of AIO docs. It also explains how to add code snippets from the marked doc regions in examples to your Angular docs. 
 
 Assumption: Engineers provide the code example and e2e tests that support a doc.
 
