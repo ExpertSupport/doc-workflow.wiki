@@ -85,5 +85,5 @@ The Angular CI process runs your E2E tests automatically after every commit to g
 
 When possible, you should source code snippets in your doc from a working example code. To derive code snippets from an example, first you surround the code fragment in the source file with a named `docregion` and then you reference that `docregion` in the region attribute of the ```<code-example>``` tag. 
 
-See the [code-snippets section](https://angular.io/guide/docs-style-guide#code-snippets) of the Angular docs style guide to learn how to mark doc regions in the example code and to make corresponding references in your docs.
+To learn how to mark doc regions in the example code and reference it in your docs, see the [code-snippets section](https://angular.io/guide/docs-style-guide#code-snippets) of the Angular docs style guide.
 
