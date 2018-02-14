@@ -32,7 +32,7 @@ Rebase your branches on a regular basis.
 
 #### Troubleshooting Rebase
 
-Sometimes after you rebase your local branch with master, you will get the following Git error:
+Sometimes after you rebase your local branch with master ([Step 2](#rebase-all-of-your-active-branches)), you will get the following Git error:
 ```
 Your branch and 'origin/branch_xxx' have diverged, and have 3 and 1 different commit(s) each, respectively.
 ```
@@ -40,7 +40,7 @@ This happens if you rebase your local branch which was previously pushed to the 
 
 ![rebase-history](https://github.com/ExpertSupport/doc-workflow/blob/master/img/rebase-history.jpg)
 
-If you are sure this is your case, you can then force Git to push your changes to origin/xxx:
+If you are sure this is your case, you can then force Git to push your changes to `origin/branch_xxx`:
 ```$
 git push origin branch_xxx --force-with-lease
 ```
