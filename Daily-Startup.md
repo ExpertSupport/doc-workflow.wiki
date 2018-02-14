@@ -29,6 +29,19 @@ Rebase your branches on a regular basis.
 > Relavent git commands
 > - [git-rebase](https://git-scm.com/docs/git-rebase)
 
+
+#### Troubleshooting Rebase
+
+Sometimes after you rebase your local branch with master, you will get the following Git error:
+```
+Your branch and 'origin/branch_xxx' have diverged, and have 3 and 1 different commit(s) each, respectively.
+```
+This happens if you rebase your local branch which was previously pushed to the origin repository. Since Rebase changes history, you have different local and remote origin state as shown below:
+
+If you are sure this is your case, you can then force Git to push your changes to origin/xxx:
+```$
+git push origin branch_xxx --force-with-lease
+
 ### Step 3: Run yarn
 
 Open a new terminal and type `yarn start`. 
