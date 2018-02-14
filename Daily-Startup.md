@@ -41,6 +41,7 @@ This happens if you rebase your local branch which was previously pushed to the 
 If you are sure this is your case, you can then force Git to push your changes to origin/xxx:
 ```$
 git push origin branch_xxx --force-with-lease
+```
 
 ### Step 3: Run yarn
 
