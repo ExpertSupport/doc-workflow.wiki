@@ -38,6 +38,8 @@ Your branch and 'origin/branch_xxx' have diverged, and have 3 and 1 different co
 ```
 This happens if you rebase your local branch which was previously pushed to the origin repository. Since Rebase changes history, you have different local and remote origin state as shown below:
 
+![rebase-history](https://github.com/ExpertSupport/doc-workflow/blob/master/img/rebase-history.jpg)
+
 If you are sure this is your case, you can then force Git to push your changes to origin/xxx:
 ```$
 git push origin branch_xxx --force-with-lease
