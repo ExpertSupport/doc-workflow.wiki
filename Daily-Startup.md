@@ -8,7 +8,7 @@ Follow the steps in [Maintain your Fork](Maintain-a-Fork) wiki to keep your fork
 ### Step 2: Rebase all of your active branches
 
 Do this for every branch that has work in progress. 
-If you are starting a new project, go to [Step 3](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup#step-3-run-yarn).
+If you are starting a new project, skip to [Step 3](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup#step-3-run-yarn).
 
 * On your branch: `git rebase origin/master`
 
