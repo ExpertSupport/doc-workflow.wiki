@@ -17,10 +17,10 @@ git remote add <alias> <fork-url>
 ```
 
 The URLs of forks of `angular/angular` on GitHub have the form
-`https://github.com/<peer-username>/angular`. For example, to add `peerB`'s fork as a remote run:
+`https://github.com/<peer-username>/angular.git`. For example, to add `peerB`'s fork as a remote run:
 
 ```
-git remote add peerB https://github.com/peerB/angular
+git remote add peerB https://github.com/peerB/angular.git
 ```
 
 > Relevant git commands:
