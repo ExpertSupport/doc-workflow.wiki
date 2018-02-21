@@ -9,13 +9,13 @@ It's good practice to regularly sync your fork with the upstream repository. Fol
 > - [git-checkout](https://git-scm.com/docs/git-checkout)
 
 ### Step 3: Sync your local repository with the upstream.
-To sync your local repo with upstream, run a `git pull` on master
+To sync your local repo with the upstream `master` branch, run:
 
 ```sh
 git pull upstream master
 ```
 ### Step 4: Push your changes to your GitHub fork
-To push your changes to the online repository (master), in terminal run:
+Now push your changes to the online repository (master), in terminal run:
 
 ```git push origin master```
 
