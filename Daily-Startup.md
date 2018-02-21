@@ -40,10 +40,9 @@ This happens if you rebase your local branch which was previously pushed to the 
 
 ![rebase-history](https://github.com/ExpertSupport/doc-workflow/blob/master/img/rebase-history.jpg)
 
-If you are sure this is your case, you can then force Git to push your changes to `origin/branch_xxx`:
-```$
-git push origin branch_xxx --force-with-lease
-```
+If this is your case, and you know you are the only one working on the branch, you can force Git to push your changes to `origin/branch_xxx`:
+
+```$ git push origin branch_xxx --force-with-lease```
 
 ### Step 3: Run yarn
 
