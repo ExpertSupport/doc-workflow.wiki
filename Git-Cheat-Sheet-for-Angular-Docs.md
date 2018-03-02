@@ -63,6 +63,7 @@
 |git rebase -continue|Continue a rebase after resolving conflicts
 |git commit --amend|Modify the most recent commit. Lets you combine staged changes with the previous commit instead of creating an entirely new commit. |
 
+
 ### Undo Changes
 ***
 
@@ -71,4 +72,11 @@
 |git revert [commit]|Revert a commit |
 |git reset [commit]| Reset your current branch to a previous commit]
 |git checkout HEAD [file]|Discard local changes to a specific file|
+|git checkout -- filename |Assuming you did not commit the file, or add it to the index|
+|git reset HEAD filename, git checkout -- filename|Assuming you added it to the index, but did not commit it|
+|git checkout origin/master filename|Assuming you did commit it|
+
+
+
+
 
