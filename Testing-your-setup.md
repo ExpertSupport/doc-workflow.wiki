@@ -64,7 +64,7 @@ Check your version of yarn.
 1. Go to [Prerequisite Software](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#prerequisite-software) in "Building and Testing Angular." 
 1. See the step for Yarn. Click the link to [package.json](https://github.com/angular/angular/blob/master/package.json).
 1. In package.json, search for "yarn." Supported versions are listed in under "engines". 
-1. In a command window, enter "[yarn versions](https://yarnpkg.com/en/docs/cli/versions)". Note the plural. This returns the installed versions. Compare the "yarn:" version to the supported versions in package.json. 
+1. In a command window, enter "[yarn -v]". Compare the yarn version to the supported versions in package.json. 
 
 JF: Where do I find out how to update yarn?
 
@@ -73,10 +73,9 @@ Check your version of node.js.
 1. Go to [Prerequisite Software](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#prerequisite-software) in "Building and Testing Angular." 
 1. See the step for Node.js. Click the link to [package.json](https://github.com/angular/angular/blob/master/package.json).
 1. In package.json, search for "node." Supported versions are listed in under "engines". 
+1. In a command window, enter "[node -v]". Compare the node version to the supported versions in package.json. 
 
-JF: I'm not sure how to check for the node version that I have installed. I read and tried this but it seemed to actually try to install or do some work, not just print the version: https://www.npmjs.com/package/check-node-version. I think the check for yarn version also lists a node version, so is that sufficient?
-
-JF: Where do I find out how to update yarn?
+JF: Where do I find out how to update node?
 
 ### Testing end-to-end by performing documentation tasks
 
