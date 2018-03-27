@@ -5,6 +5,8 @@ It's good practice to regularly sync your fork with the upstream repository. Fol
 ### Step 1: Go to your current project directory.
 ### Step 2: Checkout master
 
+git checkout master
+
 > Relavent git commands
 > - [git-checkout](https://git-scm.com/docs/git-checkout)
 
