@@ -61,14 +61,16 @@ To resolve a commit message error, you'll need to amend the commit. See elsewher
 
 ### Code format errors
 
-If there are formatting errors in code files, they can cause either or both of the CircleCI lint and Travis build to fail.
+If there are formatting errors in code files, they can cause either or both of the `CircleCI lint` and `Travis build` to fail.
 These seems to be mostly white-space errors. For docs, this is most likely to happen in:
 
- a) API doc comments in source files in packages/ subdirs
+ a) API doc comments in source files in `packages/` subdirs. These are not allowed to have any trailing white spaces on any line, and must also have the proper indentation.
 
- b) example code in the examples/ subdirs (CircleCI lint does not look at these)
+ b) Example code in the `examples/` subdirs. The rules for whitespace in these are a bit different - for instance, you must have padding spaces between the curly braces in `import` statements, while this would be an error in a source code file.  
 
-The details log will tell you exactly what is failing. The CircleCI lint log highlights the offending line in red and shows you the correct spacing in green, while the Travis build log gives you an error message with the line number and column in which the offending white space occurs.
+The details log will tell you exactly what is failing. The `CircleCI lint` log highlights the offending line in red and shows you the correct spacing in green, while the `Travis build` log gives you an error message with the line number and column in which the offending white space occurs.
+
+
 
 You can try running `yarn gulp format` to automatically correct the formatting of source code files in your current branch. It does not touch examples.
 
