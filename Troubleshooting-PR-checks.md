@@ -30,26 +30,25 @@ There are two kinds of CLA issues:
 
 * Someone other than the PR submitter authored a commit. This is the most common issue. For example, Sreevani submitted the PR, but Rebecca authored a commit. Resolution is two steps: 
 1. Look to see who else authored a commit. Ask that person to add a comment in the PR saying: "I am ok with my commits being contributed to this project."
-1. Tag Jennifer Fell and ask her to change the CLA status. 
+2. Tag Jennifer Fell and ask her to change the CLA status. 
 
-## Resolving CircleCI issues (incl. commit messages)
+## Resolving CircleCI issues
 
-The most common CircleCI issue is a bad commit message. 
-
-1. If you have a bad commit message, CircleCI lint will fail:
+The most common CircleCI issue is a bad commit message. If you have a bad commit message, CircleCI lint will fail with the following error:
 
 ![circleci lint error](https://github.com/ExpertSupport/doc-workflow/blob/master/img/errors-circleci-lint.png)
 
-2. Click details:
+(If you have another kind of error, see Resolving Other Issues below.)
+
+Click details to display the log:
 
 ![circleci lint details](https://github.com/ExpertSupport/doc-workflow/blob/master/img/errors-details-circleci-lint.png)
 
-3. Scroll down to the log that that is open, displaying an error: 
+Scroll down in the log to see the error: 
 
 ![circleci commit message error](https://github.com/ExpertSupport/doc-workflow/blob/master/img/errors-circleci-lint-commitmsg.png)
 
 To resolve a commit message error, you'll need to amend the commit. See elsewhere on this wiki for information about committing messages. 
-
 
 ## Resolving other issues
 
@@ -58,4 +57,20 @@ To resolve a commit message error, you'll need to amend the commit. See elsewher
 1. Check that your current files locally match what's in the PR.
 1. Check the #caretaker slack channel to see if there are global build issues, not specific to your PR. Search for Travis, CI, or other keywords from the check that is failing. 
 1. Check with Jennifer.
-1. Check with Kapunahele, George, or Pete.
+1. Check with George, or Pete.
+
+### Code format errors
+
+If there are formatting errors in code files, they can cause either or both of the CircleCI lint and Travis build to fail.
+These seems to be mostly white-space errors. For docs, this is most likely to happen in:
+
+ a) API doc comments in source files in packages/ subdirs
+
+ b) example code in the examples/ subdirs (CircleCI lint does not look at these)
+
+The details log will tell you exactly what is failing. The CircleCI lint log highlights the offending line in red and shows you the correct spacing in green, while the Travis build log gives you an error message with the line number and column in which the offending white space occurs.
+
+You can try running `yarn gulp format` to automatically correct the formatting of source code files in your current branch. It does not touch examples.
+
+
+ 
