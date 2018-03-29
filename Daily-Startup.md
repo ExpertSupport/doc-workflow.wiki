@@ -43,6 +43,8 @@ This happens if you rebase your local branch which was previously pushed to the 
 
 If this is your case, and you know you are the only one working on the branch, you can force Git to push your changes to `origin/branch_xxx`:
 
+JFELL: DO NOT DO THIS! If you do this, those other commits are pulled into your PR. Those other commits are likely unrelated to your work, so DO NOT DO THIS!!!!!
+
 ```$ git push origin branch_xxx --force-with-lease```
 
 ### Step 3: Run yarn
