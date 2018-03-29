@@ -25,3 +25,6 @@ Now push your changes to the online repository (master), in terminal run:
 
 > Relavent git commands
 > - [git-push](https://git-scm.com/docs/git-push)
+
+>Related resources
+> - [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
