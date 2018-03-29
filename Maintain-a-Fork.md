@@ -28,3 +28,4 @@ Now push your changes to the online repository (master), in terminal run:
 
 >Related resources
 > - [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
+> - [Pushing to a remote](https://help.github.com/articles/pushing-to-a-remote/)
