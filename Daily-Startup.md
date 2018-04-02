@@ -5,6 +5,12 @@ This page lists the daily setup that you need to perform while contributing to A
 
 Follow the steps in [Maintain your Fork](Maintain-a-Fork) wiki to keep your fork up-to-date with the upstream.
 
+```
+git checkout master
+git pull upstream master
+git push origin master
+```
+
 ### Step 2: Rebase all of your active branches
 
 Do this for every branch that has work in progress. 
