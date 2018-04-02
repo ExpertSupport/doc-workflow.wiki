@@ -16,7 +16,7 @@ git push origin master
 Do this for every branch that has work in progress. 
 If you are starting a new project, skip to [Step 3](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup#step-3-run-yarn).
 
-1. Switch to your branch: 'git checkout branchname`.
+1. Switch to your branch: `git checkout branchname`.
 2. On your branch, rebase: `git rebase origin/master`
 
 While you are working on a branch over a few days, make sure to Rebase your branch on a regular basis. Rebasing ensures that you have the most recent changes that are in master in your feature branches. You do this because you want your branches to be as close as possible to the master branch with the only differences being your edits. Your branch will have to be up-to-date to merge it with the master branch. 
