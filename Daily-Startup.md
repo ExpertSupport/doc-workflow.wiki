@@ -18,6 +18,7 @@ If you are starting a new project, skip to [Step 3](https://github.com/ExpertSup
 
 1. Switch to your branch: `git checkout branchname`.
 2. On your branch, rebase: `git rebase origin/master`
+
   At this point, you typically get a message like this:
 ```
 Your branch and 'origin/branch_xxx' have diverged, and have 3 and 1 different commit(s) each, respectively.
