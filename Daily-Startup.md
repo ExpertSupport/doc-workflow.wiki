@@ -23,6 +23,7 @@ While you are working on a branch over a few days, make sure to Rebase your bran
 
 _Note_: `git pull` _is  two commands&mdash; a fetch and a merge. There may be times when you don't want to merge. In that case, you just do a `git fetch`, a harmless command that goes out and gets the most recent changes to the repo.
 
+JF: This reference to git pull makes no sense. The instructions did not have us just do a git pull. I am getting an message onscreen that recommends git pull, so maybe the doc is just incomplete here. It should explain when git recommends a git pull, whether or not to do it, and if so exactly how to do it. 
 
 #### Conflicts
 Sometimes when you rebase, you'll run into conflicts. To fix them, open the file(s) specified in the conflict message in your editor and edit the files so that they include the changes you intend. 
