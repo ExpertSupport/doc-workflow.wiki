@@ -58,7 +58,7 @@ JFELL: DO NOT DO THIS! If you do this, those other commits are pulled into your 
 
 ### Step 3: Run yarn
 
-Open a new terminal and type `yarn start`. 
+Open a new terminal, cd to the `angular/aio` directory, and type `yarn start`. 
 This starts the script specified in `package.json`, which calls other scripts/programs.
 Next, open a new tab or window in Terminal and type
 `yarn docs-watch`.
