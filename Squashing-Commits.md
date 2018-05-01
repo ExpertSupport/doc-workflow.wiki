@@ -23,10 +23,14 @@ This will open up a text editor with a file that lists all the commits in your b
 
  4. Push your changes to remote.
 
-**Note**: When you perform a rebase or ammend a commit, GitHub history changes from your local and you need to force push to your branch.
+When you perform a rebase or amend a commit, git history changes on your local and you need to force push to your remote branch.
 
 ```sh
 $ git push origin branch-name --force-with-lease
 ```
+
+**Note**: When you squash commits, the new commit uses the datestamp of the oldest commit. This is expected, but it can be confusing if you make changes and squash on March 18, 2018 and have the final commit appear as February 1, 2018. 
+
+
 > Relavent git commands
 > - [git-push](https://git-scm.com/docs/git-push)
