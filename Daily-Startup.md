@@ -17,7 +17,8 @@ Do this for every branch that has work in progress.
 If you are starting a new project, skip to [Step 3](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup#step-3-run-yarn).
 
 1. Switch to your branch: `git checkout branchname`.
-2. On your branch, rebase: `git rebase origin/master`
+2. On your branch, rebase: `git rebase origin/master`.
+3. Check for success: `git status`.
 
   At this point, you typically get a message like this:
 ```
