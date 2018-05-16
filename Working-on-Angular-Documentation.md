@@ -1,6 +1,6 @@
 Welcome to our wiki! 
 
-This wiki was created by and for the Angular documentation team from [Expert Support[(http://expertsupport.com/). We created this wiki to help us onboard new team members, recall infrequent tasks, clarify certain workflows, or troubleshoot when something isn't working as expected. 
+This wiki was created by and for the Angular documentation team from [Expert Support](http://expertsupport.com/). We created this wiki to help us onboard new team members, recall infrequent tasks, clarify certain workflows, or troubleshoot when something isn't working as expected. 
 
 We've decided to permit read access for anyone who wants to contribute to Angular documentation, with a disclaimer: The content provided here is "as-is." It might not be complete, current, correct, or the "best" way to do something. Some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor. 
 
