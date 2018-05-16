@@ -1,6 +1,6 @@
 Welcome to our wiki! 
 
-This wiki was created by and for the Angular documentation team from [Expert Support](http://expertsupport.com/). We created this wiki to help us onboard new team members, recall infrequent tasks, clarify certain workflows, or troubleshoot when something isn't working as expected. 
+This wiki was created by and for the Angular documentation team from [Expert Support](http://expertsupport.com/ target="_blank"). We created this wiki to help us onboard new team members, recall infrequent tasks, clarify certain workflows, or troubleshoot when something isn't working as expected. 
 
 We've decided to permit read access for anyone who wants to contribute to Angular documentation, with a disclaimer: The content provided here is "as-is." It might not be complete, current, correct, or the "best" way to do something. Some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor. 
 
@@ -8,11 +8,11 @@ This wiki does, however, attempt to provide additional context for those who nee
 
 ## Official resources for contributing to Angular docs
 
-* [Angular docs](https://angular.io/docs)
-* [Angular GitHub repo](https://github.com/angular/angular)
-* [Contributing to Angular](https://github.com/angular/angular/blob/master/CONTRIBUTING.md)
-* [Angular Authors Style Guide](https://angular.io/guide/docs-style-guide)
-* [Google Developer Documentation Style Guide] (https://developers.google.com/style/)
+* [Angular docs](https://angular.io/docs target="_blank")
+* [Angular GitHub repo](https://github.com/angular/angular target="_blank")
+* [Contributing to Angular](https://github.com/angular/angular/blob/master/CONTRIBUTING.md target="_blank")
+* [Angular Authors Style Guide](https://angular.io/guide/docs-style-guide target="_blank")
+* [Google Developer Documentation Style Guide] (https://developers.google.com/style/ target="_blank")
 
 ## How to use this wiki
 
