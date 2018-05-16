@@ -17,7 +17,7 @@
     * [Integrating Examples and Code Snippets](Integrate-Examples-and-Code-Snippets-with-Docs)
     * [Building Examples for Stackblitz](StackblitzBuilder)
     * [Revising a Commit Message](Revising-a-commit-message)
-    * [Squashing Commits](https://github.com/ExpertSupport/doc-workflow/wiki/Squashing-Commits)
+    * [Squashing Commits](Squashing-Commits)
 * Review and approvals
     * [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
     * [Processing Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
