@@ -17,4 +17,9 @@
 * [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
 * [Integrate Examples and Code Snippets with Docs](Integrate-Examples-and-Code-Snippets-with-Docs)
 * [Cleaning up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
+* Troubleshooting
+   * [Testing your Setup](Testing-your-setup)
+   * [Setup and Tools](Troubleshooting-setup-issues)
+   * [Commits](Toubleshooting-commits)
+   * [PR build and checks](Troubleshooting-PR-checks)
 * [Git Cheat Sheet](Git-Cheat-Sheet-for-Angular-Docs)
