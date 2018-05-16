@@ -1,26 +1,40 @@
-Welcome to the doc-workflow wiki!
+Welcome to our wiki! 
 
-1. [Workflow for Open Issues](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow:-Open-Issues)
+This wiki was created by and for the Angular documentation team, to help us onboard new team members, recall infrequent tasks, clarify certain workflows, or troubleshoot when something isn't working as expected. 
+
+We've decided to permit read access for anyone who wants to contribute to Angular documentation, with a disclaimer: The content provided here is "as-is." It might not be complete, current, correct, or the "best" way to do something. Some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor. 
+
+This wiki does, however, attempt to provide additional context for those who need it, by putting standard GitHub and git commands into a doc-specific workflow. 
+
+## Official resources for contributing to Angular docs
+
+* [Angular docs](https://angular.io/docs)
+* [Angular GitHub repo](https://github.com/angular/angular)
+* [Contributing to Angular](https://github.com/angular/angular/blob/master/CONTRIBUTING.md)
+* [Angular Authors Style Guide](https://angular.io/guide/docs-style-guide)
+* [Google Developer Documentation Style Guide] (https://developers.google.com/style/)
+
+## How to use this wiki
+
+Tips: 
+
+* **Don't** use the "Pages" widget. It's alphabetical by page name, and we can't fix that. 
+
+* **Do** use the side navigation on the right. It contains organized links to all of the pages on this wiki. 
+
+## Frequently-used pages
+
+Some starting points for common workflows
+
 1. [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
-1. [Testing your Setup](https://github.com/ExpertSupport/doc-workflow/wiki/Testing-your-setup)
 1. [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
-1. [Maintain a Fork](https://github.com/ExpertSupport/doc-workflow/wiki/Maintain-a-Fork)
 1. [Daily Work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)
 1. [Daily Shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down)
 1. [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
 1. [Iterating on a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project)
-1. [Collaborating on .md Files](https://github.com/ExpertSupport/doc-workflow/wiki/Collaborating-on-.md-Files)
-1. [Squashing Commits](https://github.com/ExpertSupport/doc-workflow/wiki/Squashing-Commits)
-1. [Getting Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
-1. [Processing Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
-1. [Integrate Examples and Code Snippets with Docs](Integrate-Examples-and-Code-Snippets-with-Docs)
-1. [Troubleshooting PR checks](https://github.com/ExpertSupport/doc-workflow/wiki/Troubleshooting-PR-checks)
 1. [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
 1. [Cleaning up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
 
 ## Additional pages that might be useful
 
-1. [Workshop Agenda](https://github.com/ExpertSupport/doc-workflow/wiki/Workshop-Agenda)
 1. [Workflow Glossary](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow-Glossary)
-1. [Improve this wiki](https://github.com/ExpertSupport/doc-workflow/wiki/Improve-this-wiki)
-1. [Revising a commit message](https://github.com/ExpertSupport/doc-workflow/wiki/Revising-a-commit-message)
