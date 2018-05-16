@@ -1,7 +1,7 @@
 * [Setup: Accounts and Tools](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
    * [Set up a GitHub account](Set-up-your-GitHub-account)
    * [Set up GitHub and Git](Set-up-GitHub-and-Git)
-   * [Set up Tools](Set-up-Tools)
+   * [Set up Authoring Tools](Set-up-Tools)
    * [Fork and Clone the Angular Repo](Fork-and-Clone-the-Angular-Repo)
    * [Testing your Setup](Testing-your-setup)
 * Workflows
