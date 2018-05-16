@@ -10,7 +10,7 @@
     * [Daily Shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down)
     * [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
     * [Iterating on a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project)
-    * [Workflow: Open issues](Workflow:-Open-Issues)
+    * [Workflow: Open issues](Workflow-for-Open-Issues)
 * Common tasks
     * [Maintain a Fork](Maintain-a-Fork)
     * [Collaborating on .md Files](https://github.com/ExpertSupport/doc-workflow/wiki/Collaborating-on-.md-Files)
@@ -32,3 +32,5 @@
    * [Git Cheat Sheet](Git-Cheat-Sheet-for-Angular-Docs)
    * [Markdown resources](Get-Familiar-with-Markdown)
    * [Glossary](Workflow-Glossary)
+   * [ESI-only: Workshops](Workshop-Agenda)
+   * [ESI-only: To Do](Improve-this-wiki)
