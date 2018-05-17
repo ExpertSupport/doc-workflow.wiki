@@ -1,57 +1,47 @@
-This is a high-level workflow for taking an issue that comes in from the community regarding aio and reflecting the appropriate changes in aio. This one assumes that there is no engineering work to do to resolve the issue. It's a doc-only change.
+Angular stakeholders, community members, and team members request changes to the Angular platform and docs by [opening issues in GitHub](https://github.com/angular/angular/issues). 
 
-1. L1 Triage (#caretaker)
-1. L2 Triage (KW & JF)
-1. Assign to writer (JF)
-1. Open PR (writer)
-1. Make changes that resolve the issue (writer)
-1. Ask for preliminary review (writer)
-1. Make additional changes (writer)
-1. Ask for final review and approval (writer)
-1. Final review and approval (Jennifer + lead engineer for the component)
-1. Submit for merge (one of the approvers)
-1. More steps to get to published on aio (bots, #caretaker)
-1. Verify doc is published (Writer)
-1. Clean up project (writer)
+This document describes the process that we use to triage and address open issues that affect docs. It does not replace the general Angular process for triaging and addressing open issues. Instead, it explains how to work with doc issues specifically in the context of that overall Angular process. 
 
-Here are some of the details.
+## Workflow overvieww
 
-## L1 Triage
-The caretaker looks at each incoming issue and tags the issue with the component affected by the issue. For example, something that affects routing documentation would be tagged `comp:docs` and `comp:router`.
+1. Primary (level 1) triage: Primary triage focuses on routing the issue to the correct part of the Angular team. Caretaker assigns one or more comp: labels to issues. The comp: label is used to indicate which component owners within the Angular team are responsible for further triage and potential changes related to the issue. 
 
-## L2 Triage
-The component owners look at each issue tagged for their component and add additional tags. Mandatory labels are frequency and severity, from which priority is calculated. Jennifer is the owner of `comp:docs`. She and Kapunahele add tags such as easy, medium, hard. Label "state: needs eng input" is used to flag issues that require engineering input from the eng component owner to determine frequency, severity, etc. 
+1. Secondary (level 2) triage: Secondary triage focuses on validation and prioritization of issues. The docs lead (or delegate) reviews all doc-related issues, specifically issues with the following comp: labels:
+    * comp: docs
+    * comp: docs/api
+    * comp: exmaples
 
-## Assign to writer
-Right now all of these are implicitly assigned to Kapunahele. Eventually, she and Jennifer will explicitly assign these to the writer responsible for the issue.
+1. Assignment: The docs lead is responsible for assigning open issues to writers for work. Assignment is based on priority, area affected, and size of the work. 
+    * Triage assist: Sometimes an open issue is assigned to a writer to complete the triage process, especially for complex issues. 
+    * Top of stack: If an issue is high priority and someone is available to work on it right away, the issue might be assigned as soon as it's triaged.
+    * Volunteer: Writers are welcome to search for issues related to work they are currently doing and assign those issues to themselves. 
+    * Backlog: As part of sprint planning, open issues may be assigned from the backlog of issues. 
 
-## Start a new project
-* See [Starting a new project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project).
+1. From here, it's a standard writing project. See [Starting a New Project](Starting-a-New-Project)
+Note: If someone from the community has volunteered to work on the issue, then "working on it" might mean helping that community member as needed, rather than doing the work directly. 
 
-## Make changes that resolve the issue (writer)
-See [Daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)) and [Iterating on a project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project).
+## Secondary triage for docs
 
-`Note from Denny: It looks like there is a lot of overlap in Daily work and Iterating on a project. Can we combine them somehow?`
+When I read an issue, I want to know that I don't have to read it again to understand how to bring it into our workflow.
 
-## Ask for preliminary review (writer)
-See [Getting Drafts Reviewed ](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed).
+I'm positioning for being able to 1) do the work in an efficient way, 2) identify areas of doc that have the most issues 3) understand the kinds of issues that come up most often, and 4) nuture community contributions immediately. This is a bit more than just a quick gut-feel categorization, but in my experience it saves time re-understanding the issue later.
 
-## Make additional changes (writer)
-See [Process comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR).
+    Comp: Is this really a doc or example issues? Should the issue also have a secondary label = comp: examples, comp: docs/api, or a technical component added (such as comp: elements)?
+    Confirm: Is this still a docs or example issue? Some issues were opened on v4.
+    Type: Bug or feature
+    Subtype: What's really going on from a doc POV? Editorial problems are "bugs" in the sense that grammar and style have rules that can be broken, but they don't usually stop the reader from being successful. Quite often doc isn't wrong, but it's not clear or it's not complete, which can both be considered feature requests but not the same as "hey, there's no doc for elements." So, I've added subtypes to help us size work and understand some trends. Editorial issues, clarification needed, completeness, deprecated feature not removed from docs, best practice changed (there's a better way now), info architecture (couldn't find it or wasn't where they expected).
+    Doc area: "Doc" is equivalent in scope to the 15+ code comps. Some docs issues have a corresponding technical comp, so that helps identify subareas. BUT... >50% of the comp: docs issues don't have an associated technical area that is specific enough to help us find and assign work on groupings of doc issues. So I'm adding a comment with docsarea= so I can do searches to find all issues related to ngmodules, tutorial, getting started, rxjs/observables, etc. Think of these as testing some pseudo-labels.
+    Filename: If it's not already in the issue in a searchable way, I add the doc filename as a comment, so I can search on it later. It's more efficient to fix all issues on the same file at the same time, so this will also help us group and work on the issues efficiently.
+    Has related issue? Can I clean up and consolidate duplication? This comes from memory right now, but the filename and doc area classifications will make it easier to find relationships in the future.
+    Has PR?:  Is there a related PR? If so, link and set the state: Has PR label.
+    Has volunteer? Someone wants to work on it? or community member interested in working on it:
+    Action? Is there something quick we can or should do right now? About 10% have something we can follow up on right now to see if we can close it (fixed or not something eng wants to do) or assign writer to understand and refine backlog related to recent work (service worker, elements, animations). 
 
-## Ask for final review and approval (writer)
-See [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication).
 
-## Do final review and approval (Jennifer and lead engineer for the component)
-See {link}.
+## Useful links
 
-## Submit for merge (approver)
-See {link to engineering docs on this}
+* [Submitting an Issue](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#submit-issue)
+* [Triage and Labels](https://github.com/angular/angular/blob/master/docs/TRIAGE_AND_LABELS.md)
+* [Docs issues](https://github.com/angular/angular/issues?q=is%3Aopen+is%3Aissue+label%3A%22comp%3A+docs%22)
+* [Triaging dashboard](https://docs.google.com/spreadsheets/d/1wRKULD4fNE1WrmzaXuwiR8p4cDQVw0BPdrY0R3xg1pU/edit#gid=1398674564) (internal only)
 
-## Publish (bots, #caretaker)
-See {link to engineering docs on this}
-
-## Validate published doc on aio (writer)
-
-## Clean up project (writer)
-See [Clean up after merge](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge).
