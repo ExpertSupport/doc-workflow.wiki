@@ -22,17 +22,17 @@
 * Review and approvals
     * [Get Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
     * [Process Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
-    * [Submit for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
+    * [Submit for Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
     * [Clean up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
 * Troubleshooting
-   * [Test your Setup](Testing-your-setup)
+   * [Setup](Testing-your-setup)
    * [Local builds and tools](Troubleshooting-setup-issues)
    * [Commits](Toubleshooting-commits)
    * [PR builds and checks](Troubleshooting-PR-checks)
 * Resources
-   * [Contributing to Angular docs](Angular-Docs-Contribution-Resources)
+   * [Contributing to Angular Docs](Angular-Docs-Contribution-Resources)
    * [Git Cheat Sheet](Git-Cheat-Sheet-for-Angular-Docs)
-   * [Markdown resources](Get-Familiar-with-Markdown)
+   * [Markdown Resources](Get-Familiar-with-Markdown)
    * [Glossary](Workflow-Glossary)
    * [ESI-only: Workshops](Workshop-Agenda)
    * [ESI-only: To Do](Improve-this-wiki)
