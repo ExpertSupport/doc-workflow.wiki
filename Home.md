@@ -2,7 +2,7 @@
 
 This wiki was created by and for the Angular documentation team from [Expert Support](http://expertsupport.com/ "Expert Support"). We created this wiki to help us onboard new team members, recall infrequent tasks, clarify certain workflows, and troubleshoot when something isn't working as expected. 
 
-We've provided public read access, with a disclaimer: The content provided here is "as-is." Maintaining this wiki is a "side job," after our primary Angular documentation work. Some information might not be complete, current, correct, or the "best" way to do something. Some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor.
+We've provided public read access, with a disclaimer: The content provided here is "as-is." Maintaining this wiki is a "side job," after our primary Angular docs work. Some information might not be complete, current, correct, or the "best" way to do something. Some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor.
 
 This wiki does, however, attempt to provide additional context for those who need it, by putting standard GitHub and git commands into a doc-specific workflow. 
 
