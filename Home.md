@@ -4,7 +4,7 @@ This wiki was created by and for the Angular documentation team from [Expert Sup
 
 This wiki isn't a complete resource for GitHub, git, or markdown, but it does attempt to provide context by putting standard GitHub and git commands into a **doc-specific workflow**. 
 
-We've provided public read access, because we've love to have you join our community of contributors! (Need inspiration? Watch [Contributing to the Angular Docs](https://www.youtube.com/watch?v=OBDmJlnEWis "Contributing to the Angular Docs video") by Kapunahele Wong at ngAtlanta 2018.)
+We've provided public read access, because we've love to have you join the community of Angular docs contributors! (Need inspiration? Watch [Contributing to the Angular Docs](https://www.youtube.com/watch?v=OBDmJlnEWis "Contributing to the Angular Docs video") by Kapunahele Wong at ngAtlanta 2018.)
 
 **Disclaimer**: The content provided here is "as-is." This wiki is our side project. We try, but some areas might not be complete, current, correct, or the "best" way. Some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor.
 
