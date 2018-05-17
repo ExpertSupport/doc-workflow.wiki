@@ -30,6 +30,7 @@
    * [Commits](Toubleshooting-commits)
    * [PR build and checks](Troubleshooting-PR-checks)
 * Resources
+   * [Contributing to Angular docs](Angular-Docs-Contribution-Resources)
    * [Git Cheat Sheet](Git-Cheat-Sheet-for-Angular-Docs)
    * [Markdown resources](Get-Familiar-with-Markdown)
    * [Glossary](Workflow-Glossary)
