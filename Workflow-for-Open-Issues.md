@@ -56,6 +56,16 @@ Things I do during L2 triage:
 
 1. Action? Is there something quick we can or should do right now? Is there something we can follow up on right now to see if we can close it (fixed or not something eng wants to do) or assign writer to understand and refine backlog related to recent work (service worker, elements, animations). 
 
+## Reminders
+
+For issues assigned to you:
+
+* Keep the labels up-to-date. 
+
+* Keep a link between the current PR and the issue.
+
+* Close the issue after the PR is merged and released. 
+
 
 ## Useful links
 
