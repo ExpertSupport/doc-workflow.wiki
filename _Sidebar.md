@@ -1,3 +1,4 @@
+* [Home](https://github.com/ExpertSupport/doc-workflow/wiki/)
 * [Setup: Accounts and Tools](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
    * [Set up a GitHub account](Set-up-your-GitHub-account)
    * [Set up GitHub and Git](Set-up-GitHub-and-Git)
