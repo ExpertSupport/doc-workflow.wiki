@@ -34,9 +34,13 @@ Things I do during L2 triage:
 
 1. Comp: Is this really a doc or example issues? Should the issue also have a secondary label = comp: examples, comp: docs/api, or a technical component added (such as comp: elements)?
 
-1. Confirm: Is this still a docs or example issue? Some issues were opened on v4.
+1. Confirm: Is this still a docs or example issue? Some issues were opened on older releases. 
 
 1. Type: Bug or feature **(required for L2 triage)**
+
+1. Assign severity **(required for L1 triage of bugs, optional for features)**
+
+1. Assign frequency **(required for L1 triage of bugs, optional for features)**
 
 1. Subtype: What's really going on from a doc POV? Editorial problems are "bugs" in the sense that grammar and style have rules that can be broken, but they don't usually stop the reader from being successful. Quite often doc isn't wrong, but it's not clear or it's not complete, which can both be considered feature requests but not the same as "hey, there's no doc for elements." So, I've added subtypes to help us size work and understand some trends. Editorial issues, clarification needed, completeness, deprecated feature not removed from docs, best practice changed (there's a better way now), info architecture (couldn't find it or wasn't where they expected).
 
