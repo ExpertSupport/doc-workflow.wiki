@@ -1,8 +1,8 @@
-Welcome to our wiki! 
+## Working on Angular Documentation
 
 This wiki was created by and for the Angular documentation team from [Expert Support](http://expertsupport.com/ "Expert Support"). We created this wiki to help us onboard new team members, recall infrequent tasks, clarify certain workflows, and troubleshoot when something isn't working as expected. 
 
-We've decided to permit read access for anyone who wants to contribute to Angular documentation, with a disclaimer: The content provided here is "as-is." It might not be complete, current, correct, or the "best" way to do something. Some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor. 
+We've decided to permit read access for anyone who wants to contribute to Angular documentation, with a disclaimer: The content provided here is "as-is." It might not be complete, current, correct, or the "best" way to do something.  Maintaining this wiki comes after our primary Angular documentation work. Also, some information may be specific to how our team collaborates with each other, so it might not feel "right" if you're an open source contributor.
 
 This wiki does, however, attempt to provide additional context for those who need it, by putting standard GitHub and git commands into a doc-specific workflow. 
 
@@ -26,10 +26,11 @@ Tips:
 
 Some starting points for common workflows
 
-1. [Getting Started](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Started)
-1. [Daily Startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup)
+1. [Getting Started](Getting-Started)
+1. [Daily Startup](Daily-Startup)
 1. [Daily Work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)
 1. [Daily Shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down)
+1. [Workflow: Open Issues](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow-for-Open-Issues)
 1. [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
 1. [Iterating on a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project)
 1. [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
