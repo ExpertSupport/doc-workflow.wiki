@@ -20,18 +20,6 @@ We've provided public read access, with a **disclaimer**: The content provided h
 * **Don't** use the "Pages" widget. 
 * **Do** use the sidebar navigation on the right.
 
-### Common workflows
-
-1. [Getting Started](Getting-Started)
-1. [Daily Startup](Daily-Startup)
-1. [Daily Work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work)
-1. [Daily Shutdown](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Shut-Down)
-1. [Workflow: Open Issues](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow-for-Open-Issues)
-1. [Starting a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
-1. [Iterating on a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project)
-1. [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
-1. [Cleaning up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
-
 ### Handy reference 
 
 * [Git Cheat Sheet](Git-Cheat-Sheet-for-Angular-Docs)
