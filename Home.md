@@ -6,7 +6,7 @@ We've decided to permit read access for anyone who wants to contribute to Angula
 
 This wiki does, however, attempt to provide additional context for those who need it, by putting standard GitHub and git commands into a doc-specific workflow. 
 
-## Official resources for contributing to Angular docs
+### Official resources for contributing to Angular docs
 
 * [Angular docs](https://angular.io/docs)
 * [Angular GitHub repo](https://github.com/angular/angular)
@@ -14,17 +14,12 @@ This wiki does, however, attempt to provide additional context for those who nee
 * [Angular Authors Style Guide](https://angular.io/guide/docs-style-guide)
 * [Google Developer Documentation Style Guide] (https://developers.google.com/style/)
 
-## How to use this wiki
+### Tips for using this wiki
 
-Tips: 
+* **Don't** use the "Pages" widget. 
+* **Do** use the sidebar navigation on the right.
 
-* **Don't** use the "Pages" widget. It's alphabetical by page name, and we can't fix that. 
-
-* **Do** use the side navigation on the right. It contains organized links to all of the pages on this wiki. 
-
-## Frequently-used pages
-
-Some starting points for common workflows
+### Common workflows
 
 1. [Getting Started](Getting-Started)
 1. [Daily Startup](Daily-Startup)
@@ -36,6 +31,8 @@ Some starting points for common workflows
 1. [Submitting for Final Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
 1. [Cleaning up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
 
-## Additional pages that might be useful
+### Handy reference 
 
-1. [Workflow Glossary](https://github.com/ExpertSupport/doc-workflow/wiki/Workflow-Glossary)
+* [Git Cheat Sheet](Git-Cheat-Sheet-for-Angular-Docs)
+* [Markdown Resources](Get-Familiar-with-Markdown)
+* [Glossary](Workflow-Glossary)
