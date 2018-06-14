@@ -13,14 +13,7 @@ If caretaker has not done both of those steps, then review the Conversation thre
 ### Step 2. Make sure correct content is published under correct releases
 
 1. Go to the [Angular docs web site](https://angular.io/docs). 
-1. Verify that you changes appear in the correct published releases. Most changes should be in both stable and next. 
-
-| Compatibility                  | PR target        | Published release |
-| ------------------------------ | ---------------- | ----------------- |
-| Current and future releases    | master-and-patch | stable and next   |
-| Future releases only 
-  (Beta, RC, next major release) | master-only      | next              |
-| Current release only (rare)    | patch-only       | stable            |
+1. Verify that you changes appear in the correct published releases. Most changes should be in both stable and next. See [Doc PR targets and releases](https://github.com/ExpertSupport/doc-workflow/wiki/Doc-PR-targets-and-releases) for more information.
 
 ### Step 3. If there's a related issue, check that it is closed.
 
