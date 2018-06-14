@@ -1,6 +1,6 @@
 After new or updated doc has been released, it's good housekeeping to clean up. 
 
-### Step 1. Check that your PR is merged and closed
+### Step 1. Check that your PR is merged and closed.
 
 Look at your PR in GitHub.
 
@@ -10,10 +10,10 @@ Look at your PR in GitHub.
 If caretaker has not done both of those steps, then review the Conversation thread to ensure that all checks are passing and that there are no new comments or requests from reviewers or caretaker. Ensure your PR has the label `PR: merge`. If all of that is good and it's been less than a week, then check back tomorrow. If it seems stuck, contact Jennifer. 
 
 
-### Step 2. Make sure correct content is published under correct releases
+### Step 2. Make sure correct content is published under correct releases.
 
 1. Go to the [Angular docs web site](https://angular.io/docs). 
-1. Verify that you changes appear in the correct published releases. Most changes should be in both stable and next. See [Doc PR targets and releases](https://github.com/ExpertSupport/doc-workflow/wiki/Doc-PR-targets-and-releases) for more information.
+1. Verify that you changes appear in the correct published releases and *only* in those releases. Most changes should be in both stable and next. See [Doc PR targets and releases](https://github.com/ExpertSupport/doc-workflow/wiki/Doc-PR-targets-and-releases) for more information.
 
 ### Step 3. If there's a related issue, check that it is closed.
 
