@@ -13,14 +13,20 @@ If the PR fixes/closes an issue, the final commit message must have "Closes #(is
  
 This associates the commit with the issue, so that when the commit is merged, the associated issue is automatically marked as fixed.
 
-### Step 3: Assign approval reviewers to your PR (if not already assigned by JF). 
+### Step 3: Set the correct PR target
+
+Set the correct `PR target: ` label for your documentation update.
+
+See [Doc PR targets and releases](https://github.com/ExpertSupport/doc-workflow/wiki/Doc-PR-targets-and-releases).
+
+### Step 4: Assign approval reviewers to your PR (if not already assigned by JF). 
 Approvers: Jennifer + your lead engineer
 
-### Step 4: Add comment tagging reviewers and asking for approval.
+### Step 5: Add comment tagging reviewers and asking for approval.
 
-### Step 5: Remove [WIP] from PR title if needed (Writer/Creator for the PR). 
+### Step 6: Remove [WIP] from PR title if needed (Writer/Creator for the PR). 
 
-### Step 6: Label/tag for merge
+### Step 7: Label/tag for merge
 Q: Who does this? Jennifer after all approvals are complete? Or the PR owner? Or the engineer? Jennifer to clarify with Igor and Manu as well.
 
 
