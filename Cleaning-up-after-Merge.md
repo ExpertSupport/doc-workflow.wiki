@@ -16,6 +16,7 @@ If caretaker has not done both of those steps, then review the Conversation thre
 1. Verify that you changes appear in the correct published releases. Most changes should be in both stable and next. 
 
 | Compatibility                  | PR target        | Published release |
+| ------------------------------ | ---------------- | ----------------- |
 | Current and future releases    | master-and-patch | stable and next   |
 | Future releases only 
   (Beta, RC, next major release) | master-only      | next              |
