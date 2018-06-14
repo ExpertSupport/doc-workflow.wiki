@@ -1,6 +1,6 @@
 Once the contents are published on Angular docs website:
 
-### Step 1. Go to the [Angular docs web site](https://angular.io/docs) and make sure correct content is published under current release.
+### Step 1. Go to the [Angular docs web site](https://angular.io/docs) and make sure correct content is published under correct releases. For most changes, this will be both next and stable (PR target was master-and-patch). For changes that are for a future release, this is probably just next (PR target was master). 
 ### Step 2. Check that PR is closed.
 ### Step 3. If there's a related issue, check that it is closed.
 ### Step 4. Clean up and remove merged branches
