@@ -105,4 +105,45 @@ Technical expectations:
 * Build must be green. 
 
 
+## Waiting for merge
+
+
+What's happening: We're done. No changes are being made to the doc, other than those requested or needed by caretaker to facilitate merge. 
+
+Feedback: Feedback is not requested at this time. 
+
+Approvals: Approvals have been completed. 
+
+PR purpose: The PR exists to communicate to the caretaker what should be released.
+
+PR status indicators:
+
+* PR title prefix: None. 
+* Label: `PR state:` None. 
+* Label: `PR action: merge`.
+* Label: `PR action: merge-assistance`. Use this IFF you've already tried to resolve the build issues within the doc team and now need caretaker to help.
+* Reviewers: Tech approver, editorial approver, and pull approver all have green check marks. 
+
+
+Additional PR labels:
+
+* `comp: docs` and optionally also `comp: docs/api` or `comp: examples` as appropriate. This ensures that the PR is returned in the correct project management searches.
+
+* `PR target: master & patch` [(or other as appropriate)](Doc-PR-targets-and-releases) indicates the Angular release for which this content is intended. This lets caretaker know where to merge the commits from this PR. ** Double-check the `PR target`. Measure twice, so caretaker only cuts once.**
+
+Technical expectations:
+
+* Mary Poppins is not important any more.
+
+* Build must be green. 
+
+
+## Released
+
+What's happening: Users have access to the released content on angular.io.
+
+Feedback: Open an issue.
+
+PR purpose: The PR is closed. The PR contains a record of which commit(s) the caretaker merged. 
+
 
