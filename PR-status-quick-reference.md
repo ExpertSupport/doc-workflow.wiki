@@ -17,7 +17,7 @@ Additional PR labels:
 
 * Label: `comp: docs` and optionally also `comp: docs/api` or `comp: examples` as appropriate. This ensures that the PR is returned in the correct project management searches.
 
-* Label: `PR target: master & patch` (or other as appropriate)[Doc-PR-targets-and-releases] indicates the Angular release for which this content is intended. This lets reviewers know the context in which the content must be accurate.
+* Label: `PR target: master & patch` [(or other as appropriate)](Doc-PR-targets-and-releases) indicates the Angular release for which this content is intended. This lets reviewers know the context in which the content must be accurate.
 
 Technical expectations:
 
