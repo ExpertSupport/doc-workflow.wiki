@@ -2,7 +2,7 @@ Angular stakeholders, community members, and team members request changes to the
 
 This document describes the process that we use to triage and address open issues that affect docs. It does not replace the general Angular process for triaging and addressing open issues. Instead, it explains how to work with doc issues specifically in the context of that overall Angular process. 
 
-## Workflow overvieww
+## Workflow overview
 
 1. Primary (level 1) triage: Primary triage focuses on routing the issue to the correct part of the Angular team. Caretaker assigns one or more comp: labels to issues. The comp: label is used to indicate which component owners within the Angular team are responsible for further triage and potential changes related to the issue. 
 
