@@ -66,7 +66,7 @@
 
 <tr>
 <td>Released</td>
-<td>none</td>
+<td>Verify release and clean up project</td>
 <td>none</td>
 <td>none</td>
 <td>none</td>
