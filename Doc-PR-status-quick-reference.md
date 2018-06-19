@@ -4,14 +4,14 @@
 <th>State</th>
 <th>Writer action</th>
 <th>Eng action</th>
-<th>Title prefix</th>
+<th>PR title prefix</th>
 <th>PR state</th>
 <th>PR action</th>
-<th>Reviewers</th>
+<th>Notes</th>
 </tr>
 
 <tr>
-<td>Working</td>
+<td>Work in progress</td>
 <td>Actively writing</td>
 <td>None</td>
 <td>[WIP]</td>
