@@ -7,7 +7,7 @@ To get your work reviewed:
 
 * Double-check `comp: docs`, `comp: docs/api`, `comp: examples`
 * Set `PR action: review`
-* If it's still an early draft, keep `PR action: WIP` and `[WIP]` prefix on subject. If it's a candidate for release, remove all "WIP" references. 
+* If it's still an early draft, keep `PR state: WIP` and `[WIP]` prefix on subject. If it's a candidate for release, remove all "WIP" references. 
 
 
 ### Step 2. Check your PR to make sure that both [Travis CLI](https://travis-ci.org/) build and [Mary Poppins](https://github.com/mary-poppins/mary-poppins) was run successfully.
