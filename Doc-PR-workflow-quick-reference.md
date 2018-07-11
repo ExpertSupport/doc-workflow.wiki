@@ -37,7 +37,7 @@
 <td>Ensuring there are no release-blocking issues</td>
 <td>none</td>
 <td>none</td>
-<td>none</td>
+<td>PR action: review</td>
 <td>tech lead, doc lead, pull approver</td>
 </tr>
 
