@@ -88,7 +88,7 @@ PR status indicators:
 
 * PR title prefix: None. Remove `[WIP]` before asking for approval. 
 * Label: No `PR state` label. Remove `PR state: WIP` before asking for approval. 
-* Label: No `PR action` label. Remove `PR action: review` before asking for approval. (This is required to make the build checks all pass green.) 
+* Label: `PR action: review` [I'm conflicted. If we remove this label, the PR CI can go green, but we don't have an action indicator.) 
 * Reviewers: Approvers are explicitly named in the Reviewers field. (Note: This field automatically includes both invited reviewers and people who have submitted reviews, so we can't clear it to just show the approvers.)
 * Conversation: A comment has been added of this form: "@techapprover @docapprover @pullapprover : Hi. I've incorporated all review feedback, and I think this doc is ready for release. Please provide your approval or indicate any blocking issues. Thanks." 
 
@@ -102,7 +102,16 @@ Technical expectations:
 
 * Mary Poppins will run with each push of changes. If it doesn't run, check for errors that would cause the doc to not build. If there are no errors and Mary Poppins still isn't running, set the label `aio: preview` to cause Mary Poppins to generate previews for this PR.
 
-* Build must be green. 
+* Going into approval review, build will be green except for `PR action: review` and pull-approve. After approval review, it will be green except for `PR action: review`.  
+
+## Marking for merge
+
+1. Remove `PR action: review`. 
+
+1. Verify that the build CI goes green. 
+
+1. Add `PR action: merge`.
+
 
 
 ## Waiting for merge
