@@ -25,7 +25,7 @@ To do so, you need to make a change in a file so git sees there’s something to
 
 This will create a diff on the GitHub for you to create a PR.
 
-### Step 3. Review and commit your work
+### Step 3. Review and your work
 
 1. Open browser (Chrome works best.)
 
@@ -34,12 +34,24 @@ This will create a diff on the GitHub for you to create a PR.
 1. (Optional but recommended) Check the status of your changes using `git status`.
    This will show you which files are untracked and/or which are staged. 
 
+### Step 4. Commit your work
+
 1. Stage your changes using `git add --all`.
     This will add the files you have changed to your local repository and stages it for commit.  
     Note that `git add --all` only stages the files. It doesn’t add them to your repo.
 
-1. Commit your changes to the local repository using `git commit -m "docs: your-commit-message"`.
-    This commits all of your changes in the current local branch. 
+1. When making the first commit for a new branch, commit your changes to the local repository using `git commit -m "docs: your-commit-message"`. This commits all of your changes in the current local branch and establishes the commit message that will persist and be recorded in the change log. 
+
+When making subsequent commits in a branch, commit your change using `git commit --fixup previouscommithashID`. Use `git log --oneline` to find the ID of your original commit.
+
+Example, `git log --online` shows this:
+
+`0ae9dd3e4 (HEAD -> jfell-navigation, origin/jfell-navigation) docs: navigation updates for CLI integration
+cf095d982 (upstream/master, origin/master, master) docs: fix a typo (#26074) PR Close #26074`
+
+To make a subsequent commit to `jfell-navigation`, use this command:
+
+`git commit --fixup 0ae9dd3e4`
 
 > Relevant git commands:
 > - [git-status](https://git-scm.com/docs/git-status)
@@ -47,9 +59,9 @@ This will create a diff on the GitHub for you to create a PR.
 > - [git-commit](https://git-scm.com/docs/git-commit)
 
 
-### Step 4. Repeat Steps 2 & 3 as many times as necessary.
+### Step 5. Repeat Steps 2, 3, and 4 as many times as necessary.
 
-### Step 5. Push your work up to GitHub </a>
+### Step 6. Push your work up to GitHub </a>
 
 When you're ready to quit for a while, push your changes up to GitHub. 
     
