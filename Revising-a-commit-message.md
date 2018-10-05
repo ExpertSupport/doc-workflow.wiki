@@ -17,3 +17,4 @@ Note: You have just changed history in git. When you push to GitHub, you must fo
 1. Check the PR on GitHub (Commits tab) to make confirm that the right thing happened.
 
 
+For more information, see (Changing a commit message)[https://help.github.com/articles/changing-a-commit-message/] in the GitHub help.
