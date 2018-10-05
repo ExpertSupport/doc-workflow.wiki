@@ -15,7 +15,7 @@ The process is pretty simple.
 
 1. Make sure you're on the right branch. That is, the branch on which you did the commit.
 
-1. Enter `git commit --amend`  This will put you into the same editor you use for squashing.
+1. Enter `git commit --amend`  This will put you into the same editor you use for [squashing](Squashing-Commits).
 
 1. Edit the commit message to change the message on the top line, save, and quit.
 
