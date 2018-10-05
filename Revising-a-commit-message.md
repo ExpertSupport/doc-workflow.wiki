@@ -9,7 +9,7 @@ ci/circleci: lint — Your tests failed on CircleCI
 
 You might also get a message from a bot or Angular reviewer asking you to change your commit message. 
 
-The process is pretty simple.
+To change the most recent commit message: 
 
 1. Open Terminal.
 
@@ -26,4 +26,4 @@ Note: You have just changed history in git. When you push to GitHub, you must fo
 1. Check the PR on GitHub (Commits tab) to make confirm that the right thing happened.
 
 
-For more information, see [Changing a commit message](https://help.github.com/articles/changing-a-commit-message/) in the GitHub help.
+For information about changing older commit messages, see [Changing a commit message](https://help.github.com/articles/changing-a-commit-message/) in the GitHub help.
