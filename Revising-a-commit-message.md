@@ -1,4 +1,13 @@
-There are rules for commit messages, not all of which we know about yet. So we might get a message from a bot or a person requesting you to revise a commit message.
+The Angular team uses commit messages as a permanent and public record of all changes made to the code and docs. Commit messages are included in the public change log. To make commit messages consistent and easy for the community to understand, the Angular team has established [guidelines for commit messages](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit). 
+
+If your PR has a commit message that does not meet the guidelines, the CI tests will fail.
+
+```
+ci/angular: merge status — Status "ci/circleci: lint" is failing
+ci/circleci: lint — Your tests failed on CircleCI
+```
+
+You might also get a message from a bot or Angular reviewer asking you to change your commit message. 
 
 The process is pretty simple.
 
