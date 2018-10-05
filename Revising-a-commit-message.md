@@ -21,7 +21,7 @@ The process is pretty simple.
 
 Note: You have just changed history in git. When you push to GitHub, you must force it. 
 
-1. Enter `git push -f`
+1. Enter `git push --force`
 
 1. Check the PR on GitHub (Commits tab) to make confirm that the right thing happened.
 
