@@ -36,8 +36,9 @@ _Note_: `git pull` _is  two commands&mdash; a fetch and a merge. There may be ti
 #### Conflicts
 Sometimes when you rebase, you'll run into conflicts. To fix them, open the file(s) specified in the conflict message in your editor and edit the files so that they include the changes you intend. 
 
-1. Follow steps 5-7 in [this GitHub help doc](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/). 
+1. Follow steps 5-7 in [this GitHub help doc](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/). Do not do step 8. Do not commit.
 2. When you've finished editing all the conflicts and saved your file(s), enter this at the command line `git rebase --continue`.
+3. Now re-push your latest commits: `git push --force-with-lease`
 
 _Note: If you [squash](GitHub-Cookbook#scenario-7-i-want-to-clean-my-commit-history-before-pushing-changes-or-submitting-a-pr-how-do-i-do-that) your commits before rebasing, you may save yourself some work. If you have, for example, 20 commits, they could all potentially cause conflicts when you attempt a merge. Git merges each commit separately, so you could get conflicts over and over as you step through. You'll feel like you're done resolving conflicts only to watch more show up as git applies the next commit. Do yourself a favor in these situations and keep your commits as few in number as possible._
 Rebase your branches on a regular basis.
