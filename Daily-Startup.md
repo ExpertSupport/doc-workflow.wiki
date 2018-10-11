@@ -36,7 +36,7 @@ _Note_: `git pull` _is  two commands&mdash; a fetch and a merge. There may be ti
 #### Conflicts
 Sometimes when you rebase, you'll run into conflicts. To fix them, open the file(s) specified in the conflict message in your editor and edit the files so that they include the changes you intend. 
 
-1. Follow steps 5-7 in [this GitHub help doc](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/). Do not do step 8. Do not commit.
+1. Follow steps 4-7 in [this GitHub help doc](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/). Do not do step 8. Do not commit.
 2. When you've finished editing all the conflicts and saved your file(s), enter this at the command line `git rebase --continue`.
 3. Now re-push your latest commits: `git push --force-with-lease`
 
