@@ -40,9 +40,9 @@ This will create a diff on the GitHub for you to create a PR.
     This will add the files you have changed to your local repository and stages it for commit.  
     Note that `git add --all` only stages the files. It doesn’t add them to your repo.
 
-1. When making the first commit for a new branch, commit your changes to the local repository using `git commit -m "docs: your-commit-message"`. This commits all of your changes in the current local branch and establishes the commit message that will persist and be recorded in the change log. 
+1. When making the **first** commit for a new branch, commit your changes to the local repository using `git commit -m "docs: your-commit-message"`. This commits all of your changes in the current local branch and establishes the commit message that will persist and be recorded in the change log. 
 
-When making subsequent commits in a branch, commit your change using `git commit --fixup previouscommithashID`. Use `git log --oneline` to find the ID of your original commit.
+When making **subsequent** commits in a branch, commit your change using `git commit --fixup previouscommithashID`. Use `git log --oneline` to find the ID of your original commit.
 
 Example, `git log --online` shows this:
 
