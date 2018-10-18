@@ -38,7 +38,7 @@ To ensure that you don't lose any work, "measure twice, cut once."
 1. Repeat step 1 above to verify that your content has been merged.
 1. Repeat step 2 above to verify that your content has been published.
 
-_**IFF the PR is merged and the right content is published, then you may safely delete your branches.**_
+_**Warning: Only after the PR is merged and the right content is published, then you may safely delete your branches.**_
 
 To finish cleaning up your work, you delete your branch in two places: locally and on GitHub.
 
