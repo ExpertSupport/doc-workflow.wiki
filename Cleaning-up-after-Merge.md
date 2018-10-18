@@ -2,7 +2,7 @@ After new or updated doc has been **_released,_** it's good housekeeping to clea
 
 ### Step 1. Check that your PR is merged and closed.
 
-Look at your PR in GitHub.
+Look at your PR in GitHub and verify two things: 
 
 * Verify that your PR contains an indication that your content was merged. 
 * Verify that the PR is closed.
