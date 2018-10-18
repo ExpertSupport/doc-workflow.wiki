@@ -1,6 +1,6 @@
-After new or updated doc has been **released,** it's good housekeeping to clean up. 
+After new or updated doc has been **_released,_** it's good housekeeping to clean up. 
 
-{@a merged}
+(#merged)
 ### Step 1. Check that your PR is merged and closed.
 
 Look at your PR in GitHub.
