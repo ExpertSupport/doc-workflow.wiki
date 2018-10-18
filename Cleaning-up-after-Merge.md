@@ -11,13 +11,13 @@ If caretaker has not done both of those steps, then review the Conversation thre
 
 To double-check that your content has been merged, pull down and check out master (just as you do at the start of your day) and then either:
 
-* Open the source markdown file and ensure your changes are present
-* Review the local preview in your browser 
+* Open the source markdown file and ensure your changes are present.
+* Review the local preview in your browser.
 
 
 ### Step 2. Check that the correct content is published.
 
-1. Open a new browser window or tab. Do not trust a window or tab that has potentially cached the Angular docs.
+1. Open a new browser window or tab. _Do not trust a window or tab that may have cached the Angular docs._
 1. Go to the [Angular docs web site](https://angular.io/docs). 
 1. Verify that you changes appear in the correct published releases and *only* in those releases. Most changes should be in both stable and next. See [Doc PR targets and releases](https://github.com/ExpertSupport/doc-workflow/wiki/Doc-PR-targets-and-releases) for more information.
 
