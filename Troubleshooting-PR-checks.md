@@ -74,5 +74,13 @@ The details log will tell you exactly what is failing. The `CircleCI lint` log h
 
 You can try running `yarn gulp format` to automatically correct the formatting of source code files in your current branch. It does not touch examples.
 
+## Fixing a "stuck" Travis or CircleCI 
+
+Sometimes when Travis or CircleCI keep failing for no apparent reason or something we can't control, it helps to trigger them to restart. 
+
+* Option 1: Rebase and squash.
+
+* Option 2: Try  `git commit --amend && git push --force-with-lease`
+to retrigger the builds. Sometimes it take two force-pushes.
 
  
