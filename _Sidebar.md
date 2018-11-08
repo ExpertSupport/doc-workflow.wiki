@@ -19,7 +19,7 @@
     * [Build Examples for Stackblitz](StackblitzBuilder)
     * [Revise a Commit Message](Revising-a-commit-message)
     * [Squash Commits](Squashing-Commits)
-    * [Rebase a Contributor PR](Editing-Contributor-Commits)
+    * [Rebase a Contributor PR](Rebase-Contributor-PR)
 * Review and approvals
     * [Get Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
     * [Process Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
