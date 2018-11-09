@@ -1,5 +1,13 @@
 Contributors who submit pull requests sometimes need their pull request to be updated to conform to the commit guidelines. Whether their commit message is slightly off, or they need to rebase their commits, contributors are more prone to open a PR and leave it, rather than see it through. That doesn't mean their PR doesn't need to be merged though. These instructions will show you how to check out a contributors' pull request to amend their commits or rebase their branch onto latest.
 
+There is a script in the angular/angular repo that will do this for you. You provide the branch and PR number.
+
+```sh
+./scripts/github/rebase-pr master PR_NUMBER
+```
+
+For the manual steps
+
 1. Find the username and branch name of the contributor's PR.
  - Under the title of the PR, the branch is after the "from" text. For example, if the text is "brandonroberts:patch-2", the GitHub username is "brandonroberts" and "patch-2" is the branch name.
 2. Fetch the branch from the user's GitHub repository.
