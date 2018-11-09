@@ -2,6 +2,12 @@ Contributors who submit pull requests sometimes need their pull request to be up
 
 There is a script in the angular/angular repo that does this for you. From the command line at the root of your angular folder, run the script below with the branch name and PR number.
 
+**Note:** You need a git alias setup for `git co` that maps to `git checkout` for the script to work correctly. This only needs to be done once on your machine.
+
+```sh
+git config --global alias.co checkout
+```
+
 ```sh
 ./scripts/github/rebase-pr master PR_NUMBER
 ```
