@@ -1,6 +1,6 @@
 Contributors who submit pull requests sometimes need their pull request to be updated to conform to the commit guidelines. Whether their commit message is slightly off, or they need to rebase their commits, contributors are more prone to open a PR and leave it, rather than see it through. That doesn't mean their PR doesn't need to be merged though. These instructions will show you how to check out a contributors' pull request to amend their commits or rebase their branch onto latest.
 
-There is a script in the angular/angular repo that will do this for you. You provide the branch and PR number.
+There is a script in the angular/angular repo that does this for you. From the command line at the root of your angular folder, run the script below with the branch name and PR number.
 
 ```sh
 ./scripts/github/rebase-pr master PR_NUMBER
