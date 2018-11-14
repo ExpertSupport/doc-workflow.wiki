@@ -12,6 +12,7 @@
     * [Start a New Project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project)
     * [Work on a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Iterating-on-a-project)
     * [Workflow: Open issues](Workflow-for-Open-Issues)
+    * [CLI Reference Doc Workflow](CLI-Reference-Doc-Workflow)
 * Common tasks
     * [Maintain a Fork](Maintain-a-Fork)
     * [Collaborate on .md Files](https://github.com/ExpertSupport/doc-workflow/wiki/Collaborating-on-.md-Files)
