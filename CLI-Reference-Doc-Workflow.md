@@ -1,9 +1,9 @@
 The source for CLI reference doc lives in the [CLI git repo](https://github.com/angular/angular-cli/). The Angular documentation is generated from the description strings in a JSON file for each command and sub-command. 
 
 * Commands live here:  
-   `https://github.com/angular/angular-cli/packages/angular/cli/commands/<command>/<command>.json`
+   `packages/angular/cli/commands/<command>/<command>.json`
 * Sub-commands live here:  
-   `https://github.com/angular/angular-cli/packages/schematics/angular/<subcommand>/schema.json` 
+   `packages/schematics/angular/<subcommand>/schema.json` 
 
 In the JSON file for each command or sub-command, there is a `description` field at the top level containing the doc string for the command. Each property corresponds to a command argument or option, and each has its own `description` field. 
 
