@@ -1,4 +1,4 @@
-The source for CLI reference doc lives in the CLI git repo (`https://github.com/angular/angular-cli/`). The Angular documentation is generated from the description strings in a JSON file for each command and sub-command. 
+The source for CLI reference doc lives in the [CLI git repo](https://github.com/angular/angular-cli/). The Angular documentation is generated from the description strings in a JSON file for each command and sub-command. 
 
 * Commands live here:  
    `https://github.com/angular/angular-cli/packages/angular/cli/commands/<command>/<command>.json`
