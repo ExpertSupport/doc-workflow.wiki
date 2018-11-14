@@ -9,7 +9,9 @@ In the JSON file for each command or sub-command, there is a `description` field
 
 ## Short descriptions
 
-The string value of the `description` field is used as both the short description for the generated doc, and as the help text in the command shell. Because the command shell can only display straight text, the string cannot contain markdown notation of any kind. It can have escaped quotes and ASCII line-feeds. These descriptions should be no more than a couple of sentences. For example:
+The string value of the `description` field is used as both the short description for the generated doc, and as the help text in the command shell. 
+
+Because the command shell can only display straight text, the string cannot contain markdown notation of any kind. It can have escaped quotes and ASCII line-feeds. These descriptions should be no more than a couple of sentences. For example:
 
 ```
  "configuration": {
