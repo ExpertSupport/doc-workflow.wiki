@@ -83,4 +83,6 @@ Sometimes when Travis or CircleCI keep failing for no apparent reason or somethi
 * Option 2: Try  `git commit --amend && git push --force-with-lease`
 to retrigger the builds. Sometimes it take two force-pushes.
 
- 
+## Pull approve isn't updating
+
+There is a known problem in which sometimes pull approve status isn't updated. See issue 27199. https://github.com/angular/angular/issues/27199 
