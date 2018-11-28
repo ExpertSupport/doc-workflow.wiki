@@ -1,4 +1,4 @@
-# Troubleshooting PR checks
+# Troubleshooting PR build and CI issues
 
 Bots are continually running to check various aspects of PRs, from permissions to merge readiness. A PR must pass all tests before it is ready for final approval review. It's also nice to resolve any check issues before any draft review. 
 
@@ -93,15 +93,18 @@ Sometimes you need to rebase on latest master to get CI green.
 
 Sometimes you think that you did, but things still fail. One exchange: 
 
-```
 Author: I merged latest master branch, but build is still failing. 
+
+```
 INVALID COMMIT MSG: "Merge branch 'master' of https://github.com/angular/angular into change-css-syntax"
  => ERROR: The commit message does not match the format of '<type>(<scope>): <subject>' OR 'Revert: "type(<scope>): <subject>"'
+```
 
 Engineer: You merged master into your branch, which creates a "merge commit" with an auto-generated message that does not pass linting. We use a rebase-based workflow in Angular, so you should rebase your branch on master (instead of merging).
 
 You can remove the last commit (the merge commit) and rebase on master with:
 
+```
 git checkout change-css-syntax
 git reset --hard HEAD~1
 git rebase master
