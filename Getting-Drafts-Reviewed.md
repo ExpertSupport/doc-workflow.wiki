@@ -24,6 +24,8 @@ Check that things work locally and your current files locally match what's in th
 
 Always include Jennifer as a reviewer. 
 
+**Tip for reviewers**
+If you’re reviewing someone else’s PR, and you want to look at just the .md file or just the example code, GitHub lets you filter in the Files view: https://twitter.com/github/status/1070048985602117632?s=19
 
 ### Step 4. Let the appropriate person or people know about your review
 Tag them in the PR as well as let them know on slack. Ask them if they can review by a certain date or ask for a date when they think they can be done. Ask if they have any questions about the review. 
