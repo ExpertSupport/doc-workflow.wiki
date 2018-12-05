@@ -34,6 +34,21 @@ There are two kinds of CLA issues:
 
 ## Resolving CircleCI issues
 
+### Rerunning test workflows
+
+To rerun CircleCI test workflows, you need to connect GitHub to CircleCI, and you must be logged in to CircleCI. Generally, after you connect them, whenever you are logged in to GitHub, GitHub will pass login information to CircleCI for you when you open CircleCI from GitHub. 
+
+To set up the connection:
+1. In GitHub web client, in a PR, scroll to the CI tests, and click on *Details* for any CircleCI test.
+2. If *Rerun workflow* is inactive, click the icon in the top right of the screen to open the menu. Choose *User settings.*
+3. In the GitHub section, click *Connect.*
+4. Enter your GitHub login information (username and password). If prompted, save changes. 
+5. Now go back to your original PR and repeat Step 1. This time *Rerun workflow* should be active. Click that button to restart the failed workflow. 
+
+
+
+### Commit message issues
+
 The most common CircleCI issue is a bad commit message. If you have a bad commit message, CircleCI lint will fail with the following error:
 
 ![circleci lint error](https://github.com/ExpertSupport/doc-workflow/blob/master/img/errors-circleci-lint.png)
