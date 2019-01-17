@@ -1,4 +1,10 @@
-The source for CLI reference doc lives in the [CLI git repo](https://github.com/angular/angular-cli/). The Angular documentation is generated from the description strings in a JSON file for each command and sub-command. 
+The source for CLI reference doc lives in the [CLI git repo](https://github.com/angular/angular-cli/). To work on it, you need to fork this repo, and submit PRs against it. That team reviews and merges into their code base, which is regularly merged into [angular/angular](https://github.com/angular/angular/). 
+
+After a CLI merge, CLI API doc is generated and added to `aoi/cli`. You can't see the results of your changes until that happens (more on that below). 
+
+## Writing CLI API doc
+
+The Angular documentation is generated from the description strings in a JSON file for each command and sub-command. 
 
 * Commands live here:  
    `packages/angular/cli/commands/<command>/<command>.json`
@@ -7,7 +13,7 @@ The source for CLI reference doc lives in the [CLI git repo](https://github.com/
 
 In the JSON file for each command or sub-command, there is a `description` field at the top level containing the doc string for the command. Each property corresponds to a command argument or option, and each has its own `description` field. 
 
-## Short descriptions
+### Short descriptions
 
 The string value of the `description` field is used as both the short description for the generated doc, and as the help text in the command shell. 
 
@@ -19,7 +25,7 @@ Because the command shell can only display straight text, the string cannot cont
  ...
 ```
 
-## Long descriptions
+### Long descriptions
 
 If a command or sub-command needs additional doc, you can add a long description using markdown.
 
@@ -34,5 +40,14 @@ To create a long description, add a new "$longDescription" property to the comma
   ...
 ```
 
-Create the referenced MD file as a sibling of the *command*`.json` or `schema.json` file. The MD file contains any additional usage information for the command, sub-command, or option, as well as any examples.  
+Create the referenced MD file as a sibling of the *command*`.json` or `schema.json` file. The MD file contains any additional usage information for the command, sub-command, or option, as well as any examples. 
+
+## Interim doc builds
+
+You can't use yarn to see the doc generated from your changes - you have to wait until your branch is merged into the CLI master, and the CLI master is merged into angular/angular. 
+
+If you need to see an interim doc build for the CLI, there is a CLI branch, `docs-preview`, that is fetched by a special preview build script. Everyone can write to it. Talk to Hans and Pete if you want to use it. 
+
+*Don't know if it is still active*
+*need instructions for how to trigger the build and show it locally*
 
