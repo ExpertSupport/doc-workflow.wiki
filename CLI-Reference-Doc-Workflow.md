@@ -48,6 +48,5 @@ You can't use yarn to see the doc generated from your changes - you have to wait
 
 If you need to see an interim doc build for the CLI, there is a CLI branch, `docs-preview`, that is fetched by a special preview build script. Everyone can write to it. Talk to Hans and Pete if you want to use it. 
 
-*Don't know if it is still active*
-*need instructions for how to trigger the build and show it locally*
+*Don't know if it is still active -- need instructions for how to trigger the build and show it locally*
 
