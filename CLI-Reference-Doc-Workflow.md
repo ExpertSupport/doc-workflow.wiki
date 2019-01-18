@@ -1,10 +1,23 @@
-The source for CLI reference doc lives in the [CLI git repo](https://github.com/angular/angular-cli/). To work on it, you need to fork this repo, and submit PRs against it. That team reviews and merges into their code base, which is regularly merged into [angular/angular](https://github.com/angular/angular/). 
+The source for CLI reference doc lives in the [CLI git repo](https://github.com/angular/angular-cli/). To work on it, you need to [fork and clone](https://github.com/ExpertSupport/doc-workflow/wiki/Fork-and-Clone-the-Angular-Repo#one-time-setup) this repo, and submit PRs against it. That team reviews and merges into their code base, which is regularly merged into [angular/angular](https://github.com/angular/angular/). 
 
 After a CLI merge, CLI API doc is generated and added to `aoi/cli`. You can't see the results of your changes until that happens (more on that below). 
 
+To connect to the CLI repo, open a shell and go to your local CLI folder and verify that your upstream is `https://github.com/angular/angular-cli/`:
+<pre>
+cd ~/myStuff/angular-cli
+git remote 
+</pre>
+
+* Sync with the CLI master branch, the same way you sync with the AIO master branch. 
+* In your editor, open your CLI folder (rather than your cloned `angular/aio` folder).
+
+You can now create branches against CLI, edit code files, and commit and push to the CLI repo, the same way you do with AIO. 
+
+**Note** The CLI repo does not allow `commit --fixup`. You must have a commit message for every commit.
+
 ## Writing CLI API doc
 
-The Angular documentation is generated from the description strings in a JSON file for each command and sub-command. 
+The Angular documentation is generated from the description strings in a JSON file for each command and sub-command.  
 
 * Commands live here:  
    `packages/angular/cli/commands/<command>/<command>.json`
