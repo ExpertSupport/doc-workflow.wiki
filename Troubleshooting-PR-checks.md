@@ -1,4 +1,4 @@
-# Troubleshooting PR build and CI issues
+# Troubleshooting PR build and merge issues
 
 Bots are continually running to check various aspects of PRs, from permissions to merge readiness. A PR must pass all tests before it is ready for final approval review. It's also nice to resolve any check issues before any draft review. 
 
@@ -124,3 +124,9 @@ git checkout change-css-syntax
 git reset --hard HEAD~1
 git rebase master
 ```
+
+## When will my change show up on angular.io?
+
+Your PR was merged, so when should you see the new or changed doc on angular.io?
+
+Docs are released on every merge (more or less). Every commit that is merged into master or the stable branch (or one of the archived branches) is automatically deployed, unless there is a newer commit on the same branch.
