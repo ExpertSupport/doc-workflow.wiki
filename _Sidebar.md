@@ -25,8 +25,9 @@
     * [Get Drafts Reviewed](https://github.com/ExpertSupport/doc-workflow/wiki/Getting-Drafts-Reviewed)
     * [Process Comments in a PR](https://github.com/ExpertSupport/doc-workflow/wiki/Process-Comments-in-a-PR)
     * [Submit for Approval and Publication](https://github.com/ExpertSupport/doc-workflow/wiki/Submitting-for-Final-Approval-and-Publication)
-    * [Clean up a Project](https://github.com/ExpertSupport/doc-workflow/wiki/Cleaning-up-after-Merge)
+    * [Clean up a Project](Cleaning-up-after-Merge)
 * Troubleshooting
+   * [Keeping tools current](Keeping-your-environment-current)
    * [Setup](Testing-your-setup)
    * [Local builds and tools](Troubleshooting-setup-issues)
    * [Commits](Toubleshooting-commits)
