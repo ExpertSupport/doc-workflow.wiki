@@ -66,8 +66,15 @@ Check your version of yarn.
 1. In package.json, search for "yarn." Supported versions are listed in under "engines". 
 1. In a command window, enter "[yarn -v]". Compare the yarn version to the supported versions in package.json. 
 
-JF: Where do I find out how to update yarn?
+To update yarn to the latest version with brew:
+```
+brew upgrade yarn
+```
 
+To install a specific version of yarn such as 1.12.3: 
+```
+curl -o- -L https://yarnpkg.com/install.sh | bash -s -- --version 1.12.3
+```
 
 Check your version of node.js. 
 1. Go to [Prerequisite Software](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#prerequisite-software) in "Building and Testing Angular." 
@@ -92,10 +99,6 @@ The best way to know your setup is working is to make an edit to the docs and pu
 1. Do work.
 1. Go to localhost:4200 to see `aio` rendered.
 
-To install a specific version of yarn such as 1.12.3: 
-```
-curl -o- -L https://yarnpkg.com/install.sh | bash -s -- --version 1.12.3
-```
 
 
 After working, go back to the third tab/window you’d opened in terminal and add, commit, and push. Here are helpful git commands:
