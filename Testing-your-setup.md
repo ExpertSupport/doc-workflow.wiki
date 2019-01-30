@@ -92,6 +92,12 @@ The best way to know your setup is working is to make an edit to the docs and pu
 1. Do work.
 1. Go to localhost:4200 to see `aio` rendered.
 
+To install a specific version of yarn such as 1.12.3: 
+```
+curl -o- -L https://yarnpkg.com/install.sh | bash -s -- --version 1.12.3
+```
+
+
 After working, go back to the third tab/window you’d opened in terminal and add, commit, and push. Here are helpful git commands:
 
 1. `git add --all`
