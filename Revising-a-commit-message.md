@@ -17,7 +17,7 @@ To change the most recent commit message:
 
 1. Enter `git commit --amend`  This will put you into the same editor you use for [squashing](Squashing-Commits).
 
-1. Edit the commit message to change the message on the top line, save, and quit.
+1. Edit the commit message to change the message on the top line, save, and quit. Tip: You can use https://www.lettercount.com/ to make sure your message is less than 100 characters. 
 
 Note: You have just changed history in git. When you push to GitHub, you must force it. 
 
