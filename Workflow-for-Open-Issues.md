@@ -4,9 +4,9 @@ This document describes the process that we use to triage and address open issue
 
 ## Workflow overview
 
-1. Primary (level 1) triage: Primary triage focuses on routing the issue to the correct part of the Angular team. Caretaker assigns one or more comp: labels to issues. The comp: label is used to indicate which component owners within the Angular team are responsible for further triage and potential changes related to the issue. 
+1. Primary (level 1) triage: Primary triage focuses on routing the issue to the correct part of the Angular team. Caretaker assigns one or more `comp:` labels to issues. The `comp:` label is used to indicate which component owners within the Angular team are responsible for further triage and potential changes related to the issue. 
 
-1. Secondary (level 2) triage: Secondary triage focuses on validation and prioritization of issues. The docs lead (or delegate) reviews all doc-related issues, specifically issues with the following comp: labels:
+1. Secondary (level 2) triage: Secondary triage focuses on validation and prioritization of issues. The docs lead (or any team member assigned to help triage open issues) reviews doc-related issues, specifically issues with the following `comp:` labels:
     * comp: docs
     * comp: docs/api
     * comp: examples
@@ -32,11 +32,9 @@ During secondary triage, I'm positioning for being able to:
 
 Things I do during L2 triage: 
 
-1. Comp: Is this really a doc or example issues? Should the issue also have a secondary label = comp: examples, comp: docs/api, or a technical component added (such as comp: elements)?
+1. Comp: Is this really a doc issue (not a code issue)? If so, should the issue also have additional comps, such as `comp: examples`, `comp: docs/api`, or a technical component added (such as `comp: elements`)?
 
-1. Confirm: Is this still a docs or example issue? Some issues were opened on older releases. 
-
-1. Type: Bug or feature **(required for L2 triage)**
+1. Type: Bug/fix or feature **(required for L2 triage)**
 
 1. Assign severity **(required for L1 triage of bugs, optional for features)**
 
@@ -50,11 +48,11 @@ Things I do during L2 triage:
 
 1. Has related issue? Can I clean up and consolidate duplication? This comes from memory right now, but the filename and doc area classifications will make it easier to find relationships in the future.
 
-1. Has PR?:  Is there a related PR? If so, link and set the state: Has PR label.
+1. Has PR?:  Is there a related PR? If so, link and set the `state: Has PR` label.
 
-1. Has volunteer? Someone wants to work on it? or community member interested in working on it?
+1. Has community volunteer? If someone from the community has clearly said they will handle this issue or has opened a PR with a fix, add `state: community`.
 
-1. Action? Is there something quick we can or should do right now? Is there something we can follow up on right now to see if we can close it (fixed or not something eng wants to do) or assign writer to understand and refine backlog related to recent work (service worker, elements, animations). 
+1. Action? Is there something quick we can or should do right now? Is there something we can follow up on right now to see if we can close it (fixed or not something eng wants to do) or assign writer to understand and refine backlog related to recent work (service worker, elements, animations). I add a comment with any notes if this is something we can and should resolve soon.
 
 ## Reminders
 
