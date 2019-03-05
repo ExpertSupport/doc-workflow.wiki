@@ -10,8 +10,8 @@ The table below explains the relationship between Angular releases, PR targets, 
 <tr> <td>no</td><td>yes</td><td>no</td><td>patch-only</td><td>yes</td><td>no</td><td>rare</td></tr>
 </table>
 
-As of October 16, 2018:
-* master = v7.1
-* patch = v7.0.x
+As of March 4, 2019:
+* master = v8.x
+* patch = v7.x
 
 We do not update documentation for the previous major versions (v6, v5, v4, etc.) unless we are explicitly requested by the Angular management team. 
