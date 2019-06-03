@@ -55,6 +55,7 @@ If you  get other commits pulled into your PR, see: https://github.com/ExpertSup
 
 Open a new terminal, cd to the `angular/aio` directory, and type `yarn start`. 
 This starts the script specified in `package.json`, which calls other scripts/programs.
+
 Next, open a new tab or window in Terminal and type
 `yarn docs-watch`.
 This turns on the compiler that watches your local folder for changes, translates the markdown to html, and displays the result in your browser. Don't ^C out of this command until you're done for the day. 
@@ -66,3 +67,4 @@ Open a third tab or window in Terminal. Use this screen for git commands as you 
 
 Note: If you change branches, it's likely that one of the yarn commands will exit. Just restart it. If things still aren't rendering correctly in the browser, exit both of the commands and restart them.
 
+To see the preview of your docs running locally, open your browser to http://localhost:4200. 
