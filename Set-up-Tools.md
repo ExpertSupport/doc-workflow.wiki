@@ -74,13 +74,13 @@ To configure VSC as your default editor, follow these steps:
 1.  Edit `.gitconfig` with a simple editor (such as vi) by running `vi .gitconfig`.
 1.  Uncomment the following lines and edit the text as follows:
 
-```
+<code-example language="sh" class="code-shell">
 [user]
-    email = **your-email-address**
-    name = **your-name**
+    email = <var>your-email-address</var>
+    name = <var>your-name</var>
 [core]
     editor = code --wait
-```
+</code-example>
 
 ### `sudo` errors
 
