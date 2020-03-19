@@ -44,19 +44,19 @@ The local cloned fork is now in the `angular` directory within your project dire
     ```cd angular```
 
 1.  Check to see the current remotes in the local cloned fork:
-
+    
      ```git remote -v```
      
       ![remote](https://github.com/ExpertSupport/doc-workflow/blob/master/img/intial-remote.png)
-
+     
 1.   If you don't see `angular/angular upstream` in the remotes (as shown above), you need to add a remote to the upstream repository. In terminal, enter the following:
-
+    
     ```git remote add upstream https://github.com/angular/angular.git```
-
+    
 1.   Verify the newly added upstream by entering the following:
     
      ```git remote -v```
-       
+     
      ![remote](https://github.com/ExpertSupport/doc-workflow/blob/master/img/verify-remote.png)
 
 **Tip**: For more information about remotes, see [git-remote](https://git-scm.com/docs/git-remote).
