@@ -76,13 +76,10 @@ To configure VSC as your default editor, follow these steps:
 
 ```
 [user]
-```
-<code-example language="sh" class="code-shell">    email = <var>your-email-address</var></code-example>
-<code-example language="sh" class="code-shell">    name = <var>your-name</var></code-example>
-```
+    email = your-email-address
+    name = your-name
 [core]
     editor = code --wait
-</code-example>
 ```
 
 ### `sudo` errors
