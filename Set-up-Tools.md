@@ -76,8 +76,8 @@ To configure VSC as your default editor, follow these steps:
 
 ```
 [user]
-    email = <var>your-email-address</var>
-    name = <var>your name</var>
+    email = <b>your-email-address</b>
+    name = <b>your-name</b>
 [core]
     editor = code --wait
 ```
