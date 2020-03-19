@@ -74,9 +74,25 @@ After they confirm that your account has been added to those groups, verify your
 
 ![Account Settings Organization](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-org-details.png)
 
-## Install git
-* [Git](https://git-scm.com/). This is a local install that allows you to create and maintain git projects.
-#### Optional: Install a GUI Git/GitHub client:
+## Install Git
+
+Before you start using [Git](https://git-scm.com/), you have to make it available on your computer. Even if it’s already installed, it’s probably a good idea to update to the latest version. The following information describes a local install that enables you to create and maintain git projects.
+
+* [Getting Started - Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+### Fix a problem with Mac OS X
+
+On a Mac, you may need to install the Xcode Command Line Tools. See "Installing in macOS" in [Getting Started - Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). 
+
+If you get the error `xcrun: error: active developer path ("/Applications/Xcode.app/Contents/Developer") does not exist`, run the following in Terminal to install the Xcode Command Line Tools:
+
+`xcode-select --install`
+
+If the Xcode Command Line Tools are installed and you continue to get the above error, run the following:
+
+`sudo xcode-select --reset`
+
+### Optional: Install a GUI Git/GitHub client:
 
 * [GitKraken](https://www.gitkraken.com/) 
 * [GitUp](http://gitup.co/)
