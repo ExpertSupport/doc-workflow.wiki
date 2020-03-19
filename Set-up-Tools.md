@@ -66,12 +66,18 @@ emacs is also an option.
 
 You can use any editor you like, including non-terminal ones like Visual Studio Code [Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) or Sublime Text. A terminal editor is easy because you stay in the same window.
 
-1. (Mac) Edit `.gitconfig` in your home directory with the following to configure VSC as your default editor:
+#### Mac users
+
+To configure VSC as your default editor, follow these steps:
+
+1.  Change to your home directory and run `ls -a` to list hidden files. Locate the `.gitconfig` hidden file. 
+1.  Edit `.gitconfig` with a simple editor (such as vi) by running `vi .gitconfig`.
+1.  Uncomment the following lines and edit the text as follows:
 
 ```
 [user]
-    email = name@host.com
-    name = Your Name
+    email = <var>your-email-address</var>
+    name = <var>your name</var>
 [core]
     editor = code --wait
 ```
