@@ -9,20 +9,19 @@ To work on Angular docs, you need to have a copy of the angular/angular repo. Fo
 ### Step 2: Click the `Fork` option located at the top-right of the page.
 ![fork-button](https://github.com/ExpertSupport/doc-workflow/blob/master/img/fork-button.png)
 
-When it asks "Where should we fork this repository?", choose your user icon. 
-Once it finishes forking, you’ll be taken to your copy of the angular/angular repository.
+When it asks "Where should we fork this repository?", choose your user icon. Once it finishes forking, you’ll be taken to your copy of the angular/angular repository. You now have a fork to the angular/angular repo.
 
-Now you have fork to the angular/angular repo.
-
-## One-time Setup 
+## Clone the fork and set up a remote (once only)
+ 
 Before you can sync, you need to set up a remote that points to the upstream repository if you don't have one already.
 
 ### Step 1: Create a local clone of your fork
 
-* On GitHub, navigate to your fork of the angular/angular repository.
-*  Click the `Clone`  button under the repository name.
-*  In the Clone with HTTPs section, click to copy the clone URL for the repository.
-*  In a terminal, type `git clone` and paste the URL you copied in the previous step.
+1.  On GitHub, navigate to your fork of the angular/angular repository.
+1.  Click the `Clone`  button under the repository name.
+1.  In the Clone with HTTPs section, click to copy the clone URL for the repository.
+1.  In a terminal, change to the directory that should hold your cloned fork (or use your home directory).
+1.  In a terminal, type `git clone` and paste the URL you copied in the previous step.
         
           ```git clone https://github.com/your-github-username/angular.git```
 
