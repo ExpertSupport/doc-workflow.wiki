@@ -56,15 +56,20 @@ If you aren't in Expert Support, send a Slack message to @kapunahelewong to requ
 
 ![Test CLA](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-test-CLA.png)
 
-## Testing your setup
+## Test your setup
 
-### Checking versions of yarn and node
+### Check yarn and upgrade if necessary
 
 Check your version of yarn. 
 1. Go to [Prerequisite Software](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#prerequisite-software) in "Building and Testing Angular." 
 1. See the step for Yarn. Click the link to [package.json](https://github.com/angular/angular/blob/master/package.json).
-1. In package.json, search for "yarn." Supported versions are listed in under "engines". 
-1. In a command window, enter "[yarn -v]". Compare the yarn version to the supported versions in package.json. 
+1. In package.json, search for "yarn." Supported versions are listed in under "engines", such as:
+   "engines": {
+   "node": ">=10.9.0 <13.0.0",
+   "yarn": ">=1.21.1 <2"
+   ```
+   The supported versions may be represented as a range of versions. In the above example, the supported version of yarn is one that is greater than or equal to 1.21.1 but less than 2.
+1. In a command window, enter `yarn -v`. Compare the yarn version to the supported versions in package.json. 
 
 To update yarn to the latest version with brew:
 ```
@@ -76,15 +81,21 @@ To install a specific version of yarn such as 1.12.3:
 curl -o- -L https://yarnpkg.com/install.sh | bash -s -- --version 1.12.3
 ```
 
-Check your version of node.js. 
-1. Go to [Prerequisite Software](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#prerequisite-software) in "Building and Testing Angular." 
+### Check your version of Node.js
+
+1. Go to [Prerequisite Software](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#prerequisite-software) in [Building and Testing Angular](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#building-and-testing-angular). 
 1. See the step for Node.js. Click the link to [package.json](https://github.com/angular/angular/blob/master/package.json).
-1. In package.json, search for "node." Supported versions are listed in under "engines". 
-1. In a command window, enter "[node -v]". Compare the node version to the supported versions in package.json. 
+1. In package.json, search for "node." Supported versions are listed in under "engines", such as:
+   ```
+   "engines": {
+   "node": ">=10.9.0 <13.0.0",
+   "yarn": ">=1.21.1 <2"
+   ```
+   The supported versions may be represented as a range of versions. In the above example, the supported version of Node.js is one that is greater than or equal to 10.9.0 but less than 13.0.0.
+1. In a command window, enter `node -v`. Compare the node version to the supported versions in package.json.
+1. If needed, upgrade Node.js by reinstalling it as described in [How to Update Node.js](https://hosting.review/tutorial/how-to-update-node/).
 
-JF: Where do I find out how to update node?
-
-### Testing end-to-end by performing documentation tasks
+### Test end-to-end by performing documentation tasks
 
 The best way to know your setup is working is to make an edit to the docs and push it up.
 
@@ -95,8 +106,7 @@ The best way to know your setup is working is to make an edit to the docs and pu
 1. Open a third tab or window so you can issue git commands as you work. 
 1. `git checkout -b yourname-branch-topic` (The -b flag creates a new branch. Omit it for an existing branch.)
 1. Open the docs in your editor.
-1. Go to aio/content/guide to get to the guides.
-1. Do work.
+1. Go to aio/content/guide, navigate to the guides directory, and do some work.
 1. Go to localhost:4200 to see `aio` rendered.
 
 
