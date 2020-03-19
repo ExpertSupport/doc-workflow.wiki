@@ -64,6 +64,7 @@ Check your version of yarn.
 1. Go to [Prerequisite Software](https://github.com/angular/angular/blob/master/docs/DEVELOPER.md#prerequisite-software) in "Building and Testing Angular." 
 1. See the step for Yarn. Click the link to [package.json](https://github.com/angular/angular/blob/master/package.json).
 1. In package.json, search for "yarn." Supported versions are listed in under "engines", such as:
+   ```
    "engines": {
    "node": ">=10.9.0 <13.0.0",
    "yarn": ">=1.21.1 <2"
