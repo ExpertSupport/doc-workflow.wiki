@@ -42,18 +42,20 @@ Google requires two-factor authentication (2FA) for all members of the Angular g
 You will need this for the Git command line. 
 
 1. Log into [GitHub](https://github.com/angular/angular).
-1. In the upper right corner, click the down arrow next to your picture. From the menu, choose Settings.  
+1. In the upper right corner, click the down arrow next to your picture. From the menu, choose **Settings**.  
 
 ![Account Settings menu option](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-account-settings.png)
 
-1. In the left navigation, select Developer settings. 
-1. In the Developer settings window, in the left navigation, choose [Personal access tokens](https://github.com/settings/tokens).
-1. Click Generate new token. 
-1. Enter a description for the token, leave the scopes unchanged, scroll to the bottom of the page, and click Generate token. 
+1. In the left navigation, select **Developer settings**. 
+1. In the Developer settings window, in the left navigation, choose [**Personal access tokens**](https://github.com/settings/tokens).
+1. Click **Generate new token**. 
+1. Enter a description for the token.
+1. Turn on all of the scopes if you are the sole user/administrator of this GitHub account. (If not, check with your GitHub account administrator.) You must have at least the `repo` scope.
+1. Scroll to the bottom of the page, and click **Generate token**. 
 
 ![Personal Access Token](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-new-token.png)
 
-1. GitHub returns a new token. COPY this token to the clipboard and IMMEDIATELY paste it into and save it in a secure location (text file, Evernote file, wherever you can find it again when you need to enter it into Git at the command line). 
+1. GitHub returns a new token. **Copy** this token to the clipboard and _immediately_ **Paste** it into and save it in a secure location (text file, Evernote file, wherever you can find it again when you need to enter it into Git at the command line). 
 
 ![Personal Access Token](https://github.com/ExpertSupport/doc-workflow/blob/master/img/setup-token-confirm-copy.png)
 
