@@ -98,17 +98,18 @@ curl -o- -L https://yarnpkg.com/install.sh | bash -s -- --version 1.12.3
 
 ### Test end-to-end by performing documentation tasks
 
-The best way to know your setup is working is to make an edit to the docs and push it up.
+The best way to know your setup is working is to make an edit to the docs and push it up. In the terminal, perform the following steps:
 
-1. In `aio` do `yarn setup`
-1. `yarn start`
+1. Change the the `aio` directory within `angular`: `cd aio`.
+1. Enter `yarn setup`.
+1. Enter `yarn start` to start using yarn.
 1. Open a new terminal tab or window in the same directory.
-1. `yarn docs-watch` in new tab.
+1. Enter `yarn docs-watch` in the new tab.
 1. Open a third tab or window so you can issue git commands as you work. 
-1. `git checkout -b yourname-branch-topic` (The -b flag creates a new branch. Omit it for an existing branch.)
+1. Enter `git checkout -b yourname-branch-topic` (The `-b` flag creates a new branch. Omit it for an existing branch.)
 1. Open the docs in your editor.
-1. Go to aio/content/guide, navigate to the guides directory, and do some work.
-1. Go to localhost:4200 to see `aio` rendered.
+1. Go to `aio/content/guide` and make some edits to a file.
+1. Go to localhost:4200 to see `aio` rendered, and navigate to the file you edited.
 
 
 
