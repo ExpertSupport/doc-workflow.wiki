@@ -101,14 +101,13 @@ curl -o- -L https://yarnpkg.com/install.sh | bash -s -- --version 1.12.3
 The best way to know your setup is working is to make an edit to the docs and push it up. In the terminal, perform the following steps:
 
 1. Change the the `aio` directory within `angular`: `cd aio`.
-1. Enter `yarn setup`.
-1. Enter `yarn start` to start using yarn.
+1. Enter `yarn setup`. This operation may take over 5 minutes. During this operation you may see a lot of `info` and `warning` messages, including `gyp`-related `ERR` error messages that you can ignore.
+1. Enter `yarn start` to start using yarn. Wait for all compiles and builds to finish. You should see `Compiled successfully`.
 1. Open a new terminal tab or window in the same directory.
-1. Enter `yarn docs-watch` in the new tab.
+1. Enter `yarn docs-watch` in the new tab. Wait for yarn to run its processors and show the message `Started watching files in:` with the paths to `aio/content` and `packages`.
 1. Open a third tab or window so you can issue git commands as you work. 
 1. Enter `git checkout -b yourname-branch-topic` (The `-b` flag creates a new branch. Omit it for an existing branch.)
-1. Open the docs in your editor.
-1. Go to `aio/content/guide` and make some edits to a file.
+1. Open the docs in your editor, go to `aio/content/guide`, and make some edits to a file.
 1. Go to localhost:4200 to see `aio` rendered, and navigate to the file you edited.
 
 
