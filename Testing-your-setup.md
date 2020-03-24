@@ -105,6 +105,7 @@ The best way to know your setup is working is to make an edit to the docs and pu
 1. Enter `yarn start` to start using yarn. Wait for all compiles and builds to finish. You should see `Compiled successfully`.
 1. Open a new terminal tab or window in the same directory.
 1. Enter `yarn docs-watch` in the new tab. Wait for yarn to run its processors and show the message `Started watching files in:` with the paths to `aio/content` and `packages`.
+   Note for Mac users: If you encounter `ENFILE: file table overflow` while running this command, you may need to [Change Open Files Limit on OS X and macOS](https://gist.github.com/tombigel/d503800a282fcadbee14b537735d202c).
 1. Open a third tab or window so you can issue git commands as you work. 
 1. Enter `git branch` to show which branch is active -- indicated by an asterisk(`*`). If you have an active branch other than `master` you can use that branch, or create a new branch by entering `git checkout -b yourname-branch-topic` (The `-b` flag creates a new branch. Omit it for an existing branch.)
 1. Open the docs in your editor, go to `aio/content/guide`, and make some edits to a file.
