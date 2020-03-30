@@ -44,7 +44,7 @@ This will create a diff on the GitHub for you to create a PR.
 
 When making **subsequent** commits in a branch, commit your change using `git commit --fixup previouscommithashID`. Use `git log --oneline` to find the ID of your original commit.
 
-Example, `git log --online` shows this:
+Example, `git log --oneline` shows this:
 
 `0ae9dd3e4 (HEAD -> jfell-navigation, origin/jfell-navigation) docs: navigation updates for CLI integration
 cf095d982 (upstream/master, origin/master, master) docs: fix a typo (#26074) PR Close #26074`
