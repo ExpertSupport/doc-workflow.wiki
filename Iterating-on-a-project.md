@@ -1,6 +1,6 @@
 The lesson assumes that you are already working on a project and followed steps in [starting a new project](https://github.com/ExpertSupport/doc-workflow/wiki/Starting-a-New-Project).
 
-### Step 1. Do your [daily setup](https://github.com/ExpertSupport/doc-workflow/wiki/Start-of-the-Day-Tasks).
+### Step 1. Do your [daily startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup).
 
 ### Step 2. Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
 
