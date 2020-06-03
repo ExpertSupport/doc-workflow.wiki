@@ -9,7 +9,7 @@ git remote
 </pre>
 
 * Sync with the CLI master branch, the same way you sync with the AIO master branch. 
-* In your editor, open your local `angular-cli/` folder (rather than your local `angular/aio` folder).
+* In your editor, open your local `angular-cli/` folder (rather than your local `angular` or `angular/aio` folder).
 
 You can now create branches against CLI, edit code files, and commit and push to your origin, the same way you do with AIO. 
 
