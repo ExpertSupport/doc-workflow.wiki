@@ -26,8 +26,6 @@ Your branch and 'origin/branch_xxx' have diverged, and have 3 and 1 different co
 ```
   If git tells you something about doing a pull to merge, DON'T DO THAT.
 
-  NOTE: If someone else added a commit to your PR, you may have to use `git pull` first. Check this!!
-
 3. To re-push your latest commits: `git push --force-with-lease`
 
 While you are working on a branch over a few days, make sure to Rebase your branch on a regular basis. Rebasing ensures that you have the most recent changes that are in master in your feature branches. You do this because you want your branches to be as close as possible to the master branch with the only differences being your edits. Your branch will have to be up-to-date to merge it with the master branch. 
