@@ -49,7 +49,9 @@ When making the **first** commit for a new branch, commit your changes to the lo
 ```
 `git commit -m "docs: make corrections in thisfile.md
 
-Make all the changes - everything that need editing, updating, and otherwise fabulous upgrades. Make sure you write a description of at least 100 characters."
+Make all the changes - everything that need editing, updating, 
+and otherwise fabulous upgrades. Make sure you write a description 
+of at least 100 characters."
 ```
 
 As shown above, the commit message in entirely within quotes. It starts with a single short (less than 50 character) line that begins with `docs:` and summarizes the change. This is followed by a blank line (two returns), and then a more thorough description for the message body -- at least 100 characters. The text up to the first blank line in a commit message is treated as the commit title, and that title is used throughout Git. 
