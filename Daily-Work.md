@@ -47,7 +47,7 @@ Note that `git add --all` only stages the files. It doesn’t add them to your r
 When making the **first** commit for a new branch, commit your changes to the local repository using a proper commit message: 
 
 ```
-`git commit -m "docs: make corrections in thisfile.md
+git commit -m "docs: make corrections in thisfile.md
 
 Make all the changes - everything that need editing, updating, 
 and otherwise fabulous upgrades. Make sure you write a description 
