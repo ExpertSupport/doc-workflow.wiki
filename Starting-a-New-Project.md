@@ -11,10 +11,16 @@ $ git checkout -b name-of-your-new-branch
 > Relevant git commands
 > - [git-checkout](https://git-scm.com/docs/git-checkout)
 
-### Step 3. Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work) which includes creating/editing and saving .md files.
+### Step 3. Perform your [daily work](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Work).
 
-### Step 4. In you localhost review the contents to make sure it is shown as expected.
-### Step 5. Create a PR and link it with the issue number
+This includes:
+
+1. Creating/editing and saving `.md` files. 
+2. Reviewing the contents in `localhost:4200` to make sure it appears as you expect.
+3. Making the first commit. Be sure to create a proper commit message.
+4. Pushing your work up to GitHub for the first time.
+
+### Step 4. Create a PR and link it with the issue number.
 
 1. Go to your repo on GitHub.
 1. Click the `New Pull Request` button. There are several routes to creating a PR. This button is one. Another is in the branches tab where there is a `New Pull Request` button. If you've just pushed up, you might also see a green `New Pull Request` button. Any of these will take you to the same place. 
