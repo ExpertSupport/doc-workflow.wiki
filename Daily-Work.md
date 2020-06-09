@@ -34,13 +34,29 @@ This will create a diff on the GitHub for you to create a PR.
 1. (Optional but recommended) Check the status of your changes using `git status`.
    This will show you which files are untracked and/or which are staged. 
 
-### Step 4. Commit your work
+### Step 4. Stage your changes.
 
-1. Stage your changes using `git add --all`.
-    This will add the files you have changed to your local repository and stages it for commit.  
-    Note that `git add --all` only stages the files. It doesn’t add them to your repo.
+Stage your changes using `git add --all`. This will add the files you have changed to your local repository and stages it for commit.  
 
-1. When making the **first** commit for a new branch, commit your changes to the local repository using `git commit -m "docs: your-commit-message"`. This commits all of your changes in the current local branch and establishes the commit message that will persist and be recorded in the change log. 
+Note that `git add --all` only stages the files. It doesn’t add them to your repo.
+
+### Step 5. Make a commit. Follow one of these steps:
+
+#### First commit for a new branch:
+
+When making the **first** commit for a new branch, commit your changes to the local repository using a proper commit message: 
+
+```
+`git commit -m "docs: make corrections in thisfile.md
+
+Make all the changes - everything that need editing, updating, and otherwise fabulous upgrades. Make sure you write a description of at least 100 characters."
+```
+
+As shown above, the commit message in entirely within quotes. It starts with a single short (less than 50 character) line that begins with `docs:` and summarizes the change. This is followed by a blank line (two returns), and then a more thorough description for the message body -- at least 100 characters. The text up to the first blank line in a commit message is treated as the commit title, and that title is used throughout Git. 
+
+This commits all of your changes in the current local branch and establishes the commit message that will persist and be recorded in the change log. 
+
+#### Subsequent commits in a branch:
 
 When making **subsequent** commits in a branch, commit your change using `git commit --fixup previouscommithashID`. Use `git log --oneline` to find the ID of your original commit.
 
@@ -59,9 +75,9 @@ To make a subsequent commit to `jfell-navigation`, use this command:
 > - [git-commit](https://git-scm.com/docs/git-commit)
 
 
-### Step 5. Repeat Steps 2, 3, and 4 as many times as necessary.
+### Step 6. Repeat Steps 2, 3, 4, and 5 as many times as necessary.
 
-### Step 6. Push your work up to GitHub </a>
+### Step 7. Push your work up to GitHub </a>
 
 When you're ready to quit for a while, push your changes up to GitHub. 
     
