@@ -54,7 +54,9 @@ and otherwise fabulous upgrades. Make sure you write a description
 of at least 100 characters."
 ```
 
-As shown above, the commit message in entirely within quotes. It starts with a single short (less than 50 character) line that begins with `docs:` and summarizes the change. This is followed by a blank line (two returns), and then a more thorough description for the message body -- at least 100 characters. The text up to the first blank line in a commit message is treated as the commit title, and that title is used throughout Git. 
+As shown above, the commit message in entirely within quotes. It starts with a single short (less than 50 character) line that begins with `docs:` and summarizes the change. This is followed by a blank line (two returns), and then a more thorough description for the message body -- at least 100 characters. The text up to the first blank line in a commit message is treated as the commit title, and that title is used throughout Git.
+
+For commit message guidelines, see [CONTRIBUTING.md](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit). 
 
 This commits all of your changes in the current local branch and establishes the commit message that will persist and be recorded in the change log. 
 
