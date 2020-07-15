@@ -3,11 +3,15 @@ The lesson assumes that you have already cloned your fork of angular/angular rep
 ### Step 1. Do your [daily startup](https://github.com/ExpertSupport/doc-workflow/wiki/Daily-Startup).
 ### Step 2. Create a feature branch.
 
-* In Terminal:
+* In Terminal: Change to the master directory first, before creating a new branch:
 
 ``` sh 
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'upstream/master'.
 $ git checkout -b name-of-your-new-branch
 ```
+
 > Relevant git commands
 > - [git-checkout](https://git-scm.com/docs/git-checkout)
 
